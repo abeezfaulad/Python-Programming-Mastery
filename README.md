@@ -5,20 +5,21 @@ A structured, continuously expanding Python learning and engineering repository.
 ## Roadmap
 
 - **Long-term target:** 2,500 distinct modular and application projects.
+- **Current implemented projects:** 20.
 - **Daily expansion:** 20 new, non-duplicate projects/programs per day.
-- **Quality:** runnable code, validation, useful errors, type hints where appropriate, and tests for non-trivial logic.
+- **Quality:** runnable code, input validation, useful errors, type hints where appropriate, and tests for non-trivial logic.
 - **Naming:** descriptive filenames without numeric prefixes.
 
 ## Structure
 
 - `fundamentals/` — syntax, control flow, functions, modules
+- `libraries/` — reusable modular components
 - `data-structures/` — practical implementations
 - `algorithms/` — searching, sorting, recursion, optimization
 - `object-oriented/` — classes, composition, design patterns
-- `files-and-data/` — files, CSV, JSON, SQLite
+- `files-and-data/` — files, CSV, JSON, databases
 - `automation/` — useful workflow and system automation
-- `applications/` — complete command-line and real-world apps
-- `libraries/` — reusable modular components
+- `applications/` — complete practical applications
 - `tests/` — automated tests
 - `docs/` — guides and project catalog
 
@@ -38,4 +39,8 @@ A structured, continuously expanding Python learning and engineering repository.
 Use Python 3.11 or newer: `python path/to/project.py`.
 Run tests with `python -m pytest`.
 
-Only distinct, implemented, runnable projects count toward the target. No placeholders, duplicate snippets, or documentation-only entries. Keep filenames descriptive and unnumbered; update `docs/PROJECT_INDEX.md` as projects are completed.
+## Quality and counting policy
+
+Only distinct, implemented, runnable projects count toward the 2,500-project target. No placeholders, duplicate variants, or documentation-only entries. Keep filenames descriptive and unnumbered. Update [the project index](docs/PROJECT_INDEX.md) with every batch and validate code before committing.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution standards.
