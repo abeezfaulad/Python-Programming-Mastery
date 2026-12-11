@@ -13,9 +13,12 @@ jobs:
       matrix:
         python-version: ["3.11", "3.12", "3.13"]
     steps:
+      # This repository uses 64-character SHA-256 Git object IDs. Configure
+      # Git before actions/checkout initializes its local repository.
+      - name: Configure Git object format
+        run: git config --global init.defaultObjectFormat sha256
       - uses: actions/checkout@v4
         with:
-          # Fetch the event ref instead of requesting a raw commit SHA as a ref.
           ref: ${{ github.ref }}
           fetch-depth: 0
       - uses: actions/setup-python@v5
