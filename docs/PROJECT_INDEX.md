@@ -90,3 +90,19 @@
 | 76 | applications | `reading_progress.py` | Calculate reading completion percentage and remaining pages. |
 | 77 | applications | `team_workload.py` | Aggregate hours per team member and flag overloaded workloads. |
 | 78 | applications | `meeting_minutes.py` | Format decisions and action items as a Markdown meeting record. |
+
+
+## Automation utilities batch — 10 additional projects
+
+| # | Area | Program | Focus |
+|---:|---|---|---|
+| 79 | automation | `backup_manifest.py` | Build streaming SHA-256 manifests for backup integrity checks. |
+| 80 | automation | `csv_deduplicator.py` | Remove duplicate records by a selected key while preserving order. |
+| 81 | automation | `log_level_report.py` | Count DEBUG, INFO, WARNING, ERROR, and CRITICAL log entries. |
+| 82 | automation | `file_extension_report.py` | Summarize file extensions from a path collection. |
+| 83 | automation | `json_path_getter.py` | Retrieve nested dictionary values through dotted paths. |
+| 84 | automation | `ini_parser.py` | Parse a validated, dependency-free INI configuration subset. |
+| 85 | automation | `markdown_toc.py` | Generate a table of contents from Markdown headings. |
+| 86 | automation | `retry_schedule.py` | Calculate capped exponential retry delays. |
+| 87 | automation | `safe_filename.py` | Normalize labels into portable filename stems. |
+| 88 | automation | `command_timeout.py` | Execute argument-list commands without a shell and with a timeout. |

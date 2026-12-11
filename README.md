@@ -5,8 +5,8 @@ A structured, continuously expanding Python learning and engineering repository.
 ## Roadmap
 
 - **Long-term target:** 2,500 distinct modular and application projects.
-- **Current implemented projects:** 78.
-- **Daily expansion:** 20 new, non-duplicate projects/programs per day.
+- **Current implemented projects:** 88.
+- **Daily expansion:** 20 new, non-duplicate projects/programs per successful run.
 - **Quality:** runnable code, input validation, useful errors, type hints where appropriate, and tests for non-trivial logic.
 - **Naming:** descriptive filenames without numeric prefixes.
 
@@ -18,7 +18,7 @@ A structured, continuously expanding Python learning and engineering repository.
 - `algorithms/` — searching, sorting, recursion, optimization
 - `object-oriented/` — classes, composition, design patterns
 - `files-and-data/` — files, CSV, JSON, databases
-- `automation/` — useful workflow and system automation
+- `automation/` — safe file, text, configuration, and command-line utilities
 - `applications/` — complete practical applications
 - `tests/` — automated tests
 - `docs/` — guides and project catalog
