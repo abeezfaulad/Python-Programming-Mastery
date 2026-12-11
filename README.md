@@ -5,7 +5,7 @@ A structured, continuously expanding Python learning and engineering repository.
 ## Roadmap
 
 - **Long-term target:** 2,500 distinct modular and application projects.
-- **Current implemented projects:** 20.
+- **Current implemented projects:** 78.
 - **Daily expansion:** 20 new, non-duplicate projects/programs per day.
 - **Quality:** runnable code, input validation, useful errors, type hints where appropriate, and tests for non-trivial logic.
 - **Naming:** descriptive filenames without numeric prefixes.
