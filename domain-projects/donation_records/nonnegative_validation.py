@@ -1,7 +1,7 @@
 """Non-negative numeric validation for donation records records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.donation_records.nonnegative_validation
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/donation_records/nonnegative_validation.py
 """
 from __future__ import annotations
 import json

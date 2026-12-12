@@ -1,7 +1,7 @@
 """Moving-average series for customer accounts records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.customer_accounts.moving_average
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/customer_accounts/moving_average.py
 """
 from __future__ import annotations
 import json
@@ -30,9 +30,9 @@ def run(records: list[Mapping[str, Any]], **options: Any) -> Any:
     if any(not isinstance(row, Mapping) for row in records): raise TypeError("each record must be a mapping")
     rows = [dict(row) for row in records]
     window = int(options.get("window", 3))
-        if window < 1: raise ValueError("window must be at least 1")
-        values = [number(row, VALUE) for row in rows if row.get(VALUE) is not None]
-        return [sum(values[i-window+1:i+1]) / window for i in range(window-1, len(values))]
+    if window < 1: raise ValueError("window must be at least 1")
+    values = [number(row, VALUE) for row in rows if row.get(VALUE) is not None]
+    return [sum(values[i-window+1:i+1]) / window for i in range(window-1, len(values))]
 
 def main() -> int:
     """Read JSON from stdin and print a JSON result."""

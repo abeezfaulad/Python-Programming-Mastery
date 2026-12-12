@@ -1,7 +1,7 @@
 """Distinct field values for expenses records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.expenses.distinct_values
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/expenses/distinct_values.py
 """
 from __future__ import annotations
 import json

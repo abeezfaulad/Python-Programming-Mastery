@@ -1,7 +1,7 @@
 """Grouped numeric summary for room bookings records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.room_bookings.grouped_numeric_summary
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/room_bookings/grouped_numeric_summary.py
 """
 from __future__ import annotations
 import json
@@ -30,8 +30,9 @@ def run(records: list[Mapping[str, Any]], **options: Any) -> Any:
     if any(not isinstance(row, Mapping) for row in records): raise TypeError("each record must be a mapping")
     rows = [dict(row) for row in records]
     groups = {}
-        for row in rows: groups.setdefault(str(row.get(GROUP, "unknown")), []).append(number(row, VALUE))
-        return {key: {"count": len(vals), "total": sum(vals), "average": sum(vals)/len(vals)} for key, vals in sorted(groups.items())}
+    for row in rows:
+        groups.setdefault(str(row.get(GROUP, "unknown")), []).append(number(row, VALUE))
+    return {key: {"count": len(vals), "total": sum(vals), "average": sum(vals)/len(vals)} for key, vals in sorted(groups.items())}
 
 def main() -> int:
     """Read JSON from stdin and print a JSON result."""

@@ -614,3 +614,511 @@ Each domain contains 20 independent utilities for validation, analysis, reportin
 | 586 | Training sessions | `merge_by_identifier.py` | record merge by identifier for training sessions. |
 | 587 | Training sessions | `snapshot_diff.py` | snapshot comparison for training sessions. |
 | 588 | Training sessions | `grouped_numeric_summary.py` | grouped numeric summary for training sessions. |
+
+
+## Domain projects expansion — 500 programs
+
+Each of 25 domains has 20 independent utilities for validation, analysis, reporting, reconciliation, and search. Each module exposes `run(records, **options)` and accepts JSON input on standard input.
+
+| # | Domain | Program | Focus |
+|---:|---|---|---|
+| 89 | Sales orders | `status_counts.py` | status distribution for sales orders. |
+| 90 | Sales orders | `numeric_total.py` | numeric total for sales orders. |
+| 91 | Sales orders | `numeric_average.py` | numeric average for sales orders. |
+| 92 | Sales orders | `numeric_range.py` | numeric range for sales orders. |
+| 93 | Sales orders | `duplicate_keys.py` | duplicate identifier detection for sales orders. |
+| 94 | Sales orders | `missing_fields.py` | required-field audit for sales orders. |
+| 95 | Sales orders | `text_normalization.py` | text normalization for sales orders. |
+| 96 | Sales orders | `sorted_records.py` | stable record sorting for sales orders. |
+| 97 | Sales orders | `top_values.py` | top-value ranking for sales orders. |
+| 98 | Sales orders | `group_counts.py` | group frequency report for sales orders. |
+| 99 | Sales orders | `distinct_values.py` | distinct field values for sales orders. |
+| 100 | Sales orders | `date_filter.py` | date-window filter for sales orders. |
+| 101 | Sales orders | `monthly_rollup.py` | monthly numeric rollup for sales orders. |
+| 102 | Sales orders | `percentage_share.py` | group percentage shares for sales orders. |
+| 103 | Sales orders | `moving_average.py` | moving-average series for sales orders. |
+| 104 | Sales orders | `iqr_outliers.py` | interquartile outlier detection for sales orders. |
+| 105 | Sales orders | `nonnegative_validation.py` | non-negative numeric validation for sales orders. |
+| 106 | Sales orders | `merge_by_identifier.py` | record merge by identifier for sales orders. |
+| 107 | Sales orders | `snapshot_diff.py` | snapshot comparison for sales orders. |
+| 108 | Sales orders | `grouped_numeric_summary.py` | grouped numeric summary for sales orders. |
+| 109 | Warehouse inventory | `status_counts.py` | status distribution for warehouse inventory. |
+| 110 | Warehouse inventory | `numeric_total.py` | numeric total for warehouse inventory. |
+| 111 | Warehouse inventory | `numeric_average.py` | numeric average for warehouse inventory. |
+| 112 | Warehouse inventory | `numeric_range.py` | numeric range for warehouse inventory. |
+| 113 | Warehouse inventory | `duplicate_keys.py` | duplicate identifier detection for warehouse inventory. |
+| 114 | Warehouse inventory | `missing_fields.py` | required-field audit for warehouse inventory. |
+| 115 | Warehouse inventory | `text_normalization.py` | text normalization for warehouse inventory. |
+| 116 | Warehouse inventory | `sorted_records.py` | stable record sorting for warehouse inventory. |
+| 117 | Warehouse inventory | `top_values.py` | top-value ranking for warehouse inventory. |
+| 118 | Warehouse inventory | `group_counts.py` | group frequency report for warehouse inventory. |
+| 119 | Warehouse inventory | `distinct_values.py` | distinct field values for warehouse inventory. |
+| 120 | Warehouse inventory | `date_filter.py` | date-window filter for warehouse inventory. |
+| 121 | Warehouse inventory | `monthly_rollup.py` | monthly numeric rollup for warehouse inventory. |
+| 122 | Warehouse inventory | `percentage_share.py` | group percentage shares for warehouse inventory. |
+| 123 | Warehouse inventory | `moving_average.py` | moving-average series for warehouse inventory. |
+| 124 | Warehouse inventory | `iqr_outliers.py` | interquartile outlier detection for warehouse inventory. |
+| 125 | Warehouse inventory | `nonnegative_validation.py` | non-negative numeric validation for warehouse inventory. |
+| 126 | Warehouse inventory | `merge_by_identifier.py` | record merge by identifier for warehouse inventory. |
+| 127 | Warehouse inventory | `snapshot_diff.py` | snapshot comparison for warehouse inventory. |
+| 128 | Warehouse inventory | `grouped_numeric_summary.py` | grouped numeric summary for warehouse inventory. |
+| 129 | Employee attendance | `status_counts.py` | status distribution for employee attendance. |
+| 130 | Employee attendance | `numeric_total.py` | numeric total for employee attendance. |
+| 131 | Employee attendance | `numeric_average.py` | numeric average for employee attendance. |
+| 132 | Employee attendance | `numeric_range.py` | numeric range for employee attendance. |
+| 133 | Employee attendance | `duplicate_keys.py` | duplicate identifier detection for employee attendance. |
+| 134 | Employee attendance | `missing_fields.py` | required-field audit for employee attendance. |
+| 135 | Employee attendance | `text_normalization.py` | text normalization for employee attendance. |
+| 136 | Employee attendance | `sorted_records.py` | stable record sorting for employee attendance. |
+| 137 | Employee attendance | `top_values.py` | top-value ranking for employee attendance. |
+| 138 | Employee attendance | `group_counts.py` | group frequency report for employee attendance. |
+| 139 | Employee attendance | `distinct_values.py` | distinct field values for employee attendance. |
+| 140 | Employee attendance | `date_filter.py` | date-window filter for employee attendance. |
+| 141 | Employee attendance | `monthly_rollup.py` | monthly numeric rollup for employee attendance. |
+| 142 | Employee attendance | `percentage_share.py` | group percentage shares for employee attendance. |
+| 143 | Employee attendance | `moving_average.py` | moving-average series for employee attendance. |
+| 144 | Employee attendance | `iqr_outliers.py` | interquartile outlier detection for employee attendance. |
+| 145 | Employee attendance | `nonnegative_validation.py` | non-negative numeric validation for employee attendance. |
+| 146 | Employee attendance | `merge_by_identifier.py` | record merge by identifier for employee attendance. |
+| 147 | Employee attendance | `snapshot_diff.py` | snapshot comparison for employee attendance. |
+| 148 | Employee attendance | `grouped_numeric_summary.py` | grouped numeric summary for employee attendance. |
+| 149 | Library loans | `status_counts.py` | status distribution for library loans. |
+| 150 | Library loans | `numeric_total.py` | numeric total for library loans. |
+| 151 | Library loans | `numeric_average.py` | numeric average for library loans. |
+| 152 | Library loans | `numeric_range.py` | numeric range for library loans. |
+| 153 | Library loans | `duplicate_keys.py` | duplicate identifier detection for library loans. |
+| 154 | Library loans | `missing_fields.py` | required-field audit for library loans. |
+| 155 | Library loans | `text_normalization.py` | text normalization for library loans. |
+| 156 | Library loans | `sorted_records.py` | stable record sorting for library loans. |
+| 157 | Library loans | `top_values.py` | top-value ranking for library loans. |
+| 158 | Library loans | `group_counts.py` | group frequency report for library loans. |
+| 159 | Library loans | `distinct_values.py` | distinct field values for library loans. |
+| 160 | Library loans | `date_filter.py` | date-window filter for library loans. |
+| 161 | Library loans | `monthly_rollup.py` | monthly numeric rollup for library loans. |
+| 162 | Library loans | `percentage_share.py` | group percentage shares for library loans. |
+| 163 | Library loans | `moving_average.py` | moving-average series for library loans. |
+| 164 | Library loans | `iqr_outliers.py` | interquartile outlier detection for library loans. |
+| 165 | Library loans | `nonnegative_validation.py` | non-negative numeric validation for library loans. |
+| 166 | Library loans | `merge_by_identifier.py` | record merge by identifier for library loans. |
+| 167 | Library loans | `snapshot_diff.py` | snapshot comparison for library loans. |
+| 168 | Library loans | `grouped_numeric_summary.py` | grouped numeric summary for library loans. |
+| 169 | Support tickets | `status_counts.py` | status distribution for support tickets. |
+| 170 | Support tickets | `numeric_total.py` | numeric total for support tickets. |
+| 171 | Support tickets | `numeric_average.py` | numeric average for support tickets. |
+| 172 | Support tickets | `numeric_range.py` | numeric range for support tickets. |
+| 173 | Support tickets | `duplicate_keys.py` | duplicate identifier detection for support tickets. |
+| 174 | Support tickets | `missing_fields.py` | required-field audit for support tickets. |
+| 175 | Support tickets | `text_normalization.py` | text normalization for support tickets. |
+| 176 | Support tickets | `sorted_records.py` | stable record sorting for support tickets. |
+| 177 | Support tickets | `top_values.py` | top-value ranking for support tickets. |
+| 178 | Support tickets | `group_counts.py` | group frequency report for support tickets. |
+| 179 | Support tickets | `distinct_values.py` | distinct field values for support tickets. |
+| 180 | Support tickets | `date_filter.py` | date-window filter for support tickets. |
+| 181 | Support tickets | `monthly_rollup.py` | monthly numeric rollup for support tickets. |
+| 182 | Support tickets | `percentage_share.py` | group percentage shares for support tickets. |
+| 183 | Support tickets | `moving_average.py` | moving-average series for support tickets. |
+| 184 | Support tickets | `iqr_outliers.py` | interquartile outlier detection for support tickets. |
+| 185 | Support tickets | `nonnegative_validation.py` | non-negative numeric validation for support tickets. |
+| 186 | Support tickets | `merge_by_identifier.py` | record merge by identifier for support tickets. |
+| 187 | Support tickets | `snapshot_diff.py` | snapshot comparison for support tickets. |
+| 188 | Support tickets | `grouped_numeric_summary.py` | grouped numeric summary for support tickets. |
+| 189 | Subscriptions | `status_counts.py` | status distribution for subscriptions. |
+| 190 | Subscriptions | `numeric_total.py` | numeric total for subscriptions. |
+| 191 | Subscriptions | `numeric_average.py` | numeric average for subscriptions. |
+| 192 | Subscriptions | `numeric_range.py` | numeric range for subscriptions. |
+| 193 | Subscriptions | `duplicate_keys.py` | duplicate identifier detection for subscriptions. |
+| 194 | Subscriptions | `missing_fields.py` | required-field audit for subscriptions. |
+| 195 | Subscriptions | `text_normalization.py` | text normalization for subscriptions. |
+| 196 | Subscriptions | `sorted_records.py` | stable record sorting for subscriptions. |
+| 197 | Subscriptions | `top_values.py` | top-value ranking for subscriptions. |
+| 198 | Subscriptions | `group_counts.py` | group frequency report for subscriptions. |
+| 199 | Subscriptions | `distinct_values.py` | distinct field values for subscriptions. |
+| 200 | Subscriptions | `date_filter.py` | date-window filter for subscriptions. |
+| 201 | Subscriptions | `monthly_rollup.py` | monthly numeric rollup for subscriptions. |
+| 202 | Subscriptions | `percentage_share.py` | group percentage shares for subscriptions. |
+| 203 | Subscriptions | `moving_average.py` | moving-average series for subscriptions. |
+| 204 | Subscriptions | `iqr_outliers.py` | interquartile outlier detection for subscriptions. |
+| 205 | Subscriptions | `nonnegative_validation.py` | non-negative numeric validation for subscriptions. |
+| 206 | Subscriptions | `merge_by_identifier.py` | record merge by identifier for subscriptions. |
+| 207 | Subscriptions | `snapshot_diff.py` | snapshot comparison for subscriptions. |
+| 208 | Subscriptions | `grouped_numeric_summary.py` | grouped numeric summary for subscriptions. |
+| 209 | Invoices | `status_counts.py` | status distribution for invoices. |
+| 210 | Invoices | `numeric_total.py` | numeric total for invoices. |
+| 211 | Invoices | `numeric_average.py` | numeric average for invoices. |
+| 212 | Invoices | `numeric_range.py` | numeric range for invoices. |
+| 213 | Invoices | `duplicate_keys.py` | duplicate identifier detection for invoices. |
+| 214 | Invoices | `missing_fields.py` | required-field audit for invoices. |
+| 215 | Invoices | `text_normalization.py` | text normalization for invoices. |
+| 216 | Invoices | `sorted_records.py` | stable record sorting for invoices. |
+| 217 | Invoices | `top_values.py` | top-value ranking for invoices. |
+| 218 | Invoices | `group_counts.py` | group frequency report for invoices. |
+| 219 | Invoices | `distinct_values.py` | distinct field values for invoices. |
+| 220 | Invoices | `date_filter.py` | date-window filter for invoices. |
+| 221 | Invoices | `monthly_rollup.py` | monthly numeric rollup for invoices. |
+| 222 | Invoices | `percentage_share.py` | group percentage shares for invoices. |
+| 223 | Invoices | `moving_average.py` | moving-average series for invoices. |
+| 224 | Invoices | `iqr_outliers.py` | interquartile outlier detection for invoices. |
+| 225 | Invoices | `nonnegative_validation.py` | non-negative numeric validation for invoices. |
+| 226 | Invoices | `merge_by_identifier.py` | record merge by identifier for invoices. |
+| 227 | Invoices | `snapshot_diff.py` | snapshot comparison for invoices. |
+| 228 | Invoices | `grouped_numeric_summary.py` | grouped numeric summary for invoices. |
+| 229 | Expenses | `status_counts.py` | status distribution for expenses. |
+| 230 | Expenses | `numeric_total.py` | numeric total for expenses. |
+| 231 | Expenses | `numeric_average.py` | numeric average for expenses. |
+| 232 | Expenses | `numeric_range.py` | numeric range for expenses. |
+| 233 | Expenses | `duplicate_keys.py` | duplicate identifier detection for expenses. |
+| 234 | Expenses | `missing_fields.py` | required-field audit for expenses. |
+| 235 | Expenses | `text_normalization.py` | text normalization for expenses. |
+| 236 | Expenses | `sorted_records.py` | stable record sorting for expenses. |
+| 237 | Expenses | `top_values.py` | top-value ranking for expenses. |
+| 238 | Expenses | `group_counts.py` | group frequency report for expenses. |
+| 239 | Expenses | `distinct_values.py` | distinct field values for expenses. |
+| 240 | Expenses | `date_filter.py` | date-window filter for expenses. |
+| 241 | Expenses | `monthly_rollup.py` | monthly numeric rollup for expenses. |
+| 242 | Expenses | `percentage_share.py` | group percentage shares for expenses. |
+| 243 | Expenses | `moving_average.py` | moving-average series for expenses. |
+| 244 | Expenses | `iqr_outliers.py` | interquartile outlier detection for expenses. |
+| 245 | Expenses | `nonnegative_validation.py` | non-negative numeric validation for expenses. |
+| 246 | Expenses | `merge_by_identifier.py` | record merge by identifier for expenses. |
+| 247 | Expenses | `snapshot_diff.py` | snapshot comparison for expenses. |
+| 248 | Expenses | `grouped_numeric_summary.py` | grouped numeric summary for expenses. |
+| 249 | Shipments | `status_counts.py` | status distribution for shipments. |
+| 250 | Shipments | `numeric_total.py` | numeric total for shipments. |
+| 251 | Shipments | `numeric_average.py` | numeric average for shipments. |
+| 252 | Shipments | `numeric_range.py` | numeric range for shipments. |
+| 253 | Shipments | `duplicate_keys.py` | duplicate identifier detection for shipments. |
+| 254 | Shipments | `missing_fields.py` | required-field audit for shipments. |
+| 255 | Shipments | `text_normalization.py` | text normalization for shipments. |
+| 256 | Shipments | `sorted_records.py` | stable record sorting for shipments. |
+| 257 | Shipments | `top_values.py` | top-value ranking for shipments. |
+| 258 | Shipments | `group_counts.py` | group frequency report for shipments. |
+| 259 | Shipments | `distinct_values.py` | distinct field values for shipments. |
+| 260 | Shipments | `date_filter.py` | date-window filter for shipments. |
+| 261 | Shipments | `monthly_rollup.py` | monthly numeric rollup for shipments. |
+| 262 | Shipments | `percentage_share.py` | group percentage shares for shipments. |
+| 263 | Shipments | `moving_average.py` | moving-average series for shipments. |
+| 264 | Shipments | `iqr_outliers.py` | interquartile outlier detection for shipments. |
+| 265 | Shipments | `nonnegative_validation.py` | non-negative numeric validation for shipments. |
+| 266 | Shipments | `merge_by_identifier.py` | record merge by identifier for shipments. |
+| 267 | Shipments | `snapshot_diff.py` | snapshot comparison for shipments. |
+| 268 | Shipments | `grouped_numeric_summary.py` | grouped numeric summary for shipments. |
+| 269 | Job candidates | `status_counts.py` | status distribution for job candidates. |
+| 270 | Job candidates | `numeric_total.py` | numeric total for job candidates. |
+| 271 | Job candidates | `numeric_average.py` | numeric average for job candidates. |
+| 272 | Job candidates | `numeric_range.py` | numeric range for job candidates. |
+| 273 | Job candidates | `duplicate_keys.py` | duplicate identifier detection for job candidates. |
+| 274 | Job candidates | `missing_fields.py` | required-field audit for job candidates. |
+| 275 | Job candidates | `text_normalization.py` | text normalization for job candidates. |
+| 276 | Job candidates | `sorted_records.py` | stable record sorting for job candidates. |
+| 277 | Job candidates | `top_values.py` | top-value ranking for job candidates. |
+| 278 | Job candidates | `group_counts.py` | group frequency report for job candidates. |
+| 279 | Job candidates | `distinct_values.py` | distinct field values for job candidates. |
+| 280 | Job candidates | `date_filter.py` | date-window filter for job candidates. |
+| 281 | Job candidates | `monthly_rollup.py` | monthly numeric rollup for job candidates. |
+| 282 | Job candidates | `percentage_share.py` | group percentage shares for job candidates. |
+| 283 | Job candidates | `moving_average.py` | moving-average series for job candidates. |
+| 284 | Job candidates | `iqr_outliers.py` | interquartile outlier detection for job candidates. |
+| 285 | Job candidates | `nonnegative_validation.py` | non-negative numeric validation for job candidates. |
+| 286 | Job candidates | `merge_by_identifier.py` | record merge by identifier for job candidates. |
+| 287 | Job candidates | `snapshot_diff.py` | snapshot comparison for job candidates. |
+| 288 | Job candidates | `grouped_numeric_summary.py` | grouped numeric summary for job candidates. |
+| 289 | Course enrollments | `status_counts.py` | status distribution for course enrollments. |
+| 290 | Course enrollments | `numeric_total.py` | numeric total for course enrollments. |
+| 291 | Course enrollments | `numeric_average.py` | numeric average for course enrollments. |
+| 292 | Course enrollments | `numeric_range.py` | numeric range for course enrollments. |
+| 293 | Course enrollments | `duplicate_keys.py` | duplicate identifier detection for course enrollments. |
+| 294 | Course enrollments | `missing_fields.py` | required-field audit for course enrollments. |
+| 295 | Course enrollments | `text_normalization.py` | text normalization for course enrollments. |
+| 296 | Course enrollments | `sorted_records.py` | stable record sorting for course enrollments. |
+| 297 | Course enrollments | `top_values.py` | top-value ranking for course enrollments. |
+| 298 | Course enrollments | `group_counts.py` | group frequency report for course enrollments. |
+| 299 | Course enrollments | `distinct_values.py` | distinct field values for course enrollments. |
+| 300 | Course enrollments | `date_filter.py` | date-window filter for course enrollments. |
+| 301 | Course enrollments | `monthly_rollup.py` | monthly numeric rollup for course enrollments. |
+| 302 | Course enrollments | `percentage_share.py` | group percentage shares for course enrollments. |
+| 303 | Course enrollments | `moving_average.py` | moving-average series for course enrollments. |
+| 304 | Course enrollments | `iqr_outliers.py` | interquartile outlier detection for course enrollments. |
+| 305 | Course enrollments | `nonnegative_validation.py` | non-negative numeric validation for course enrollments. |
+| 306 | Course enrollments | `merge_by_identifier.py` | record merge by identifier for course enrollments. |
+| 307 | Course enrollments | `snapshot_diff.py` | snapshot comparison for course enrollments. |
+| 308 | Course enrollments | `grouped_numeric_summary.py` | grouped numeric summary for course enrollments. |
+| 309 | Exam results | `status_counts.py` | status distribution for exam results. |
+| 310 | Exam results | `numeric_total.py` | numeric total for exam results. |
+| 311 | Exam results | `numeric_average.py` | numeric average for exam results. |
+| 312 | Exam results | `numeric_range.py` | numeric range for exam results. |
+| 313 | Exam results | `duplicate_keys.py` | duplicate identifier detection for exam results. |
+| 314 | Exam results | `missing_fields.py` | required-field audit for exam results. |
+| 315 | Exam results | `text_normalization.py` | text normalization for exam results. |
+| 316 | Exam results | `sorted_records.py` | stable record sorting for exam results. |
+| 317 | Exam results | `top_values.py` | top-value ranking for exam results. |
+| 318 | Exam results | `group_counts.py` | group frequency report for exam results. |
+| 319 | Exam results | `distinct_values.py` | distinct field values for exam results. |
+| 320 | Exam results | `date_filter.py` | date-window filter for exam results. |
+| 321 | Exam results | `monthly_rollup.py` | monthly numeric rollup for exam results. |
+| 322 | Exam results | `percentage_share.py` | group percentage shares for exam results. |
+| 323 | Exam results | `moving_average.py` | moving-average series for exam results. |
+| 324 | Exam results | `iqr_outliers.py` | interquartile outlier detection for exam results. |
+| 325 | Exam results | `nonnegative_validation.py` | non-negative numeric validation for exam results. |
+| 326 | Exam results | `merge_by_identifier.py` | record merge by identifier for exam results. |
+| 327 | Exam results | `snapshot_diff.py` | snapshot comparison for exam results. |
+| 328 | Exam results | `grouped_numeric_summary.py` | grouped numeric summary for exam results. |
+| 329 | Appointments | `status_counts.py` | status distribution for appointments. |
+| 330 | Appointments | `numeric_total.py` | numeric total for appointments. |
+| 331 | Appointments | `numeric_average.py` | numeric average for appointments. |
+| 332 | Appointments | `numeric_range.py` | numeric range for appointments. |
+| 333 | Appointments | `duplicate_keys.py` | duplicate identifier detection for appointments. |
+| 334 | Appointments | `missing_fields.py` | required-field audit for appointments. |
+| 335 | Appointments | `text_normalization.py` | text normalization for appointments. |
+| 336 | Appointments | `sorted_records.py` | stable record sorting for appointments. |
+| 337 | Appointments | `top_values.py` | top-value ranking for appointments. |
+| 338 | Appointments | `group_counts.py` | group frequency report for appointments. |
+| 339 | Appointments | `distinct_values.py` | distinct field values for appointments. |
+| 340 | Appointments | `date_filter.py` | date-window filter for appointments. |
+| 341 | Appointments | `monthly_rollup.py` | monthly numeric rollup for appointments. |
+| 342 | Appointments | `percentage_share.py` | group percentage shares for appointments. |
+| 343 | Appointments | `moving_average.py` | moving-average series for appointments. |
+| 344 | Appointments | `iqr_outliers.py` | interquartile outlier detection for appointments. |
+| 345 | Appointments | `nonnegative_validation.py` | non-negative numeric validation for appointments. |
+| 346 | Appointments | `merge_by_identifier.py` | record merge by identifier for appointments. |
+| 347 | Appointments | `snapshot_diff.py` | snapshot comparison for appointments. |
+| 348 | Appointments | `grouped_numeric_summary.py` | grouped numeric summary for appointments. |
+| 349 | Room bookings | `status_counts.py` | status distribution for room bookings. |
+| 350 | Room bookings | `numeric_total.py` | numeric total for room bookings. |
+| 351 | Room bookings | `numeric_average.py` | numeric average for room bookings. |
+| 352 | Room bookings | `numeric_range.py` | numeric range for room bookings. |
+| 353 | Room bookings | `duplicate_keys.py` | duplicate identifier detection for room bookings. |
+| 354 | Room bookings | `missing_fields.py` | required-field audit for room bookings. |
+| 355 | Room bookings | `text_normalization.py` | text normalization for room bookings. |
+| 356 | Room bookings | `sorted_records.py` | stable record sorting for room bookings. |
+| 357 | Room bookings | `top_values.py` | top-value ranking for room bookings. |
+| 358 | Room bookings | `group_counts.py` | group frequency report for room bookings. |
+| 359 | Room bookings | `distinct_values.py` | distinct field values for room bookings. |
+| 360 | Room bookings | `date_filter.py` | date-window filter for room bookings. |
+| 361 | Room bookings | `monthly_rollup.py` | monthly numeric rollup for room bookings. |
+| 362 | Room bookings | `percentage_share.py` | group percentage shares for room bookings. |
+| 363 | Room bookings | `moving_average.py` | moving-average series for room bookings. |
+| 364 | Room bookings | `iqr_outliers.py` | interquartile outlier detection for room bookings. |
+| 365 | Room bookings | `nonnegative_validation.py` | non-negative numeric validation for room bookings. |
+| 366 | Room bookings | `merge_by_identifier.py` | record merge by identifier for room bookings. |
+| 367 | Room bookings | `snapshot_diff.py` | snapshot comparison for room bookings. |
+| 368 | Room bookings | `grouped_numeric_summary.py` | grouped numeric summary for room bookings. |
+| 369 | Sensor readings | `status_counts.py` | status distribution for sensor readings. |
+| 370 | Sensor readings | `numeric_total.py` | numeric total for sensor readings. |
+| 371 | Sensor readings | `numeric_average.py` | numeric average for sensor readings. |
+| 372 | Sensor readings | `numeric_range.py` | numeric range for sensor readings. |
+| 373 | Sensor readings | `duplicate_keys.py` | duplicate identifier detection for sensor readings. |
+| 374 | Sensor readings | `missing_fields.py` | required-field audit for sensor readings. |
+| 375 | Sensor readings | `text_normalization.py` | text normalization for sensor readings. |
+| 376 | Sensor readings | `sorted_records.py` | stable record sorting for sensor readings. |
+| 377 | Sensor readings | `top_values.py` | top-value ranking for sensor readings. |
+| 378 | Sensor readings | `group_counts.py` | group frequency report for sensor readings. |
+| 379 | Sensor readings | `distinct_values.py` | distinct field values for sensor readings. |
+| 380 | Sensor readings | `date_filter.py` | date-window filter for sensor readings. |
+| 381 | Sensor readings | `monthly_rollup.py` | monthly numeric rollup for sensor readings. |
+| 382 | Sensor readings | `percentage_share.py` | group percentage shares for sensor readings. |
+| 383 | Sensor readings | `moving_average.py` | moving-average series for sensor readings. |
+| 384 | Sensor readings | `iqr_outliers.py` | interquartile outlier detection for sensor readings. |
+| 385 | Sensor readings | `nonnegative_validation.py` | non-negative numeric validation for sensor readings. |
+| 386 | Sensor readings | `merge_by_identifier.py` | record merge by identifier for sensor readings. |
+| 387 | Sensor readings | `snapshot_diff.py` | snapshot comparison for sensor readings. |
+| 388 | Sensor readings | `grouped_numeric_summary.py` | grouped numeric summary for sensor readings. |
+| 389 | Website events | `status_counts.py` | status distribution for website events. |
+| 390 | Website events | `numeric_total.py` | numeric total for website events. |
+| 391 | Website events | `numeric_average.py` | numeric average for website events. |
+| 392 | Website events | `numeric_range.py` | numeric range for website events. |
+| 393 | Website events | `duplicate_keys.py` | duplicate identifier detection for website events. |
+| 394 | Website events | `missing_fields.py` | required-field audit for website events. |
+| 395 | Website events | `text_normalization.py` | text normalization for website events. |
+| 396 | Website events | `sorted_records.py` | stable record sorting for website events. |
+| 397 | Website events | `top_values.py` | top-value ranking for website events. |
+| 398 | Website events | `group_counts.py` | group frequency report for website events. |
+| 399 | Website events | `distinct_values.py` | distinct field values for website events. |
+| 400 | Website events | `date_filter.py` | date-window filter for website events. |
+| 401 | Website events | `monthly_rollup.py` | monthly numeric rollup for website events. |
+| 402 | Website events | `percentage_share.py` | group percentage shares for website events. |
+| 403 | Website events | `moving_average.py` | moving-average series for website events. |
+| 404 | Website events | `iqr_outliers.py` | interquartile outlier detection for website events. |
+| 405 | Website events | `nonnegative_validation.py` | non-negative numeric validation for website events. |
+| 406 | Website events | `merge_by_identifier.py` | record merge by identifier for website events. |
+| 407 | Website events | `snapshot_diff.py` | snapshot comparison for website events. |
+| 408 | Website events | `grouped_numeric_summary.py` | grouped numeric summary for website events. |
+| 409 | Customer feedback | `status_counts.py` | status distribution for customer feedback. |
+| 410 | Customer feedback | `numeric_total.py` | numeric total for customer feedback. |
+| 411 | Customer feedback | `numeric_average.py` | numeric average for customer feedback. |
+| 412 | Customer feedback | `numeric_range.py` | numeric range for customer feedback. |
+| 413 | Customer feedback | `duplicate_keys.py` | duplicate identifier detection for customer feedback. |
+| 414 | Customer feedback | `missing_fields.py` | required-field audit for customer feedback. |
+| 415 | Customer feedback | `text_normalization.py` | text normalization for customer feedback. |
+| 416 | Customer feedback | `sorted_records.py` | stable record sorting for customer feedback. |
+| 417 | Customer feedback | `top_values.py` | top-value ranking for customer feedback. |
+| 418 | Customer feedback | `group_counts.py` | group frequency report for customer feedback. |
+| 419 | Customer feedback | `distinct_values.py` | distinct field values for customer feedback. |
+| 420 | Customer feedback | `date_filter.py` | date-window filter for customer feedback. |
+| 421 | Customer feedback | `monthly_rollup.py` | monthly numeric rollup for customer feedback. |
+| 422 | Customer feedback | `percentage_share.py` | group percentage shares for customer feedback. |
+| 423 | Customer feedback | `moving_average.py` | moving-average series for customer feedback. |
+| 424 | Customer feedback | `iqr_outliers.py` | interquartile outlier detection for customer feedback. |
+| 425 | Customer feedback | `nonnegative_validation.py` | non-negative numeric validation for customer feedback. |
+| 426 | Customer feedback | `merge_by_identifier.py` | record merge by identifier for customer feedback. |
+| 427 | Customer feedback | `snapshot_diff.py` | snapshot comparison for customer feedback. |
+| 428 | Customer feedback | `grouped_numeric_summary.py` | grouped numeric summary for customer feedback. |
+| 429 | Product catalog | `status_counts.py` | status distribution for product catalog. |
+| 430 | Product catalog | `numeric_total.py` | numeric total for product catalog. |
+| 431 | Product catalog | `numeric_average.py` | numeric average for product catalog. |
+| 432 | Product catalog | `numeric_range.py` | numeric range for product catalog. |
+| 433 | Product catalog | `duplicate_keys.py` | duplicate identifier detection for product catalog. |
+| 434 | Product catalog | `missing_fields.py` | required-field audit for product catalog. |
+| 435 | Product catalog | `text_normalization.py` | text normalization for product catalog. |
+| 436 | Product catalog | `sorted_records.py` | stable record sorting for product catalog. |
+| 437 | Product catalog | `top_values.py` | top-value ranking for product catalog. |
+| 438 | Product catalog | `group_counts.py` | group frequency report for product catalog. |
+| 439 | Product catalog | `distinct_values.py` | distinct field values for product catalog. |
+| 440 | Product catalog | `date_filter.py` | date-window filter for product catalog. |
+| 441 | Product catalog | `monthly_rollup.py` | monthly numeric rollup for product catalog. |
+| 442 | Product catalog | `percentage_share.py` | group percentage shares for product catalog. |
+| 443 | Product catalog | `moving_average.py` | moving-average series for product catalog. |
+| 444 | Product catalog | `iqr_outliers.py` | interquartile outlier detection for product catalog. |
+| 445 | Product catalog | `nonnegative_validation.py` | non-negative numeric validation for product catalog. |
+| 446 | Product catalog | `merge_by_identifier.py` | record merge by identifier for product catalog. |
+| 447 | Product catalog | `snapshot_diff.py` | snapshot comparison for product catalog. |
+| 448 | Product catalog | `grouped_numeric_summary.py` | grouped numeric summary for product catalog. |
+| 449 | Customer accounts | `status_counts.py` | status distribution for customer accounts. |
+| 450 | Customer accounts | `numeric_total.py` | numeric total for customer accounts. |
+| 451 | Customer accounts | `numeric_average.py` | numeric average for customer accounts. |
+| 452 | Customer accounts | `numeric_range.py` | numeric range for customer accounts. |
+| 453 | Customer accounts | `duplicate_keys.py` | duplicate identifier detection for customer accounts. |
+| 454 | Customer accounts | `missing_fields.py` | required-field audit for customer accounts. |
+| 455 | Customer accounts | `text_normalization.py` | text normalization for customer accounts. |
+| 456 | Customer accounts | `sorted_records.py` | stable record sorting for customer accounts. |
+| 457 | Customer accounts | `top_values.py` | top-value ranking for customer accounts. |
+| 458 | Customer accounts | `group_counts.py` | group frequency report for customer accounts. |
+| 459 | Customer accounts | `distinct_values.py` | distinct field values for customer accounts. |
+| 460 | Customer accounts | `date_filter.py` | date-window filter for customer accounts. |
+| 461 | Customer accounts | `monthly_rollup.py` | monthly numeric rollup for customer accounts. |
+| 462 | Customer accounts | `percentage_share.py` | group percentage shares for customer accounts. |
+| 463 | Customer accounts | `moving_average.py` | moving-average series for customer accounts. |
+| 464 | Customer accounts | `iqr_outliers.py` | interquartile outlier detection for customer accounts. |
+| 465 | Customer accounts | `nonnegative_validation.py` | non-negative numeric validation for customer accounts. |
+| 466 | Customer accounts | `merge_by_identifier.py` | record merge by identifier for customer accounts. |
+| 467 | Customer accounts | `snapshot_diff.py` | snapshot comparison for customer accounts. |
+| 468 | Customer accounts | `grouped_numeric_summary.py` | grouped numeric summary for customer accounts. |
+| 469 | Project portfolio | `status_counts.py` | status distribution for project portfolio. |
+| 470 | Project portfolio | `numeric_total.py` | numeric total for project portfolio. |
+| 471 | Project portfolio | `numeric_average.py` | numeric average for project portfolio. |
+| 472 | Project portfolio | `numeric_range.py` | numeric range for project portfolio. |
+| 473 | Project portfolio | `duplicate_keys.py` | duplicate identifier detection for project portfolio. |
+| 474 | Project portfolio | `missing_fields.py` | required-field audit for project portfolio. |
+| 475 | Project portfolio | `text_normalization.py` | text normalization for project portfolio. |
+| 476 | Project portfolio | `sorted_records.py` | stable record sorting for project portfolio. |
+| 477 | Project portfolio | `top_values.py` | top-value ranking for project portfolio. |
+| 478 | Project portfolio | `group_counts.py` | group frequency report for project portfolio. |
+| 479 | Project portfolio | `distinct_values.py` | distinct field values for project portfolio. |
+| 480 | Project portfolio | `date_filter.py` | date-window filter for project portfolio. |
+| 481 | Project portfolio | `monthly_rollup.py` | monthly numeric rollup for project portfolio. |
+| 482 | Project portfolio | `percentage_share.py` | group percentage shares for project portfolio. |
+| 483 | Project portfolio | `moving_average.py` | moving-average series for project portfolio. |
+| 484 | Project portfolio | `iqr_outliers.py` | interquartile outlier detection for project portfolio. |
+| 485 | Project portfolio | `nonnegative_validation.py` | non-negative numeric validation for project portfolio. |
+| 486 | Project portfolio | `merge_by_identifier.py` | record merge by identifier for project portfolio. |
+| 487 | Project portfolio | `snapshot_diff.py` | snapshot comparison for project portfolio. |
+| 488 | Project portfolio | `grouped_numeric_summary.py` | grouped numeric summary for project portfolio. |
+| 489 | Task register | `status_counts.py` | status distribution for task register. |
+| 490 | Task register | `numeric_total.py` | numeric total for task register. |
+| 491 | Task register | `numeric_average.py` | numeric average for task register. |
+| 492 | Task register | `numeric_range.py` | numeric range for task register. |
+| 493 | Task register | `duplicate_keys.py` | duplicate identifier detection for task register. |
+| 494 | Task register | `missing_fields.py` | required-field audit for task register. |
+| 495 | Task register | `text_normalization.py` | text normalization for task register. |
+| 496 | Task register | `sorted_records.py` | stable record sorting for task register. |
+| 497 | Task register | `top_values.py` | top-value ranking for task register. |
+| 498 | Task register | `group_counts.py` | group frequency report for task register. |
+| 499 | Task register | `distinct_values.py` | distinct field values for task register. |
+| 500 | Task register | `date_filter.py` | date-window filter for task register. |
+| 501 | Task register | `monthly_rollup.py` | monthly numeric rollup for task register. |
+| 502 | Task register | `percentage_share.py` | group percentage shares for task register. |
+| 503 | Task register | `moving_average.py` | moving-average series for task register. |
+| 504 | Task register | `iqr_outliers.py` | interquartile outlier detection for task register. |
+| 505 | Task register | `nonnegative_validation.py` | non-negative numeric validation for task register. |
+| 506 | Task register | `merge_by_identifier.py` | record merge by identifier for task register. |
+| 507 | Task register | `snapshot_diff.py` | snapshot comparison for task register. |
+| 508 | Task register | `grouped_numeric_summary.py` | grouped numeric summary for task register. |
+| 509 | Donation records | `status_counts.py` | status distribution for donation records. |
+| 510 | Donation records | `numeric_total.py` | numeric total for donation records. |
+| 511 | Donation records | `numeric_average.py` | numeric average for donation records. |
+| 512 | Donation records | `numeric_range.py` | numeric range for donation records. |
+| 513 | Donation records | `duplicate_keys.py` | duplicate identifier detection for donation records. |
+| 514 | Donation records | `missing_fields.py` | required-field audit for donation records. |
+| 515 | Donation records | `text_normalization.py` | text normalization for donation records. |
+| 516 | Donation records | `sorted_records.py` | stable record sorting for donation records. |
+| 517 | Donation records | `top_values.py` | top-value ranking for donation records. |
+| 518 | Donation records | `group_counts.py` | group frequency report for donation records. |
+| 519 | Donation records | `distinct_values.py` | distinct field values for donation records. |
+| 520 | Donation records | `date_filter.py` | date-window filter for donation records. |
+| 521 | Donation records | `monthly_rollup.py` | monthly numeric rollup for donation records. |
+| 522 | Donation records | `percentage_share.py` | group percentage shares for donation records. |
+| 523 | Donation records | `moving_average.py` | moving-average series for donation records. |
+| 524 | Donation records | `iqr_outliers.py` | interquartile outlier detection for donation records. |
+| 525 | Donation records | `nonnegative_validation.py` | non-negative numeric validation for donation records. |
+| 526 | Donation records | `merge_by_identifier.py` | record merge by identifier for donation records. |
+| 527 | Donation records | `snapshot_diff.py` | snapshot comparison for donation records. |
+| 528 | Donation records | `grouped_numeric_summary.py` | grouped numeric summary for donation records. |
+| 529 | Energy consumption | `status_counts.py` | status distribution for energy consumption. |
+| 530 | Energy consumption | `numeric_total.py` | numeric total for energy consumption. |
+| 531 | Energy consumption | `numeric_average.py` | numeric average for energy consumption. |
+| 532 | Energy consumption | `numeric_range.py` | numeric range for energy consumption. |
+| 533 | Energy consumption | `duplicate_keys.py` | duplicate identifier detection for energy consumption. |
+| 534 | Energy consumption | `missing_fields.py` | required-field audit for energy consumption. |
+| 535 | Energy consumption | `text_normalization.py` | text normalization for energy consumption. |
+| 536 | Energy consumption | `sorted_records.py` | stable record sorting for energy consumption. |
+| 537 | Energy consumption | `top_values.py` | top-value ranking for energy consumption. |
+| 538 | Energy consumption | `group_counts.py` | group frequency report for energy consumption. |
+| 539 | Energy consumption | `distinct_values.py` | distinct field values for energy consumption. |
+| 540 | Energy consumption | `date_filter.py` | date-window filter for energy consumption. |
+| 541 | Energy consumption | `monthly_rollup.py` | monthly numeric rollup for energy consumption. |
+| 542 | Energy consumption | `percentage_share.py` | group percentage shares for energy consumption. |
+| 543 | Energy consumption | `moving_average.py` | moving-average series for energy consumption. |
+| 544 | Energy consumption | `iqr_outliers.py` | interquartile outlier detection for energy consumption. |
+| 545 | Energy consumption | `nonnegative_validation.py` | non-negative numeric validation for energy consumption. |
+| 546 | Energy consumption | `merge_by_identifier.py` | record merge by identifier for energy consumption. |
+| 547 | Energy consumption | `snapshot_diff.py` | snapshot comparison for energy consumption. |
+| 548 | Energy consumption | `grouped_numeric_summary.py` | grouped numeric summary for energy consumption. |
+| 549 | Fleet trips | `status_counts.py` | status distribution for fleet trips. |
+| 550 | Fleet trips | `numeric_total.py` | numeric total for fleet trips. |
+| 551 | Fleet trips | `numeric_average.py` | numeric average for fleet trips. |
+| 552 | Fleet trips | `numeric_range.py` | numeric range for fleet trips. |
+| 553 | Fleet trips | `duplicate_keys.py` | duplicate identifier detection for fleet trips. |
+| 554 | Fleet trips | `missing_fields.py` | required-field audit for fleet trips. |
+| 555 | Fleet trips | `text_normalization.py` | text normalization for fleet trips. |
+| 556 | Fleet trips | `sorted_records.py` | stable record sorting for fleet trips. |
+| 557 | Fleet trips | `top_values.py` | top-value ranking for fleet trips. |
+| 558 | Fleet trips | `group_counts.py` | group frequency report for fleet trips. |
+| 559 | Fleet trips | `distinct_values.py` | distinct field values for fleet trips. |
+| 560 | Fleet trips | `date_filter.py` | date-window filter for fleet trips. |
+| 561 | Fleet trips | `monthly_rollup.py` | monthly numeric rollup for fleet trips. |
+| 562 | Fleet trips | `percentage_share.py` | group percentage shares for fleet trips. |
+| 563 | Fleet trips | `moving_average.py` | moving-average series for fleet trips. |
+| 564 | Fleet trips | `iqr_outliers.py` | interquartile outlier detection for fleet trips. |
+| 565 | Fleet trips | `nonnegative_validation.py` | non-negative numeric validation for fleet trips. |
+| 566 | Fleet trips | `merge_by_identifier.py` | record merge by identifier for fleet trips. |
+| 567 | Fleet trips | `snapshot_diff.py` | snapshot comparison for fleet trips. |
+| 568 | Fleet trips | `grouped_numeric_summary.py` | grouped numeric summary for fleet trips. |
+| 569 | Training sessions | `status_counts.py` | status distribution for training sessions. |
+| 570 | Training sessions | `numeric_total.py` | numeric total for training sessions. |
+| 571 | Training sessions | `numeric_average.py` | numeric average for training sessions. |
+| 572 | Training sessions | `numeric_range.py` | numeric range for training sessions. |
+| 573 | Training sessions | `duplicate_keys.py` | duplicate identifier detection for training sessions. |
+| 574 | Training sessions | `missing_fields.py` | required-field audit for training sessions. |
+| 575 | Training sessions | `text_normalization.py` | text normalization for training sessions. |
+| 576 | Training sessions | `sorted_records.py` | stable record sorting for training sessions. |
+| 577 | Training sessions | `top_values.py` | top-value ranking for training sessions. |
+| 578 | Training sessions | `group_counts.py` | group frequency report for training sessions. |
+| 579 | Training sessions | `distinct_values.py` | distinct field values for training sessions. |
+| 580 | Training sessions | `date_filter.py` | date-window filter for training sessions. |
+| 581 | Training sessions | `monthly_rollup.py` | monthly numeric rollup for training sessions. |
+| 582 | Training sessions | `percentage_share.py` | group percentage shares for training sessions. |
+| 583 | Training sessions | `moving_average.py` | moving-average series for training sessions. |
+| 584 | Training sessions | `iqr_outliers.py` | interquartile outlier detection for training sessions. |
+| 585 | Training sessions | `nonnegative_validation.py` | non-negative numeric validation for training sessions. |
+| 586 | Training sessions | `merge_by_identifier.py` | record merge by identifier for training sessions. |
+| 587 | Training sessions | `snapshot_diff.py` | snapshot comparison for training sessions. |
+| 588 | Training sessions | `grouped_numeric_summary.py` | grouped numeric summary for training sessions. |

@@ -1,7 +1,7 @@
 """Text normalization for donation records records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.donation_records.text_normalization
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/donation_records/text_normalization.py
 """
 from __future__ import annotations
 import json

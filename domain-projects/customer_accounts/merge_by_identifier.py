@@ -1,7 +1,7 @@
 """Record merge by identifier for customer accounts records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.customer_accounts.merge_by_identifier
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/customer_accounts/merge_by_identifier.py
 """
 from __future__ import annotations
 import json
@@ -30,12 +30,12 @@ def run(records: list[Mapping[str, Any]], **options: Any) -> Any:
     if any(not isinstance(row, Mapping) for row in records): raise TypeError("each record must be a mapping")
     rows = [dict(row) for row in records]
     updates = options.get("updates", [])
-        if not isinstance(updates, list): raise ValueError("updates must be a list")
-        merged = {str(row.get(KEY)): dict(row) for row in rows}
-        for update in updates:
-            if not isinstance(update, dict) or KEY not in update: raise ValueError("each update must contain the identifier")
-            merged.setdefault(str(update[KEY]), {}).update(update)
-        return list(merged.values())
+    if not isinstance(updates, list): raise ValueError("updates must be a list")
+    merged = {str(row.get(KEY)): dict(row) for row in rows}
+    for update in updates:
+        if not isinstance(update, dict) or KEY not in update: raise ValueError("each update must contain the identifier")
+        merged.setdefault(str(update[KEY]), {}).update(update)
+    return list(merged.values())
 
 def main() -> int:
     """Read JSON from stdin and print a JSON result."""

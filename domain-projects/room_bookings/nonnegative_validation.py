@@ -1,7 +1,7 @@
 """Non-negative numeric validation for room bookings records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.room_bookings.nonnegative_validation
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/room_bookings/nonnegative_validation.py
 """
 from __future__ import annotations
 import json

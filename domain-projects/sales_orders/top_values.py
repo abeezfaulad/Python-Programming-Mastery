@@ -1,7 +1,7 @@
 """Top-value ranking for sales orders records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.sales_orders.top_values
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/sales_orders/top_values.py
 """
 from __future__ import annotations
 import json
@@ -30,8 +30,8 @@ def run(records: list[Mapping[str, Any]], **options: Any) -> Any:
     if any(not isinstance(row, Mapping) for row in records): raise TypeError("each record must be a mapping")
     rows = [dict(row) for row in records]
     limit = int(options.get("limit", 10))
-        if limit < 0: raise ValueError("limit must be non-negative")
-        return sorted(rows, key=lambda row: number(row, VALUE, default=0), reverse=True)[:limit]
+    if limit < 0: raise ValueError("limit must be non-negative")
+    return sorted(rows, key=lambda row: number(row, VALUE, default=0), reverse=True)[:limit]
 
 def main() -> int:
     """Read JSON from stdin and print a JSON result."""

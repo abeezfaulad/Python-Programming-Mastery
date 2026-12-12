@@ -1,7 +1,7 @@
 """Text normalization for library loans records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.library_loans.text_normalization
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/library_loans/text_normalization.py
 """
 from __future__ import annotations
 import json

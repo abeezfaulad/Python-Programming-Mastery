@@ -1,7 +1,7 @@
 """Date-window filter for task register records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.task_register.date_filter
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/task_register/date_filter.py
 """
 from __future__ import annotations
 import json
@@ -30,8 +30,8 @@ def run(records: list[Mapping[str, Any]], **options: Any) -> Any:
     if any(not isinstance(row, Mapping) for row in records): raise TypeError("each record must be a mapping")
     rows = [dict(row) for row in records]
     start, end = options.get("start"), options.get("end")
-        if start and end and start > end: raise ValueError("start must not be after end")
-        return [row for row in rows if (not start or str(row.get(DATE, "")) >= start) and (not end or str(row.get(DATE, "")) <= end)]
+    if start and end and start > end: raise ValueError("start must not be after end")
+    return [row for row in rows if (not start or str(row.get(DATE, "")) >= start) and (not end or str(row.get(DATE, "")) <= end)]
 
 def main() -> int:
     """Read JSON from stdin and print a JSON result."""

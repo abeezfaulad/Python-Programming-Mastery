@@ -1,7 +1,7 @@
 """Required-field audit for sales orders records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.sales_orders.missing_fields
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/sales_orders/missing_fields.py
 """
 from __future__ import annotations
 import json
@@ -30,7 +30,7 @@ def run(records: list[Mapping[str, Any]], **options: Any) -> Any:
     if any(not isinstance(row, Mapping) for row in records): raise TypeError("each record must be a mapping")
     rows = [dict(row) for row in records]
     required = (KEY, VALUE, GROUP, DATE, STATUS)
-        return [{"row": i, "missing": [field for field in required if row.get(field) in (None, "")]} for i, row in enumerate(rows) if any(row.get(field) in (None, "") for field in required)]
+    return [{"row": i, "missing": [field for field in required if row.get(field) in (None, "")]} for i, row in enumerate(rows) if any(row.get(field) in (None, "") for field in required)]
 
 def main() -> int:
     """Read JSON from stdin and print a JSON result."""

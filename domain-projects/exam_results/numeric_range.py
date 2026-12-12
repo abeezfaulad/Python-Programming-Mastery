@@ -1,7 +1,7 @@
 """Numeric range for exam results records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.exam_results.numeric_range
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/exam_results/numeric_range.py
 """
 from __future__ import annotations
 import json
@@ -30,7 +30,7 @@ def run(records: list[Mapping[str, Any]], **options: Any) -> Any:
     if any(not isinstance(row, Mapping) for row in records): raise TypeError("each record must be a mapping")
     rows = [dict(row) for row in records]
     values = [number(row, VALUE) for row in rows if row.get(VALUE) is not None]
-        return None if not values else {"minimum": min(values), "maximum": max(values)}
+    return None if not values else {"minimum": min(values), "maximum": max(values)}
 
 def main() -> int:
     """Read JSON from stdin and print a JSON result."""

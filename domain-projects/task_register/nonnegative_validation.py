@@ -1,7 +1,7 @@
 """Non-negative numeric validation for task register records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.task_register.nonnegative_validation
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/task_register/nonnegative_validation.py
 """
 from __future__ import annotations
 import json

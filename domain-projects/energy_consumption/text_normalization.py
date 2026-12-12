@@ -1,7 +1,7 @@
 """Text normalization for energy consumption records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.energy_consumption.text_normalization
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/energy_consumption/text_normalization.py
 """
 from __future__ import annotations
 import json

@@ -1,7 +1,7 @@
 """Interquartile outlier detection for invoices records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.invoices.iqr_outliers
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/invoices/iqr_outliers.py
 """
 from __future__ import annotations
 import json
@@ -30,14 +30,16 @@ def run(records: list[Mapping[str, Any]], **options: Any) -> Any:
     if any(not isinstance(row, Mapping) for row in records): raise TypeError("each record must be a mapping")
     rows = [dict(row) for row in records]
     values = sorted((number(row, VALUE), i) for i, row in enumerate(rows) if row.get(VALUE) is not None)
-        if len(values) < 4: return []
-        nums = [item[0] for item in values]
-        def median(seq):
-            n = len(seq); mid = n // 2
-            return seq[mid] if n % 2 else (seq[mid-1] + seq[mid]) / 2
-        lower, upper = median(nums[:len(nums)//2]), median(nums[(len(nums)+1)//2:])
-        spread = upper - lower; low, high = lower - 1.5 * spread, upper + 1.5 * spread
-        return [{"row": i, "value": value} for value, i in values if value < low or value > high]
+    if len(values) < 4: return []
+    nums = [item[0] for item in values]
+    def median(seq):
+        n = len(seq); mid = n // 2
+        return seq[mid] if n % 2 else (seq[mid-1] + seq[mid]) / 2
+    lower = median(nums[:len(nums)//2])
+    upper = median(nums[(len(nums)+1)//2:])
+    spread = upper - lower
+    low, high = lower - 1.5 * spread, upper + 1.5 * spread
+    return [{"row": i, "value": value} for value, i in values if value < low or value > high]
 
 def main() -> int:
     """Read JSON from stdin and print a JSON result."""

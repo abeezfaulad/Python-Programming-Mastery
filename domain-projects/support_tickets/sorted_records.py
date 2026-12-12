@@ -1,7 +1,7 @@
 """Stable record sorting for support tickets records.
 
-JSON input: a list of records, or an object with records and operation options.
-Run: python -m domain_projects.support_tickets.sorted_records
+Reads JSON records from stdin and prints a JSON report.
+Run: python domain-projects/support_tickets/sorted_records.py
 """
 from __future__ import annotations
 import json
