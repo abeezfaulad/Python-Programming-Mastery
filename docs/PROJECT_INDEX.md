@@ -1122,3 +1122,21 @@ Each of 25 domains has 20 independent utilities for validation, analysis, report
 | 586 | Training sessions | `merge_by_identifier.py` | record merge by identifier for training sessions. |
 | 587 | Training sessions | `snapshot_diff.py` | snapshot comparison for training sessions. |
 | 588 | Training sessions | `grouped_numeric_summary.py` | grouped numeric summary for training sessions. |
+
+
+## Subject-library batch — 12 new programs
+
+| # | Library | Program | Focus |
+|---:|---|---|---|
+| 589 | math-toolkit | `gcd.py` | Greatest common divisor for integer sequences. |
+| 590 | math-toolkit | `fibonacci.py` | Generate a finite Fibonacci sequence. |
+| 591 | math-toolkit | `perfect_number.py` | Test a number against the sum of its proper divisors. |
+| 592 | math-toolkit | `prime_sieve.py` | Generate primes with the Sieve of Eratosthenes. |
+| 593 | text-processing | `edit_distance.py` | Compute Levenshtein distance with rolling-row memory. |
+| 594 | text-processing | `run_length_encode.py` | Encode consecutive repeated Unicode characters. |
+| 595 | text-processing | `common_prefix.py` | Find the longest shared string prefix. |
+| 596 | text-processing | `word_frequency.py` | Count Unicode word frequencies. |
+| 597 | datetime-tools | `business_days.py` | Count working days while excluding holidays. |
+| 598 | datetime-tools | `add_months.py` | Add calendar months with month-end clamping. |
+| 599 | datetime-tools | `age_on_date.py` | Calculate completed years of age on a reference date. |
+| 600 | datetime-tools | `interval_overlap.py` | Measure overlap between half-open numeric intervals. |
