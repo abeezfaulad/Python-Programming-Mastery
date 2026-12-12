@@ -5,8 +5,8 @@ A structured, continuously expanding Python learning and engineering repository.
 ## Roadmap
 
 - **Current milestone:** 3,000 implemented programs; this is not a permanent maximum.
-- **Current implemented projects:** 600 (588 existing + 12 new subject-library programs).
-- **Remaining to milestone:** 2,400.
+- **Current implemented projects:** 640 (600 existing + 40 new subject-library programs).
+- **Remaining to milestone:** 2,360.
 - **Daily expansion:** 20 new, non-duplicate projects per successful run.
 - **Quality:** runnable code, input validation, useful errors, type hints where appropriate, and tests for non-trivial logic.
 - **Naming:** descriptive filenames without numeric prefixes.
@@ -14,7 +14,7 @@ A structured, continuously expanding Python learning and engineering repository.
 ## Structure
 
 - `fundamentals/` — syntax, control flow, functions, modules
-- `libraries/` — reusable modules, grouped into subject-specific folders such as `math-toolkit/`, `text-processing/`, and `datetime-tools/`
+- `libraries/` — reusable modules, grouped into subject-specific folders such as `math-toolkit/`, `text-processing/`, and `datetime-tools/`, `statistics-tools/`, `collections-tools/`, `path-tools/`, and `encoding-tools/`
 - `data-structures/` — practical implementations
 - `algorithms/` — searching, sorting, recursion, optimization
 - `object-oriented/` — classes, composition, design patterns

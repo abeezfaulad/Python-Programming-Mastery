@@ -1140,3 +1140,49 @@ Each of 25 domains has 20 independent utilities for validation, analysis, report
 | 598 | datetime-tools | `add_months.py` | Add calendar months with month-end clamping. |
 | 599 | datetime-tools | `age_on_date.py` | Calculate completed years of age on a reference date. |
 | 600 | datetime-tools | `interval_overlap.py` | Measure overlap between half-open numeric intervals. |
+
+
+## Subject-library batch — 40 new programs
+
+| # | Library | Program | Focus |
+|---:|---|---|---|
+| 601 | statistics-tools | `weighted_median.py` | weighted median utility. |
+| 602 | statistics-tools | `trimmed_mean.py` | trimmed mean utility. |
+| 603 | statistics-tools | `root_mean_square.py` | root mean square utility. |
+| 604 | statistics-tools | `standard_error.py` | standard error utility. |
+| 605 | statistics-tools | `z_scores.py` | z scores utility. |
+| 606 | statistics-tools | `linear_interpolate.py` | linear interpolate utility. |
+| 607 | statistics-tools | `histogram_bins.py` | histogram bins utility. |
+| 608 | statistics-tools | `geometric_mean.py` | geometric mean utility. |
+| 609 | statistics-tools | `harmonic_mean.py` | harmonic mean utility. |
+| 610 | statistics-tools | `normalize_minmax.py` | normalize minmax utility. |
+| 611 | collections-tools | `chunked.py` | chunked utility. |
+| 612 | collections-tools | `rotate_sequence.py` | rotate sequence utility. |
+| 613 | collections-tools | `flatten_once.py` | flatten once utility. |
+| 614 | collections-tools | `stable_unique.py` | stable unique utility. |
+| 615 | collections-tools | `partition_by.py` | partition by utility. |
+| 616 | collections-tools | `transpose_matrix.py` | transpose matrix utility. |
+| 617 | collections-tools | `pairwise_cycle.py` | pairwise cycle utility. |
+| 618 | collections-tools | `dict_invert.py` | dict invert utility. |
+| 619 | collections-tools | `merge_sorted.py` | merge sorted utility. |
+| 620 | collections-tools | `sliding_windows.py` | sliding windows utility. |
+| 621 | path-tools | `directory_size.py` | directory size utility. |
+| 622 | path-tools | `find_empty_files.py` | find empty files utility. |
+| 623 | path-tools | `extension_counts.py` | extension counts utility. |
+| 624 | path-tools | `safe_child_path.py` | safe child path utility. |
+| 625 | path-tools | `newest_file.py` | newest file utility. |
+| 626 | path-tools | `relative_paths.py` | relative paths utility. |
+| 627 | path-tools | `sanitize_filename.py` | sanitize filename utility. |
+| 628 | path-tools | `duplicate_file_hashes.py` | duplicate file hashes utility. |
+| 629 | path-tools | `tree_manifest.py` | tree manifest utility. |
+| 630 | path-tools | `recent_files.py` | recent files utility. |
+| 631 | encoding-tools | `base64_encode_text.py` | base64 encode text utility. |
+| 632 | encoding-tools | `base64_decode_text.py` | base64 decode text utility. |
+| 633 | encoding-tools | `url_encode_component.py` | url encode component utility. |
+| 634 | encoding-tools | `url_decode_component.py` | url decode component utility. |
+| 635 | encoding-tools | `hex_encode.py` | hex encode utility. |
+| 636 | encoding-tools | `hex_decode.py` | hex decode utility. |
+| 637 | encoding-tools | `utf8_byte_length.py` | utf8 byte length utility. |
+| 638 | encoding-tools | `unicode_codepoints.py` | unicode codepoints utility. |
+| 639 | encoding-tools | `csv_cell_escape.py` | csv cell escape utility. |
+| 640 | encoding-tools | `json_canonical_text.py` | json canonical text utility. |
