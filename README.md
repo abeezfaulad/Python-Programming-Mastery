@@ -4,16 +4,17 @@ A structured, continuously expanding Python learning and engineering repository.
 
 ## Roadmap
 
-- **Long-term direction:** continuous expansion with no fixed maximum; 2,500 is an initial milestone, not a cap.
-- **Current implemented projects:** 588 (88 existing + 500 domain-specific utilities in this expansion).
-- **Daily expansion:** 20 new, non-duplicate projects/programs per successful run.
+- **Current milestone:** 3,000 implemented programs; this is not a permanent maximum.
+- **Current implemented projects:** 600 (588 existing + 12 new subject-library programs).
+- **Remaining to milestone:** 2,400.
+- **Daily expansion:** 20 new, non-duplicate projects per successful run.
 - **Quality:** runnable code, input validation, useful errors, type hints where appropriate, and tests for non-trivial logic.
 - **Naming:** descriptive filenames without numeric prefixes.
 
 ## Structure
 
 - `fundamentals/` — syntax, control flow, functions, modules
-- `libraries/` — reusable modular components
+- `libraries/` — reusable modules, grouped into subject-specific folders such as `math-toolkit/`, `text-processing/`, and `datetime-tools/`
 - `data-structures/` — practical implementations
 - `algorithms/` — searching, sorting, recursion, optimization
 - `object-oriented/` — classes, composition, design patterns
@@ -23,17 +24,6 @@ A structured, continuously expanding Python learning and engineering repository.
 - `domain-projects/` — domain-specific record processing, validation, analytics, and reporting utilities
 - `tests/` — automated tests
 - `docs/` — guides and project catalog
-
-## Learning progression
-
-1. Core Python and computational thinking
-2. Functions, modules, exceptions, and clean code
-3. Collections, data structures, and algorithms
-4. Object-oriented and data-oriented design
-5. Files, persistence, APIs, and databases
-6. Testing, debugging, packaging, and tooling
-7. Automation and command-line applications
-8. Integrated applications and performance
 
 ## Run
 
