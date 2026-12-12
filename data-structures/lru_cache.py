@@ -2,23 +2,27 @@
 
 Run this module directly to see a small example.
 """
-
 from collections import OrderedDict
 
+
 class LRUCache:
-    def __init__(self, capacity):
-        if capacity <= 0:
-            raise ValueError('capacity must be positive')
+    """A fixed-capacity cache that evicts the least recently used item."""
+
+    def __init__(self, capacity: int):
+        if not isinstance(capacity, int) or isinstance(capacity, bool) or capacity <= 0:
+            raise ValueError("capacity must be a positive integer")
         self.capacity = capacity
         self._items = OrderedDict()
 
     def get(self, key, default=None):
+        """Return a value and mark its key as recently used."""
         if key not in self._items:
             return default
         self._items.move_to_end(key)
         return self._items[key]
 
-    def put(self, key, value):
+    def put(self, key, value) -> None:
+        """Insert or replace a value, evicting the oldest item if needed."""
         self._items[key] = value
         self._items.move_to_end(key)
         if len(self._items) > self.capacity:
@@ -26,4 +30,6 @@ class LRUCache:
 
 
 if __name__ == "__main__":
-    print(cache = LRUCache(2); cache.put('a', 1); cache.get('a'))
+    cache = LRUCache(2)
+    cache.put("a", 1)
+    print(cache.get("a"))
