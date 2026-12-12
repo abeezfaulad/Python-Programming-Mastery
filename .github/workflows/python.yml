@@ -26,4 +26,4 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - run: python -m pip install --upgrade pip pytest
       - run: python -m pytest -q
-      - run: python -m compileall -q fundamentals libraries data-structures algorithms object-oriented files-and-data applications automation
+      - run: python -m compileall -q fundamentals libraries data-structures algorithms object-oriented files-and-data applications automation domain-projects

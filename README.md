@@ -4,8 +4,8 @@ A structured, continuously expanding Python learning and engineering repository.
 
 ## Roadmap
 
-- **Long-term target:** 2,500 distinct modular and application projects.
-- **Current implemented projects:** 88.
+- **Long-term direction:** continuous expansion with no fixed maximum; 2,500 is an initial milestone, not a cap.
+- **Current implemented projects:** 588 (88 existing + 500 domain-specific utilities in this expansion).
 - **Daily expansion:** 20 new, non-duplicate projects/programs per successful run.
 - **Quality:** runnable code, input validation, useful errors, type hints where appropriate, and tests for non-trivial logic.
 - **Naming:** descriptive filenames without numeric prefixes.
@@ -20,6 +20,7 @@ A structured, continuously expanding Python learning and engineering repository.
 - `files-and-data/` — files, CSV, JSON, databases
 - `automation/` — safe file, text, configuration, and command-line utilities
 - `applications/` — complete practical applications
+- `domain-projects/` — domain-specific record processing, validation, analytics, and reporting utilities
 - `tests/` — automated tests
 - `docs/` — guides and project catalog
 
@@ -41,6 +42,6 @@ Run tests with `python -m pytest`.
 
 ## Quality and counting policy
 
-Only distinct, implemented, runnable projects count toward the 2,500-project target. No placeholders, duplicate variants, or documentation-only entries. Keep filenames descriptive and unnumbered. Update [the project index](docs/PROJECT_INDEX.md) with every batch and validate code before committing.
+Only distinct, implemented, runnable projects count toward milestones; there is no maximum project count. No placeholders, duplicate variants, or documentation-only entries. Keep filenames descriptive and unnumbered. Update [the project index](docs/PROJECT_INDEX.md) with every batch and validate code before committing.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution standards.
