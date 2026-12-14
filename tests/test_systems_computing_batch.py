@@ -113,7 +113,7 @@ def test_all_new_programs_import_and_run():
         assert callable(module.run) and module.run({}) is not None
 
 def test_interval_conflict_detection():
-    path=ROOT/"applications"/"numerical_methods"/"piecewise_linear_interpolator.py"
+    path=ROOT/"applications"/"numerical_methods"/"monte_carlo_pi.py"
     spec=importlib.util.spec_from_file_location("overlap_check",path)
     module=importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
     assert module.run({"intervals":[[0,4],[3,6],[7,9]]})["count"]==1
