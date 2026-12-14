@@ -10,9 +10,9 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     remaining=list(data['stops']); current=data['start']; ordered=[]
-        while remaining:
-            nxt=min(remaining,key=lambda p:math.dist(current,p['coordinate'])); ordered.append(nxt); current=nxt['coordinate']; remaining.remove(nxt)
-        return ordered
+    while remaining:
+        nxt=min(remaining,key=lambda p:math.dist(current,p['coordinate'])); ordered.append(nxt); current=nxt['coordinate']; remaining.remove(nxt)
+    return ordered
 
 
 def main() -> None:

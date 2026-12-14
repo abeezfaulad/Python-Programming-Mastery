@@ -10,9 +10,9 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     f=lambda x:sum(float(c)*x**(len(data['coefficients'])-i-1) for i,c in enumerate(data['coefficients'])); lo,hi=map(float,data['interval']);
-        if f(lo)*f(hi)>0: raise ValueError('interval must bracket a sign change')
-        for _ in range(int(data.get('iterations',80))): mid=(lo+hi)/2; lo,hi=(mid,hi) if f(lo)*f(mid)<=0 else (lo,mid)
-        return (lo+hi)/2
+    if f(lo)*f(hi)>0: raise ValueError('interval must bracket a sign change')
+    for _ in range(int(data.get('iterations',80))): mid=(lo+hi)/2; lo,hi=(mid,hi) if f(lo)*f(mid)<=0 else (lo,mid)
+    return (lo+hi)/2
 
 
 def main() -> None:

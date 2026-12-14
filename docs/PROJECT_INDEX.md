@@ -1397,3 +1397,109 @@ Each of 25 domains has 20 independent utilities for validation, analysis, report
 | 839 | applications/web_api | `retry_delay_plan.py` | retry delay plan application. |
 | 840 | applications/web_api | `url_component_parser.py` | url component parser application. |
 | 841 | applications/web_api | `webhook_signature_verifier.py` | webhook signature verifier application. |
+
+## Expanded practical application batch — 101 programs
+
+| # | Area | Program | Focus |
+|---:|---|---|---|
+| 842 | applications/accessibility | `accessible_table_checker.py` | accessible table checker application. |
+| 843 | applications/accessibility | `alt_text_audit.py` | alt text audit application. |
+| 844 | applications/accessibility | `aria_attribute_audit.py` | aria attribute audit application. |
+| 845 | applications/accessibility | `caption_coverage_report.py` | caption coverage report application. |
+| 846 | applications/accessibility | `contrast_ratio_calculator.py` | contrast ratio calculator application. |
+| 847 | applications/accessibility | `focus_order_checker.py` | focus order checker application. |
+| 848 | applications/accessibility | `font_scale_converter.py` | font scale converter application. |
+| 849 | applications/accessibility | `form_label_audit.py` | form label audit application. |
+| 850 | applications/accessibility | `heading_hierarchy_audit.py` | heading hierarchy audit application. |
+| 851 | applications/accessibility | `link_text_audit.py` | link text audit application. |
+| 852 | applications/agriculture | `cold_storage_capacity.py` | cold storage capacity application. |
+| 853 | applications/agriculture | `crop_rotation_planner.py` | crop rotation planner application. |
+| 854 | applications/agriculture | `field_area_converter.py` | field area converter application. |
+| 855 | applications/agriculture | `greenhouse_temperature_report.py` | greenhouse temperature report application. |
+| 856 | applications/agriculture | `harvest_schedule_sorter.py` | harvest schedule sorter application. |
+| 857 | applications/agriculture | `harvest_yield_report.py` | harvest yield report application. |
+| 858 | applications/agriculture | `irrigation_volume_calculator.py` | irrigation volume calculator application. |
+| 859 | applications/agriculture | `produce_grade_summary.py` | produce grade summary application. |
+| 860 | applications/agriculture | `seed_rate_calculator.py` | seed rate calculator application. |
+| 861 | applications/agriculture | `soil_ph_audit.py` | soil ph audit application. |
+| 862 | applications/ecommerce | `coupon_validator.py` | coupon validator application. |
+| 863 | applications/ecommerce | `order_status_dashboard.py` | order status dashboard application. |
+| 864 | applications/ecommerce | `price_history_summary.py` | price history summary application. |
+| 865 | applications/ecommerce | `product_feed_normalizer.py` | product feed normalizer application. |
+| 866 | applications/ecommerce | `product_offer_comparator.py` | product offer comparator application. |
+| 867 | applications/ecommerce | `return_window_checker.py` | return window checker application. |
+| 868 | applications/ecommerce | `review_rating_summary.py` | review rating summary application. |
+| 869 | applications/ecommerce | `shipping_cost_estimator.py` | shipping cost estimator application. |
+| 870 | applications/ecommerce | `shopping_cart_total.py` | shopping cart total application. |
+| 871 | applications/ecommerce | `stock_alert_report.py` | stock alert report application. |
+| 872 | applications/events | `attendee_checkin_report.py` | attendee checkin report application. |
+| 873 | applications/events | `badge_name_generator.py` | badge name generator application. |
+| 874 | applications/events | `event_checklist_status.py` | event checklist status application. |
+| 875 | applications/events | `event_cost_per_attendee.py` | event cost per attendee application. |
+| 876 | applications/events | `event_feedback_summary.py` | event feedback summary application. |
+| 877 | applications/events | `rsvp_summary.py` | rsvp summary application. |
+| 878 | applications/events | `session_schedule_checker.py` | session schedule checker application. |
+| 879 | applications/events | `speaker_slot_allocator.py` | speaker slot allocator application. |
+| 880 | applications/events | `ticket_revenue_report.py` | ticket revenue report application. |
+| 881 | applications/events | `volunteer_shift_allocator.py` | volunteer shift allocator application. |
+| 882 | applications/home_management | `chore_rotation.py` | chore rotation application. |
+| 883 | applications/home_management | `grocery_list_merger.py` | grocery list merger application. |
+| 884 | applications/home_management | `home_inventory_value.py` | home inventory value application. |
+| 885 | applications/home_management | `household_task_summary.py` | household task summary application. |
+| 886 | applications/home_management | `maintenance_scheduler.py` | maintenance scheduler application. |
+| 887 | applications/home_management | `paint_quantity_estimator.py` | paint quantity estimator application. |
+| 888 | applications/home_management | `pantry_expiry_report.py` | pantry expiry report application. |
+| 889 | applications/home_management | `plant_care_calendar.py` | plant care calendar application. |
+| 890 | applications/home_management | `room_area_calculator.py` | room area calculator application. |
+| 891 | applications/home_management | `utility_bill_splitter.py` | utility bill splitter application. |
+| 892 | applications/language | `acronym_expander.py` | acronym expander application. |
+| 893 | applications/language | `character_ngram_counter.py` | character ngram counter application. |
+| 894 | applications/language | `lexical_diversity.py` | lexical diversity application. |
+| 895 | applications/language | `ngram_counter.py` | ngram counter application. |
+| 896 | applications/language | `palindrome_phrase_checker.py` | palindrome phrase checker application. |
+| 897 | applications/language | `punctuation_density.py` | punctuation density application. |
+| 898 | applications/language | `repeated_phrase_finder.py` | repeated phrase finder application. |
+| 899 | applications/language | `sentence_case_converter.py` | sentence case converter application. |
+| 900 | applications/language | `text_script_counter.py` | text script counter application. |
+| 901 | applications/language | `vocabulary_level_report.py` | vocabulary level report application. |
+| 902 | applications/logistics | `delivery_eta_calculator.py` | delivery eta calculator application. |
+| 903 | applications/logistics | `delivery_manifest_builder.py` | delivery manifest builder application. |
+| 904 | applications/logistics | `delivery_status_classifier.py` | delivery status classifier application. |
+| 905 | applications/logistics | `fleet_maintenance_tracker.py` | fleet maintenance tracker application. |
+| 906 | applications/logistics | `load_capacity_planner.py` | load capacity planner application. |
+| 907 | applications/logistics | `parcel_volumetric_weight.py` | parcel volumetric weight application. |
+| 908 | applications/logistics | `route_stop_optimizer.py` | route stop optimizer application. |
+| 909 | applications/logistics | `shipment_tracking_timeline.py` | shipment tracking timeline application. |
+| 910 | applications/logistics | `vehicle_fuel_report.py` | vehicle fuel report application. |
+| 911 | applications/logistics | `vehicle_trip_cost.py` | vehicle trip cost application. |
+| 912 | applications/math | `bisection_root_finder.py` | bisection root finder application. |
+| 913 | applications/math | `combination_calculator.py` | combination calculator application. |
+| 914 | applications/math | `fibonacci_sequence.py` | fibonacci sequence application. |
+| 915 | applications/math | `gcd_lcm_calculator.py` | gcd lcm calculator application. |
+| 916 | applications/math | `modular_power_calculator.py` | modular power calculator application. |
+| 917 | applications/math | `numerical_derivative.py` | numerical derivative application. |
+| 918 | applications/math | `permutation_calculator.py` | permutation calculator application. |
+| 919 | applications/math | `prime_factorization.py` | prime factorization application. |
+| 920 | applications/math | `trapezoidal_integrator.py` | trapezoidal integrator application. |
+| 921 | applications/math | `two_by_two_linear_solver.py` | two by two linear solver application. |
+| 922 | applications/monitoring | `error_budget_burn_rate.py` | error budget burn rate application. |
+| 923 | applications/monitoring | `event_rate_calculator.py` | event rate calculator application. |
+| 924 | applications/monitoring | `heartbeat_gap_detector.py` | heartbeat gap detector application. |
+| 925 | applications/monitoring | `latency_summary_report.py` | latency summary report application. |
+| 926 | applications/monitoring | `log_window_aggregator.py` | log window aggregator application. |
+| 927 | applications/monitoring | `metric_delta_report.py` | metric delta report application. |
+| 928 | applications/monitoring | `metric_threshold_alerts.py` | metric threshold alerts application. |
+| 929 | applications/monitoring | `queue_depth_alert.py` | queue depth alert application. |
+| 930 | applications/monitoring | `resource_usage_summary.py` | resource usage summary application. |
+| 931 | applications/monitoring | `rolling_average_monitor.py` | rolling average monitor application. |
+| 932 | applications/research | `bibtex_key_builder.py` | bibtex key builder application. |
+| 933 | applications/research | `citation_count_report.py` | citation count report application. |
+| 934 | applications/research | `data_dictionary_builder.py` | data dictionary builder application. |
+| 935 | applications/research | `dataset_version_manifest.py` | dataset version manifest application. |
+| 936 | applications/research | `experiment_group_randomizer.py` | experiment group randomizer application. |
+| 937 | applications/research | `likert_scale_summary.py` | likert scale summary application. |
+| 938 | applications/research | `paper_reading_queue.py` | paper reading queue application. |
+| 939 | applications/research | `research_progress_report.py` | research progress report application. |
+| 940 | applications/research | `response_anonymizer.py` | response anonymizer application. |
+| 941 | applications/research | `sample_size_margin.py` | sample size margin application. |
+| 942 | applications/research | `survey_response_summary.py` | survey response summary application. |

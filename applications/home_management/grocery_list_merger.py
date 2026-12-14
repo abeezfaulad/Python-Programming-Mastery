@@ -10,9 +10,9 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     totals=defaultdict(float)
-        for group in data['lists']:
-            for item,qty in group.items(): totals[item]+=float(qty)
-        return dict(sorted(totals.items()))
+    for group in data['lists']:
+        for item,qty in group.items(): totals[item]+=float(qty)
+    return dict(sorted(totals.items()))
 
 
 def main() -> None:

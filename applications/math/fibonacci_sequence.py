@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     n=max(0,int(data['n'])); a,b=0,1; out=[]
-        for _ in range(n): out.append(a); a,b=b,a+b
-        return out
+    for _ in range(n): out.append(a); a,b=b,a+b
+    return out
 
 
 def main() -> None:

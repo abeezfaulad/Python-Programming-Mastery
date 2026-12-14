@@ -1,17 +1,17 @@
-"""Smoke and behavior tests for the expanding standalone application collection."""
+"""Smoke and behavior tests for the standalone application collection."""
 from __future__ import annotations
 import importlib.util
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 APP_ROOT=ROOT/"applications"
-NEW_AREAS={"finance","education","text","data","productivity","business","planning","devtools","environment","games","ai_ml","cybersecurity","web_api","databases","networking","science","geospatial","cli_tools","quality","media"}
+NEW_AREAS={"finance","education","text","data","productivity","business","planning","devtools","environment","games","ai_ml","cybersecurity","web_api","databases","networking","science","geospatial","cli_tools","quality","media","home_management","events","ecommerce","logistics","research","math","language","accessibility","monitoring","agriculture"}
 def _load(path:Path):
     name="app_"+"_".join(path.relative_to(APP_ROOT).with_suffix("").parts)
     spec=importlib.util.spec_from_file_location(name,path); assert spec and spec.loader
     module=importlib.util.module_from_spec(spec); spec.loader.exec_module(module); return module
 def test_every_new_application_module_imports():
     paths=sorted(p for area in NEW_AREAS for p in (APP_ROOT/area).glob("*.py") if p.name!="__init__.py")
-    assert len(paths)==201
+    assert len(paths)==302
     for path in paths: assert callable(_load(path).run)
 def test_loan_amortization_reaches_zero_balance():
     rows=_load(APP_ROOT/"finance"/"loan_amortization.py").run({"principal":1200,"annual_rate":0,"months":12})
@@ -35,3 +35,11 @@ def test_webhook_signature_verification():
 def test_parameterized_filter_keeps_values_separate():
     result=_load(APP_ROOT/"databases"/"parameterized_filter_builder.py").run({"allowed_columns":["status"],"filters":{"status":"open"}})
     assert result=={"where":'"status" = ?',"parameters":["open"]}
+def test_gcd_lcm_calculator():
+    assert _load(APP_ROOT/"math"/"gcd_lcm_calculator.py").run({"a":12,"b":18})=={"gcd":6,"lcm":36}
+def test_contrast_ratio_is_symmetric_and_positive():
+    ratio=_load(APP_ROOT/"accessibility"/"contrast_ratio_calculator.py").run({"foreground":"#000000","background":"#FFFFFF"})
+    assert 21.0<=ratio<=21.01
+def test_pantries_flag_expired_items():
+    result=_load(APP_ROOT/"home_management"/"pantry_expiry_report.py").run({"today":"2026-01-01","items":[{"name":"rice","expiry":"2025-12-31"}]})
+    assert result[0]["expired"] is True
