@@ -1,19 +1,20 @@
-"""Compare invited attendees with check-in records. Accepts a JSON object on standard input."""
-
+"""Summarize attendee check-ins by ticket type. Run with a JSON object on standard input."""
 from __future__ import annotations
-import csv, hashlib, json, math, random, re, statistics, unicodedata
-from collections import Counter, defaultdict, deque
+import json, math, re, statistics
+from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
+from pathlib import Path
 from typing import Any
 
 
 def run(data: dict[str, Any]) -> Any:
-    """Run this focused application."""
-    invited=set(data['invited']); checked=set(data['checked_in']); return {'checked_in':sorted(invited&checked),'not_arrived':sorted(invited-checked),'unexpected':sorted(checked-invited)}
+    """Execute the attendee checkin report workflow."""
+    return {'checked_in':sum(bool(x.get('checked_in')) for x in data['attendees']),'by_type':dict(Counter(x['ticket_type'] for x in data['attendees'] if x.get('checked_in')))}
 
 
 def main() -> None:
-    print(json.dumps(run(json.load(__import__('sys').stdin)), indent=2, default=str))
+    import sys
+    print(json.dumps(run(json.load(sys.stdin)), indent=2, default=str))
 
 
 if __name__ == "__main__":

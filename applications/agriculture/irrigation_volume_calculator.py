@@ -1,19 +1,20 @@
-"""Calculate irrigation volume from area and application depth. Accepts a JSON object on standard input."""
-
+"""Estimate irrigation volume from area and water depth. Run with a JSON object on standard input."""
 from __future__ import annotations
-import csv, hashlib, json, math, random, re, statistics, unicodedata
-from collections import Counter, defaultdict, deque
+import json, math, re, statistics
+from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta
+from pathlib import Path
 from typing import Any
 
 
 def run(data: dict[str, Any]) -> Any:
-    """Run this focused application."""
-    return float(data['area_square_metres'])*float(data['depth_mm'])
+    """Execute the irrigation volume calculator workflow."""
+    return float(data['area_hectares'])*10000*float(data['depth_mm'])/1000
 
 
 def main() -> None:
-    print(json.dumps(run(json.load(__import__('sys').stdin)), indent=2, default=str))
+    import sys
+    print(json.dumps(run(json.load(sys.stdin)), indent=2, default=str))
 
 
 if __name__ == "__main__":
