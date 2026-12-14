@@ -2080,3 +2080,1106 @@ Each of 25 domains has 20 independent utilities for validation, analysis, report
 | 1489 | applications/network_analysis | `firewall_rule_matcher.py` | Practical network analysis utility |
 | 1490 | applications/network_analysis | `endpoint_inventory_diff.py` | Practical network analysis utility |
 | 1491 | applications/network_analysis | `network_capacity_forecast.py` | Practical network analysis utility |
+
+## One-stretch expansion — 1,000 projects
+
+| 1492 | project-lab/agriculture | `metric_profile.py` | summarize numeric measurements |
+| 1493 | project-lab/agriculture | `threshold_audit.py` | classify observations against an operational threshold |
+| 1494 | project-lab/agriculture | `rolling_trend.py` | calculate a rolling average and direction |
+| 1495 | project-lab/agriculture | `frequency_audit.py` | count categorical observations and rank common values |
+| 1496 | project-lab/agriculture | `record_validator.py` | validate required fields and report invalid records |
+| 1497 | project-lab/agriculture | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1498 | project-lab/agriculture | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1499 | project-lab/agriculture | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1500 | project-lab/agriculture | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1501 | project-lab/agriculture | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1502 | project-lab/agriculture | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1503 | project-lab/aquaculture | `metric_profile.py` | summarize numeric measurements |
+| 1504 | project-lab/aquaculture | `threshold_audit.py` | classify observations against an operational threshold |
+| 1505 | project-lab/aquaculture | `rolling_trend.py` | calculate a rolling average and direction |
+| 1506 | project-lab/aquaculture | `frequency_audit.py` | count categorical observations and rank common values |
+| 1507 | project-lab/aquaculture | `record_validator.py` | validate required fields and report invalid records |
+| 1508 | project-lab/aquaculture | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1509 | project-lab/aquaculture | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1510 | project-lab/aquaculture | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1511 | project-lab/aquaculture | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1512 | project-lab/aquaculture | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1513 | project-lab/aquaculture | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1514 | project-lab/astronomy | `metric_profile.py` | summarize numeric measurements |
+| 1515 | project-lab/astronomy | `threshold_audit.py` | classify observations against an operational threshold |
+| 1516 | project-lab/astronomy | `rolling_trend.py` | calculate a rolling average and direction |
+| 1517 | project-lab/astronomy | `frequency_audit.py` | count categorical observations and rank common values |
+| 1518 | project-lab/astronomy | `record_validator.py` | validate required fields and report invalid records |
+| 1519 | project-lab/astronomy | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1520 | project-lab/astronomy | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1521 | project-lab/astronomy | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1522 | project-lab/astronomy | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1523 | project-lab/astronomy | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1524 | project-lab/astronomy | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1525 | project-lab/automotive | `metric_profile.py` | summarize numeric measurements |
+| 1526 | project-lab/automotive | `threshold_audit.py` | classify observations against an operational threshold |
+| 1527 | project-lab/automotive | `rolling_trend.py` | calculate a rolling average and direction |
+| 1528 | project-lab/automotive | `frequency_audit.py` | count categorical observations and rank common values |
+| 1529 | project-lab/automotive | `record_validator.py` | validate required fields and report invalid records |
+| 1530 | project-lab/automotive | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1531 | project-lab/automotive | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1532 | project-lab/automotive | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1533 | project-lab/automotive | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1534 | project-lab/automotive | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1535 | project-lab/automotive | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1536 | project-lab/aviation | `metric_profile.py` | summarize numeric measurements |
+| 1537 | project-lab/aviation | `threshold_audit.py` | classify observations against an operational threshold |
+| 1538 | project-lab/aviation | `rolling_trend.py` | calculate a rolling average and direction |
+| 1539 | project-lab/aviation | `frequency_audit.py` | count categorical observations and rank common values |
+| 1540 | project-lab/aviation | `record_validator.py` | validate required fields and report invalid records |
+| 1541 | project-lab/aviation | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1542 | project-lab/aviation | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1543 | project-lab/aviation | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1544 | project-lab/aviation | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1545 | project-lab/aviation | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1546 | project-lab/aviation | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1547 | project-lab/banking | `metric_profile.py` | summarize numeric measurements |
+| 1548 | project-lab/banking | `threshold_audit.py` | classify observations against an operational threshold |
+| 1549 | project-lab/banking | `rolling_trend.py` | calculate a rolling average and direction |
+| 1550 | project-lab/banking | `frequency_audit.py` | count categorical observations and rank common values |
+| 1551 | project-lab/banking | `record_validator.py` | validate required fields and report invalid records |
+| 1552 | project-lab/banking | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1553 | project-lab/banking | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1554 | project-lab/banking | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1555 | project-lab/banking | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1556 | project-lab/banking | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1557 | project-lab/banking | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1558 | project-lab/biotechnology | `metric_profile.py` | summarize numeric measurements |
+| 1559 | project-lab/biotechnology | `threshold_audit.py` | classify observations against an operational threshold |
+| 1560 | project-lab/biotechnology | `rolling_trend.py` | calculate a rolling average and direction |
+| 1561 | project-lab/biotechnology | `frequency_audit.py` | count categorical observations and rank common values |
+| 1562 | project-lab/biotechnology | `record_validator.py` | validate required fields and report invalid records |
+| 1563 | project-lab/biotechnology | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1564 | project-lab/biotechnology | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1565 | project-lab/biotechnology | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1566 | project-lab/biotechnology | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1567 | project-lab/biotechnology | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1568 | project-lab/biotechnology | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1569 | project-lab/bookkeeping | `metric_profile.py` | summarize numeric measurements |
+| 1570 | project-lab/bookkeeping | `threshold_audit.py` | classify observations against an operational threshold |
+| 1571 | project-lab/bookkeeping | `rolling_trend.py` | calculate a rolling average and direction |
+| 1572 | project-lab/bookkeeping | `frequency_audit.py` | count categorical observations and rank common values |
+| 1573 | project-lab/bookkeeping | `record_validator.py` | validate required fields and report invalid records |
+| 1574 | project-lab/bookkeeping | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1575 | project-lab/bookkeeping | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1576 | project-lab/bookkeeping | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1577 | project-lab/bookkeeping | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1578 | project-lab/bookkeeping | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1579 | project-lab/bookkeeping | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1580 | project-lab/building_management | `metric_profile.py` | summarize numeric measurements |
+| 1581 | project-lab/building_management | `threshold_audit.py` | classify observations against an operational threshold |
+| 1582 | project-lab/building_management | `rolling_trend.py` | calculate a rolling average and direction |
+| 1583 | project-lab/building_management | `frequency_audit.py` | count categorical observations and rank common values |
+| 1584 | project-lab/building_management | `record_validator.py` | validate required fields and report invalid records |
+| 1585 | project-lab/building_management | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1586 | project-lab/building_management | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1587 | project-lab/building_management | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1588 | project-lab/building_management | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1589 | project-lab/building_management | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1590 | project-lab/building_management | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1591 | project-lab/business_intelligence | `metric_profile.py` | summarize numeric measurements |
+| 1592 | project-lab/business_intelligence | `threshold_audit.py` | classify observations against an operational threshold |
+| 1593 | project-lab/business_intelligence | `rolling_trend.py` | calculate a rolling average and direction |
+| 1594 | project-lab/business_intelligence | `frequency_audit.py` | count categorical observations and rank common values |
+| 1595 | project-lab/business_intelligence | `record_validator.py` | validate required fields and report invalid records |
+| 1596 | project-lab/business_intelligence | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1597 | project-lab/business_intelligence | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1598 | project-lab/business_intelligence | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1599 | project-lab/business_intelligence | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1600 | project-lab/business_intelligence | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1601 | project-lab/business_intelligence | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1602 | project-lab/chemistry | `metric_profile.py` | summarize numeric measurements |
+| 1603 | project-lab/chemistry | `threshold_audit.py` | classify observations against an operational threshold |
+| 1604 | project-lab/chemistry | `rolling_trend.py` | calculate a rolling average and direction |
+| 1605 | project-lab/chemistry | `frequency_audit.py` | count categorical observations and rank common values |
+| 1606 | project-lab/chemistry | `record_validator.py` | validate required fields and report invalid records |
+| 1607 | project-lab/chemistry | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1608 | project-lab/chemistry | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1609 | project-lab/chemistry | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1610 | project-lab/chemistry | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1611 | project-lab/chemistry | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1612 | project-lab/chemistry | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1613 | project-lab/civil_engineering | `metric_profile.py` | summarize numeric measurements |
+| 1614 | project-lab/civil_engineering | `threshold_audit.py` | classify observations against an operational threshold |
+| 1615 | project-lab/civil_engineering | `rolling_trend.py` | calculate a rolling average and direction |
+| 1616 | project-lab/civil_engineering | `frequency_audit.py` | count categorical observations and rank common values |
+| 1617 | project-lab/civil_engineering | `record_validator.py` | validate required fields and report invalid records |
+| 1618 | project-lab/civil_engineering | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1619 | project-lab/civil_engineering | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1620 | project-lab/civil_engineering | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1621 | project-lab/civil_engineering | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1622 | project-lab/civil_engineering | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1623 | project-lab/civil_engineering | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1624 | project-lab/clinical_research | `metric_profile.py` | summarize numeric measurements |
+| 1625 | project-lab/clinical_research | `threshold_audit.py` | classify observations against an operational threshold |
+| 1626 | project-lab/clinical_research | `rolling_trend.py` | calculate a rolling average and direction |
+| 1627 | project-lab/clinical_research | `frequency_audit.py` | count categorical observations and rank common values |
+| 1628 | project-lab/clinical_research | `record_validator.py` | validate required fields and report invalid records |
+| 1629 | project-lab/clinical_research | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1630 | project-lab/clinical_research | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1631 | project-lab/clinical_research | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1632 | project-lab/clinical_research | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1633 | project-lab/clinical_research | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1634 | project-lab/clinical_research | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1635 | project-lab/commerce | `metric_profile.py` | summarize numeric measurements |
+| 1636 | project-lab/commerce | `threshold_audit.py` | classify observations against an operational threshold |
+| 1637 | project-lab/commerce | `rolling_trend.py` | calculate a rolling average and direction |
+| 1638 | project-lab/commerce | `frequency_audit.py` | count categorical observations and rank common values |
+| 1639 | project-lab/commerce | `record_validator.py` | validate required fields and report invalid records |
+| 1640 | project-lab/commerce | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1641 | project-lab/commerce | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1642 | project-lab/commerce | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1643 | project-lab/commerce | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1644 | project-lab/commerce | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1645 | project-lab/commerce | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1646 | project-lab/construction | `metric_profile.py` | summarize numeric measurements |
+| 1647 | project-lab/construction | `threshold_audit.py` | classify observations against an operational threshold |
+| 1648 | project-lab/construction | `rolling_trend.py` | calculate a rolling average and direction |
+| 1649 | project-lab/construction | `frequency_audit.py` | count categorical observations and rank common values |
+| 1650 | project-lab/construction | `record_validator.py` | validate required fields and report invalid records |
+| 1651 | project-lab/construction | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1652 | project-lab/construction | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1653 | project-lab/construction | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1654 | project-lab/construction | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1655 | project-lab/construction | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1656 | project-lab/construction | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1657 | project-lab/content_operations | `metric_profile.py` | summarize numeric measurements |
+| 1658 | project-lab/content_operations | `threshold_audit.py` | classify observations against an operational threshold |
+| 1659 | project-lab/content_operations | `rolling_trend.py` | calculate a rolling average and direction |
+| 1660 | project-lab/content_operations | `frequency_audit.py` | count categorical observations and rank common values |
+| 1661 | project-lab/content_operations | `record_validator.py` | validate required fields and report invalid records |
+| 1662 | project-lab/content_operations | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1663 | project-lab/content_operations | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1664 | project-lab/content_operations | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1665 | project-lab/content_operations | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1666 | project-lab/content_operations | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1667 | project-lab/content_operations | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1668 | project-lab/cryptography_education | `metric_profile.py` | summarize numeric measurements |
+| 1669 | project-lab/cryptography_education | `threshold_audit.py` | classify observations against an operational threshold |
+| 1670 | project-lab/cryptography_education | `rolling_trend.py` | calculate a rolling average and direction |
+| 1671 | project-lab/cryptography_education | `frequency_audit.py` | count categorical observations and rank common values |
+| 1672 | project-lab/cryptography_education | `record_validator.py` | validate required fields and report invalid records |
+| 1673 | project-lab/cryptography_education | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1674 | project-lab/cryptography_education | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1675 | project-lab/cryptography_education | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1676 | project-lab/cryptography_education | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1677 | project-lab/cryptography_education | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1678 | project-lab/cryptography_education | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1679 | project-lab/customer_success | `metric_profile.py` | summarize numeric measurements |
+| 1680 | project-lab/customer_success | `threshold_audit.py` | classify observations against an operational threshold |
+| 1681 | project-lab/customer_success | `rolling_trend.py` | calculate a rolling average and direction |
+| 1682 | project-lab/customer_success | `frequency_audit.py` | count categorical observations and rank common values |
+| 1683 | project-lab/customer_success | `record_validator.py` | validate required fields and report invalid records |
+| 1684 | project-lab/customer_success | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1685 | project-lab/customer_success | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1686 | project-lab/customer_success | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1687 | project-lab/customer_success | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1688 | project-lab/customer_success | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1689 | project-lab/customer_success | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1690 | project-lab/cyber_safety | `metric_profile.py` | summarize numeric measurements |
+| 1691 | project-lab/cyber_safety | `threshold_audit.py` | classify observations against an operational threshold |
+| 1692 | project-lab/cyber_safety | `rolling_trend.py` | calculate a rolling average and direction |
+| 1693 | project-lab/cyber_safety | `frequency_audit.py` | count categorical observations and rank common values |
+| 1694 | project-lab/cyber_safety | `record_validator.py` | validate required fields and report invalid records |
+| 1695 | project-lab/cyber_safety | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1696 | project-lab/cyber_safety | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1697 | project-lab/cyber_safety | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1698 | project-lab/cyber_safety | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1699 | project-lab/cyber_safety | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1700 | project-lab/cyber_safety | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1701 | project-lab/demography | `metric_profile.py` | summarize numeric measurements |
+| 1702 | project-lab/demography | `threshold_audit.py` | classify observations against an operational threshold |
+| 1703 | project-lab/demography | `rolling_trend.py` | calculate a rolling average and direction |
+| 1704 | project-lab/demography | `frequency_audit.py` | count categorical observations and rank common values |
+| 1705 | project-lab/demography | `record_validator.py` | validate required fields and report invalid records |
+| 1706 | project-lab/demography | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1707 | project-lab/demography | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1708 | project-lab/demography | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1709 | project-lab/demography | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1710 | project-lab/demography | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1711 | project-lab/demography | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1712 | project-lab/dentistry_admin | `metric_profile.py` | summarize numeric measurements |
+| 1713 | project-lab/dentistry_admin | `threshold_audit.py` | classify observations against an operational threshold |
+| 1714 | project-lab/dentistry_admin | `rolling_trend.py` | calculate a rolling average and direction |
+| 1715 | project-lab/dentistry_admin | `frequency_audit.py` | count categorical observations and rank common values |
+| 1716 | project-lab/dentistry_admin | `record_validator.py` | validate required fields and report invalid records |
+| 1717 | project-lab/dentistry_admin | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1718 | project-lab/dentistry_admin | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1719 | project-lab/dentistry_admin | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1720 | project-lab/dentistry_admin | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1721 | project-lab/dentistry_admin | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1722 | project-lab/dentistry_admin | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1723 | project-lab/disaster_readiness | `metric_profile.py` | summarize numeric measurements |
+| 1724 | project-lab/disaster_readiness | `threshold_audit.py` | classify observations against an operational threshold |
+| 1725 | project-lab/disaster_readiness | `rolling_trend.py` | calculate a rolling average and direction |
+| 1726 | project-lab/disaster_readiness | `frequency_audit.py` | count categorical observations and rank common values |
+| 1727 | project-lab/disaster_readiness | `record_validator.py` | validate required fields and report invalid records |
+| 1728 | project-lab/disaster_readiness | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1729 | project-lab/disaster_readiness | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1730 | project-lab/disaster_readiness | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1731 | project-lab/disaster_readiness | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1732 | project-lab/disaster_readiness | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1733 | project-lab/disaster_readiness | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1734 | project-lab/ecology | `metric_profile.py` | summarize numeric measurements |
+| 1735 | project-lab/ecology | `threshold_audit.py` | classify observations against an operational threshold |
+| 1736 | project-lab/ecology | `rolling_trend.py` | calculate a rolling average and direction |
+| 1737 | project-lab/ecology | `frequency_audit.py` | count categorical observations and rank common values |
+| 1738 | project-lab/ecology | `record_validator.py` | validate required fields and report invalid records |
+| 1739 | project-lab/ecology | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1740 | project-lab/ecology | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1741 | project-lab/ecology | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1742 | project-lab/ecology | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1743 | project-lab/ecology | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1744 | project-lab/ecology | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1745 | project-lab/economics | `metric_profile.py` | summarize numeric measurements |
+| 1746 | project-lab/economics | `threshold_audit.py` | classify observations against an operational threshold |
+| 1747 | project-lab/economics | `rolling_trend.py` | calculate a rolling average and direction |
+| 1748 | project-lab/economics | `frequency_audit.py` | count categorical observations and rank common values |
+| 1749 | project-lab/economics | `record_validator.py` | validate required fields and report invalid records |
+| 1750 | project-lab/economics | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1751 | project-lab/economics | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1752 | project-lab/economics | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1753 | project-lab/economics | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1754 | project-lab/economics | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1755 | project-lab/economics | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1756 | project-lab/electrical_engineering | `metric_profile.py` | summarize numeric measurements |
+| 1757 | project-lab/electrical_engineering | `threshold_audit.py` | classify observations against an operational threshold |
+| 1758 | project-lab/electrical_engineering | `rolling_trend.py` | calculate a rolling average and direction |
+| 1759 | project-lab/electrical_engineering | `frequency_audit.py` | count categorical observations and rank common values |
+| 1760 | project-lab/electrical_engineering | `record_validator.py` | validate required fields and report invalid records |
+| 1761 | project-lab/electrical_engineering | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1762 | project-lab/electrical_engineering | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1763 | project-lab/electrical_engineering | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1764 | project-lab/electrical_engineering | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1765 | project-lab/electrical_engineering | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1766 | project-lab/electrical_engineering | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1767 | project-lab/energy_management | `metric_profile.py` | summarize numeric measurements |
+| 1768 | project-lab/energy_management | `threshold_audit.py` | classify observations against an operational threshold |
+| 1769 | project-lab/energy_management | `rolling_trend.py` | calculate a rolling average and direction |
+| 1770 | project-lab/energy_management | `frequency_audit.py` | count categorical observations and rank common values |
+| 1771 | project-lab/energy_management | `record_validator.py` | validate required fields and report invalid records |
+| 1772 | project-lab/energy_management | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1773 | project-lab/energy_management | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1774 | project-lab/energy_management | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1775 | project-lab/energy_management | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1776 | project-lab/energy_management | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1777 | project-lab/energy_management | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1778 | project-lab/environmental_science | `metric_profile.py` | summarize numeric measurements |
+| 1779 | project-lab/environmental_science | `threshold_audit.py` | classify observations against an operational threshold |
+| 1780 | project-lab/environmental_science | `rolling_trend.py` | calculate a rolling average and direction |
+| 1781 | project-lab/environmental_science | `frequency_audit.py` | count categorical observations and rank common values |
+| 1782 | project-lab/environmental_science | `record_validator.py` | validate required fields and report invalid records |
+| 1783 | project-lab/environmental_science | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1784 | project-lab/environmental_science | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1785 | project-lab/environmental_science | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1786 | project-lab/environmental_science | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1787 | project-lab/environmental_science | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1788 | project-lab/environmental_science | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1789 | project-lab/event_operations | `metric_profile.py` | summarize numeric measurements |
+| 1790 | project-lab/event_operations | `threshold_audit.py` | classify observations against an operational threshold |
+| 1791 | project-lab/event_operations | `rolling_trend.py` | calculate a rolling average and direction |
+| 1792 | project-lab/event_operations | `frequency_audit.py` | count categorical observations and rank common values |
+| 1793 | project-lab/event_operations | `record_validator.py` | validate required fields and report invalid records |
+| 1794 | project-lab/event_operations | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1795 | project-lab/event_operations | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1796 | project-lab/event_operations | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1797 | project-lab/event_operations | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1798 | project-lab/event_operations | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1799 | project-lab/event_operations | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1800 | project-lab/fashion_retail | `metric_profile.py` | summarize numeric measurements |
+| 1801 | project-lab/fashion_retail | `threshold_audit.py` | classify observations against an operational threshold |
+| 1802 | project-lab/fashion_retail | `rolling_trend.py` | calculate a rolling average and direction |
+| 1803 | project-lab/fashion_retail | `frequency_audit.py` | count categorical observations and rank common values |
+| 1804 | project-lab/fashion_retail | `record_validator.py` | validate required fields and report invalid records |
+| 1805 | project-lab/fashion_retail | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1806 | project-lab/fashion_retail | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1807 | project-lab/fashion_retail | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1808 | project-lab/fashion_retail | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1809 | project-lab/fashion_retail | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1810 | project-lab/fashion_retail | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1811 | project-lab/film_production | `metric_profile.py` | summarize numeric measurements |
+| 1812 | project-lab/film_production | `threshold_audit.py` | classify observations against an operational threshold |
+| 1813 | project-lab/film_production | `rolling_trend.py` | calculate a rolling average and direction |
+| 1814 | project-lab/film_production | `frequency_audit.py` | count categorical observations and rank common values |
+| 1815 | project-lab/film_production | `record_validator.py` | validate required fields and report invalid records |
+| 1816 | project-lab/film_production | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1817 | project-lab/film_production | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1818 | project-lab/film_production | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1819 | project-lab/film_production | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1820 | project-lab/film_production | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1821 | project-lab/film_production | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1822 | project-lab/food_science | `metric_profile.py` | summarize numeric measurements |
+| 1823 | project-lab/food_science | `threshold_audit.py` | classify observations against an operational threshold |
+| 1824 | project-lab/food_science | `rolling_trend.py` | calculate a rolling average and direction |
+| 1825 | project-lab/food_science | `frequency_audit.py` | count categorical observations and rank common values |
+| 1826 | project-lab/food_science | `record_validator.py` | validate required fields and report invalid records |
+| 1827 | project-lab/food_science | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1828 | project-lab/food_science | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1829 | project-lab/food_science | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1830 | project-lab/food_science | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1831 | project-lab/food_science | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1832 | project-lab/food_science | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1833 | project-lab/forestry | `metric_profile.py` | summarize numeric measurements |
+| 1834 | project-lab/forestry | `threshold_audit.py` | classify observations against an operational threshold |
+| 1835 | project-lab/forestry | `rolling_trend.py` | calculate a rolling average and direction |
+| 1836 | project-lab/forestry | `frequency_audit.py` | count categorical observations and rank common values |
+| 1837 | project-lab/forestry | `record_validator.py` | validate required fields and report invalid records |
+| 1838 | project-lab/forestry | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1839 | project-lab/forestry | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1840 | project-lab/forestry | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1841 | project-lab/forestry | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1842 | project-lab/forestry | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1843 | project-lab/forestry | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1844 | project-lab/freight_operations | `metric_profile.py` | summarize numeric measurements |
+| 1845 | project-lab/freight_operations | `threshold_audit.py` | classify observations against an operational threshold |
+| 1846 | project-lab/freight_operations | `rolling_trend.py` | calculate a rolling average and direction |
+| 1847 | project-lab/freight_operations | `frequency_audit.py` | count categorical observations and rank common values |
+| 1848 | project-lab/freight_operations | `record_validator.py` | validate required fields and report invalid records |
+| 1849 | project-lab/freight_operations | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1850 | project-lab/freight_operations | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1851 | project-lab/freight_operations | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1852 | project-lab/freight_operations | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1853 | project-lab/freight_operations | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1854 | project-lab/freight_operations | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1855 | project-lab/game_analytics | `metric_profile.py` | summarize numeric measurements |
+| 1856 | project-lab/game_analytics | `threshold_audit.py` | classify observations against an operational threshold |
+| 1857 | project-lab/game_analytics | `rolling_trend.py` | calculate a rolling average and direction |
+| 1858 | project-lab/game_analytics | `frequency_audit.py` | count categorical observations and rank common values |
+| 1859 | project-lab/game_analytics | `record_validator.py` | validate required fields and report invalid records |
+| 1860 | project-lab/game_analytics | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1861 | project-lab/game_analytics | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1862 | project-lab/game_analytics | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1863 | project-lab/game_analytics | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1864 | project-lab/game_analytics | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1865 | project-lab/game_analytics | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1866 | project-lab/geology | `metric_profile.py` | summarize numeric measurements |
+| 1867 | project-lab/geology | `threshold_audit.py` | classify observations against an operational threshold |
+| 1868 | project-lab/geology | `rolling_trend.py` | calculate a rolling average and direction |
+| 1869 | project-lab/geology | `frequency_audit.py` | count categorical observations and rank common values |
+| 1870 | project-lab/geology | `record_validator.py` | validate required fields and report invalid records |
+| 1871 | project-lab/geology | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1872 | project-lab/geology | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1873 | project-lab/geology | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1874 | project-lab/geology | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1875 | project-lab/geology | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1876 | project-lab/geology | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1877 | project-lab/government_services | `metric_profile.py` | summarize numeric measurements |
+| 1878 | project-lab/government_services | `threshold_audit.py` | classify observations against an operational threshold |
+| 1879 | project-lab/government_services | `rolling_trend.py` | calculate a rolling average and direction |
+| 1880 | project-lab/government_services | `frequency_audit.py` | count categorical observations and rank common values |
+| 1881 | project-lab/government_services | `record_validator.py` | validate required fields and report invalid records |
+| 1882 | project-lab/government_services | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1883 | project-lab/government_services | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1884 | project-lab/government_services | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1885 | project-lab/government_services | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1886 | project-lab/government_services | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1887 | project-lab/government_services | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1888 | project-lab/healthcare_admin | `metric_profile.py` | summarize numeric measurements |
+| 1889 | project-lab/healthcare_admin | `threshold_audit.py` | classify observations against an operational threshold |
+| 1890 | project-lab/healthcare_admin | `rolling_trend.py` | calculate a rolling average and direction |
+| 1891 | project-lab/healthcare_admin | `frequency_audit.py` | count categorical observations and rank common values |
+| 1892 | project-lab/healthcare_admin | `record_validator.py` | validate required fields and report invalid records |
+| 1893 | project-lab/healthcare_admin | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1894 | project-lab/healthcare_admin | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1895 | project-lab/healthcare_admin | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1896 | project-lab/healthcare_admin | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1897 | project-lab/healthcare_admin | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1898 | project-lab/healthcare_admin | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1899 | project-lab/hospitality | `metric_profile.py` | summarize numeric measurements |
+| 1900 | project-lab/hospitality | `threshold_audit.py` | classify observations against an operational threshold |
+| 1901 | project-lab/hospitality | `rolling_trend.py` | calculate a rolling average and direction |
+| 1902 | project-lab/hospitality | `frequency_audit.py` | count categorical observations and rank common values |
+| 1903 | project-lab/hospitality | `record_validator.py` | validate required fields and report invalid records |
+| 1904 | project-lab/hospitality | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1905 | project-lab/hospitality | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1906 | project-lab/hospitality | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1907 | project-lab/hospitality | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1908 | project-lab/hospitality | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1909 | project-lab/hospitality | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1910 | project-lab/human_resources | `metric_profile.py` | summarize numeric measurements |
+| 1911 | project-lab/human_resources | `threshold_audit.py` | classify observations against an operational threshold |
+| 1912 | project-lab/human_resources | `rolling_trend.py` | calculate a rolling average and direction |
+| 1913 | project-lab/human_resources | `frequency_audit.py` | count categorical observations and rank common values |
+| 1914 | project-lab/human_resources | `record_validator.py` | validate required fields and report invalid records |
+| 1915 | project-lab/human_resources | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1916 | project-lab/human_resources | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1917 | project-lab/human_resources | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1918 | project-lab/human_resources | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1919 | project-lab/human_resources | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1920 | project-lab/human_resources | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1921 | project-lab/hydrology | `metric_profile.py` | summarize numeric measurements |
+| 1922 | project-lab/hydrology | `threshold_audit.py` | classify observations against an operational threshold |
+| 1923 | project-lab/hydrology | `rolling_trend.py` | calculate a rolling average and direction |
+| 1924 | project-lab/hydrology | `frequency_audit.py` | count categorical observations and rank common values |
+| 1925 | project-lab/hydrology | `record_validator.py` | validate required fields and report invalid records |
+| 1926 | project-lab/hydrology | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1927 | project-lab/hydrology | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1928 | project-lab/hydrology | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1929 | project-lab/hydrology | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1930 | project-lab/hydrology | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1931 | project-lab/hydrology | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1932 | project-lab/industrial_engineering | `metric_profile.py` | summarize numeric measurements |
+| 1933 | project-lab/industrial_engineering | `threshold_audit.py` | classify observations against an operational threshold |
+| 1934 | project-lab/industrial_engineering | `rolling_trend.py` | calculate a rolling average and direction |
+| 1935 | project-lab/industrial_engineering | `frequency_audit.py` | count categorical observations and rank common values |
+| 1936 | project-lab/industrial_engineering | `record_validator.py` | validate required fields and report invalid records |
+| 1937 | project-lab/industrial_engineering | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1938 | project-lab/industrial_engineering | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1939 | project-lab/industrial_engineering | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1940 | project-lab/industrial_engineering | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1941 | project-lab/industrial_engineering | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1942 | project-lab/industrial_engineering | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1943 | project-lab/insurance | `metric_profile.py` | summarize numeric measurements |
+| 1944 | project-lab/insurance | `threshold_audit.py` | classify observations against an operational threshold |
+| 1945 | project-lab/insurance | `rolling_trend.py` | calculate a rolling average and direction |
+| 1946 | project-lab/insurance | `frequency_audit.py` | count categorical observations and rank common values |
+| 1947 | project-lab/insurance | `record_validator.py` | validate required fields and report invalid records |
+| 1948 | project-lab/insurance | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1949 | project-lab/insurance | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1950 | project-lab/insurance | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1951 | project-lab/insurance | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1952 | project-lab/insurance | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1953 | project-lab/insurance | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1954 | project-lab/journalism | `metric_profile.py` | summarize numeric measurements |
+| 1955 | project-lab/journalism | `threshold_audit.py` | classify observations against an operational threshold |
+| 1956 | project-lab/journalism | `rolling_trend.py` | calculate a rolling average and direction |
+| 1957 | project-lab/journalism | `frequency_audit.py` | count categorical observations and rank common values |
+| 1958 | project-lab/journalism | `record_validator.py` | validate required fields and report invalid records |
+| 1959 | project-lab/journalism | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1960 | project-lab/journalism | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1961 | project-lab/journalism | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1962 | project-lab/journalism | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1963 | project-lab/journalism | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1964 | project-lab/journalism | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1965 | project-lab/laboratory_ops | `metric_profile.py` | summarize numeric measurements |
+| 1966 | project-lab/laboratory_ops | `threshold_audit.py` | classify observations against an operational threshold |
+| 1967 | project-lab/laboratory_ops | `rolling_trend.py` | calculate a rolling average and direction |
+| 1968 | project-lab/laboratory_ops | `frequency_audit.py` | count categorical observations and rank common values |
+| 1969 | project-lab/laboratory_ops | `record_validator.py` | validate required fields and report invalid records |
+| 1970 | project-lab/laboratory_ops | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1971 | project-lab/laboratory_ops | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1972 | project-lab/laboratory_ops | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1973 | project-lab/laboratory_ops | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1974 | project-lab/laboratory_ops | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1975 | project-lab/laboratory_ops | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1976 | project-lab/land_use | `metric_profile.py` | summarize numeric measurements |
+| 1977 | project-lab/land_use | `threshold_audit.py` | classify observations against an operational threshold |
+| 1978 | project-lab/land_use | `rolling_trend.py` | calculate a rolling average and direction |
+| 1979 | project-lab/land_use | `frequency_audit.py` | count categorical observations and rank common values |
+| 1980 | project-lab/land_use | `record_validator.py` | validate required fields and report invalid records |
+| 1981 | project-lab/land_use | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1982 | project-lab/land_use | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1983 | project-lab/land_use | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1984 | project-lab/land_use | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1985 | project-lab/land_use | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1986 | project-lab/land_use | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1987 | project-lab/legal_operations | `metric_profile.py` | summarize numeric measurements |
+| 1988 | project-lab/legal_operations | `threshold_audit.py` | classify observations against an operational threshold |
+| 1989 | project-lab/legal_operations | `rolling_trend.py` | calculate a rolling average and direction |
+| 1990 | project-lab/legal_operations | `frequency_audit.py` | count categorical observations and rank common values |
+| 1991 | project-lab/legal_operations | `record_validator.py` | validate required fields and report invalid records |
+| 1992 | project-lab/legal_operations | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 1993 | project-lab/legal_operations | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 1994 | project-lab/legal_operations | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 1995 | project-lab/legal_operations | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 1996 | project-lab/legal_operations | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 1997 | project-lab/legal_operations | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 1998 | project-lab/library_science | `metric_profile.py` | summarize numeric measurements |
+| 1999 | project-lab/library_science | `threshold_audit.py` | classify observations against an operational threshold |
+| 2000 | project-lab/library_science | `rolling_trend.py` | calculate a rolling average and direction |
+| 2001 | project-lab/library_science | `frequency_audit.py` | count categorical observations and rank common values |
+| 2002 | project-lab/library_science | `record_validator.py` | validate required fields and report invalid records |
+| 2003 | project-lab/library_science | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2004 | project-lab/library_science | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2005 | project-lab/library_science | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2006 | project-lab/library_science | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2007 | project-lab/library_science | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2008 | project-lab/library_science | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2009 | project-lab/manufacturing | `metric_profile.py` | summarize numeric measurements |
+| 2010 | project-lab/manufacturing | `threshold_audit.py` | classify observations against an operational threshold |
+| 2011 | project-lab/manufacturing | `rolling_trend.py` | calculate a rolling average and direction |
+| 2012 | project-lab/manufacturing | `frequency_audit.py` | count categorical observations and rank common values |
+| 2013 | project-lab/manufacturing | `record_validator.py` | validate required fields and report invalid records |
+| 2014 | project-lab/manufacturing | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2015 | project-lab/manufacturing | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2016 | project-lab/manufacturing | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2017 | project-lab/manufacturing | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2018 | project-lab/manufacturing | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2019 | project-lab/manufacturing | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2020 | project-lab/marine_science | `metric_profile.py` | summarize numeric measurements |
+| 2021 | project-lab/marine_science | `threshold_audit.py` | classify observations against an operational threshold |
+| 2022 | project-lab/marine_science | `rolling_trend.py` | calculate a rolling average and direction |
+| 2023 | project-lab/marine_science | `frequency_audit.py` | count categorical observations and rank common values |
+| 2024 | project-lab/marine_science | `record_validator.py` | validate required fields and report invalid records |
+| 2025 | project-lab/marine_science | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2026 | project-lab/marine_science | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2027 | project-lab/marine_science | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2028 | project-lab/marine_science | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2029 | project-lab/marine_science | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2030 | project-lab/marine_science | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2031 | project-lab/marketing | `metric_profile.py` | summarize numeric measurements |
+| 2032 | project-lab/marketing | `threshold_audit.py` | classify observations against an operational threshold |
+| 2033 | project-lab/marketing | `rolling_trend.py` | calculate a rolling average and direction |
+| 2034 | project-lab/marketing | `frequency_audit.py` | count categorical observations and rank common values |
+| 2035 | project-lab/marketing | `record_validator.py` | validate required fields and report invalid records |
+| 2036 | project-lab/marketing | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2037 | project-lab/marketing | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2038 | project-lab/marketing | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2039 | project-lab/marketing | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2040 | project-lab/marketing | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2041 | project-lab/marketing | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2042 | project-lab/materials_science | `metric_profile.py` | summarize numeric measurements |
+| 2043 | project-lab/materials_science | `threshold_audit.py` | classify observations against an operational threshold |
+| 2044 | project-lab/materials_science | `rolling_trend.py` | calculate a rolling average and direction |
+| 2045 | project-lab/materials_science | `frequency_audit.py` | count categorical observations and rank common values |
+| 2046 | project-lab/materials_science | `record_validator.py` | validate required fields and report invalid records |
+| 2047 | project-lab/materials_science | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2048 | project-lab/materials_science | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2049 | project-lab/materials_science | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2050 | project-lab/materials_science | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2051 | project-lab/materials_science | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2052 | project-lab/materials_science | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2053 | project-lab/mechanical_engineering | `metric_profile.py` | summarize numeric measurements |
+| 2054 | project-lab/mechanical_engineering | `threshold_audit.py` | classify observations against an operational threshold |
+| 2055 | project-lab/mechanical_engineering | `rolling_trend.py` | calculate a rolling average and direction |
+| 2056 | project-lab/mechanical_engineering | `frequency_audit.py` | count categorical observations and rank common values |
+| 2057 | project-lab/mechanical_engineering | `record_validator.py` | validate required fields and report invalid records |
+| 2058 | project-lab/mechanical_engineering | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2059 | project-lab/mechanical_engineering | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2060 | project-lab/mechanical_engineering | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2061 | project-lab/mechanical_engineering | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2062 | project-lab/mechanical_engineering | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2063 | project-lab/mechanical_engineering | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2064 | project-lab/medical_devices | `metric_profile.py` | summarize numeric measurements |
+| 2065 | project-lab/medical_devices | `threshold_audit.py` | classify observations against an operational threshold |
+| 2066 | project-lab/medical_devices | `rolling_trend.py` | calculate a rolling average and direction |
+| 2067 | project-lab/medical_devices | `frequency_audit.py` | count categorical observations and rank common values |
+| 2068 | project-lab/medical_devices | `record_validator.py` | validate required fields and report invalid records |
+| 2069 | project-lab/medical_devices | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2070 | project-lab/medical_devices | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2071 | project-lab/medical_devices | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2072 | project-lab/medical_devices | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2073 | project-lab/medical_devices | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2074 | project-lab/medical_devices | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2075 | project-lab/meteorology | `metric_profile.py` | summarize numeric measurements |
+| 2076 | project-lab/meteorology | `threshold_audit.py` | classify observations against an operational threshold |
+| 2077 | project-lab/meteorology | `rolling_trend.py` | calculate a rolling average and direction |
+| 2078 | project-lab/meteorology | `frequency_audit.py` | count categorical observations and rank common values |
+| 2079 | project-lab/meteorology | `record_validator.py` | validate required fields and report invalid records |
+| 2080 | project-lab/meteorology | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2081 | project-lab/meteorology | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2082 | project-lab/meteorology | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2083 | project-lab/meteorology | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2084 | project-lab/meteorology | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2085 | project-lab/meteorology | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2086 | project-lab/microbiology | `metric_profile.py` | summarize numeric measurements |
+| 2087 | project-lab/microbiology | `threshold_audit.py` | classify observations against an operational threshold |
+| 2088 | project-lab/microbiology | `rolling_trend.py` | calculate a rolling average and direction |
+| 2089 | project-lab/microbiology | `frequency_audit.py` | count categorical observations and rank common values |
+| 2090 | project-lab/microbiology | `record_validator.py` | validate required fields and report invalid records |
+| 2091 | project-lab/microbiology | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2092 | project-lab/microbiology | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2093 | project-lab/microbiology | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2094 | project-lab/microbiology | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2095 | project-lab/microbiology | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2096 | project-lab/microbiology | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2097 | project-lab/music_business | `metric_profile.py` | summarize numeric measurements |
+| 2098 | project-lab/music_business | `threshold_audit.py` | classify observations against an operational threshold |
+| 2099 | project-lab/music_business | `rolling_trend.py` | calculate a rolling average and direction |
+| 2100 | project-lab/music_business | `frequency_audit.py` | count categorical observations and rank common values |
+| 2101 | project-lab/music_business | `record_validator.py` | validate required fields and report invalid records |
+| 2102 | project-lab/music_business | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2103 | project-lab/music_business | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2104 | project-lab/music_business | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2105 | project-lab/music_business | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2106 | project-lab/music_business | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2107 | project-lab/music_business | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2108 | project-lab/nonprofit_ops | `metric_profile.py` | summarize numeric measurements |
+| 2109 | project-lab/nonprofit_ops | `threshold_audit.py` | classify observations against an operational threshold |
+| 2110 | project-lab/nonprofit_ops | `rolling_trend.py` | calculate a rolling average and direction |
+| 2111 | project-lab/nonprofit_ops | `frequency_audit.py` | count categorical observations and rank common values |
+| 2112 | project-lab/nonprofit_ops | `record_validator.py` | validate required fields and report invalid records |
+| 2113 | project-lab/nonprofit_ops | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2114 | project-lab/nonprofit_ops | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2115 | project-lab/nonprofit_ops | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2116 | project-lab/nonprofit_ops | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2117 | project-lab/nonprofit_ops | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2118 | project-lab/nonprofit_ops | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2119 | project-lab/nutrition_science | `metric_profile.py` | summarize numeric measurements |
+| 2120 | project-lab/nutrition_science | `threshold_audit.py` | classify observations against an operational threshold |
+| 2121 | project-lab/nutrition_science | `rolling_trend.py` | calculate a rolling average and direction |
+| 2122 | project-lab/nutrition_science | `frequency_audit.py` | count categorical observations and rank common values |
+| 2123 | project-lab/nutrition_science | `record_validator.py` | validate required fields and report invalid records |
+| 2124 | project-lab/nutrition_science | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2125 | project-lab/nutrition_science | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2126 | project-lab/nutrition_science | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2127 | project-lab/nutrition_science | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2128 | project-lab/nutrition_science | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2129 | project-lab/nutrition_science | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2130 | project-lab/occupational_safety | `metric_profile.py` | summarize numeric measurements |
+| 2131 | project-lab/occupational_safety | `threshold_audit.py` | classify observations against an operational threshold |
+| 2132 | project-lab/occupational_safety | `rolling_trend.py` | calculate a rolling average and direction |
+| 2133 | project-lab/occupational_safety | `frequency_audit.py` | count categorical observations and rank common values |
+| 2134 | project-lab/occupational_safety | `record_validator.py` | validate required fields and report invalid records |
+| 2135 | project-lab/occupational_safety | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2136 | project-lab/occupational_safety | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2137 | project-lab/occupational_safety | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2138 | project-lab/occupational_safety | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2139 | project-lab/occupational_safety | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2140 | project-lab/occupational_safety | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2141 | project-lab/oceanography | `metric_profile.py` | summarize numeric measurements |
+| 2142 | project-lab/oceanography | `threshold_audit.py` | classify observations against an operational threshold |
+| 2143 | project-lab/oceanography | `rolling_trend.py` | calculate a rolling average and direction |
+| 2144 | project-lab/oceanography | `frequency_audit.py` | count categorical observations and rank common values |
+| 2145 | project-lab/oceanography | `record_validator.py` | validate required fields and report invalid records |
+| 2146 | project-lab/oceanography | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2147 | project-lab/oceanography | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2148 | project-lab/oceanography | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2149 | project-lab/oceanography | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2150 | project-lab/oceanography | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2151 | project-lab/oceanography | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2152 | project-lab/pharmacy_admin | `metric_profile.py` | summarize numeric measurements |
+| 2153 | project-lab/pharmacy_admin | `threshold_audit.py` | classify observations against an operational threshold |
+| 2154 | project-lab/pharmacy_admin | `rolling_trend.py` | calculate a rolling average and direction |
+| 2155 | project-lab/pharmacy_admin | `frequency_audit.py` | count categorical observations and rank common values |
+| 2156 | project-lab/pharmacy_admin | `record_validator.py` | validate required fields and report invalid records |
+| 2157 | project-lab/pharmacy_admin | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2158 | project-lab/pharmacy_admin | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2159 | project-lab/pharmacy_admin | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2160 | project-lab/pharmacy_admin | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2161 | project-lab/pharmacy_admin | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2162 | project-lab/pharmacy_admin | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2163 | project-lab/photography | `metric_profile.py` | summarize numeric measurements |
+| 2164 | project-lab/photography | `threshold_audit.py` | classify observations against an operational threshold |
+| 2165 | project-lab/photography | `rolling_trend.py` | calculate a rolling average and direction |
+| 2166 | project-lab/photography | `frequency_audit.py` | count categorical observations and rank common values |
+| 2167 | project-lab/photography | `record_validator.py` | validate required fields and report invalid records |
+| 2168 | project-lab/photography | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2169 | project-lab/photography | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2170 | project-lab/photography | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2171 | project-lab/photography | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2172 | project-lab/photography | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2173 | project-lab/photography | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2174 | project-lab/physics_lab | `metric_profile.py` | summarize numeric measurements |
+| 2175 | project-lab/physics_lab | `threshold_audit.py` | classify observations against an operational threshold |
+| 2176 | project-lab/physics_lab | `rolling_trend.py` | calculate a rolling average and direction |
+| 2177 | project-lab/physics_lab | `frequency_audit.py` | count categorical observations and rank common values |
+| 2178 | project-lab/physics_lab | `record_validator.py` | validate required fields and report invalid records |
+| 2179 | project-lab/physics_lab | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2180 | project-lab/physics_lab | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2181 | project-lab/physics_lab | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2182 | project-lab/physics_lab | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2183 | project-lab/physics_lab | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2184 | project-lab/physics_lab | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2185 | project-lab/public_health_admin | `metric_profile.py` | summarize numeric measurements |
+| 2186 | project-lab/public_health_admin | `threshold_audit.py` | classify observations against an operational threshold |
+| 2187 | project-lab/public_health_admin | `rolling_trend.py` | calculate a rolling average and direction |
+| 2188 | project-lab/public_health_admin | `frequency_audit.py` | count categorical observations and rank common values |
+| 2189 | project-lab/public_health_admin | `record_validator.py` | validate required fields and report invalid records |
+| 2190 | project-lab/public_health_admin | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2191 | project-lab/public_health_admin | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2192 | project-lab/public_health_admin | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2193 | project-lab/public_health_admin | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2194 | project-lab/public_health_admin | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2195 | project-lab/public_health_admin | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2196 | project-lab/publishing | `metric_profile.py` | summarize numeric measurements |
+| 2197 | project-lab/publishing | `threshold_audit.py` | classify observations against an operational threshold |
+| 2198 | project-lab/publishing | `rolling_trend.py` | calculate a rolling average and direction |
+| 2199 | project-lab/publishing | `frequency_audit.py` | count categorical observations and rank common values |
+| 2200 | project-lab/publishing | `record_validator.py` | validate required fields and report invalid records |
+| 2201 | project-lab/publishing | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2202 | project-lab/publishing | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2203 | project-lab/publishing | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2204 | project-lab/publishing | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2205 | project-lab/publishing | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2206 | project-lab/publishing | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2207 | project-lab/quality_assurance | `metric_profile.py` | summarize numeric measurements |
+| 2208 | project-lab/quality_assurance | `threshold_audit.py` | classify observations against an operational threshold |
+| 2209 | project-lab/quality_assurance | `rolling_trend.py` | calculate a rolling average and direction |
+| 2210 | project-lab/quality_assurance | `frequency_audit.py` | count categorical observations and rank common values |
+| 2211 | project-lab/quality_assurance | `record_validator.py` | validate required fields and report invalid records |
+| 2212 | project-lab/quality_assurance | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2213 | project-lab/quality_assurance | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2214 | project-lab/quality_assurance | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2215 | project-lab/quality_assurance | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2216 | project-lab/quality_assurance | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2217 | project-lab/quality_assurance | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2218 | project-lab/real_estate_ops | `metric_profile.py` | summarize numeric measurements |
+| 2219 | project-lab/real_estate_ops | `threshold_audit.py` | classify observations against an operational threshold |
+| 2220 | project-lab/real_estate_ops | `rolling_trend.py` | calculate a rolling average and direction |
+| 2221 | project-lab/real_estate_ops | `frequency_audit.py` | count categorical observations and rank common values |
+| 2222 | project-lab/real_estate_ops | `record_validator.py` | validate required fields and report invalid records |
+| 2223 | project-lab/real_estate_ops | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2224 | project-lab/real_estate_ops | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2225 | project-lab/real_estate_ops | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2226 | project-lab/real_estate_ops | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2227 | project-lab/real_estate_ops | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2228 | project-lab/real_estate_ops | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2229 | project-lab/renewable_energy | `metric_profile.py` | summarize numeric measurements |
+| 2230 | project-lab/renewable_energy | `threshold_audit.py` | classify observations against an operational threshold |
+| 2231 | project-lab/renewable_energy | `rolling_trend.py` | calculate a rolling average and direction |
+| 2232 | project-lab/renewable_energy | `frequency_audit.py` | count categorical observations and rank common values |
+| 2233 | project-lab/renewable_energy | `record_validator.py` | validate required fields and report invalid records |
+| 2234 | project-lab/renewable_energy | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2235 | project-lab/renewable_energy | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2236 | project-lab/renewable_energy | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2237 | project-lab/renewable_energy | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2238 | project-lab/renewable_energy | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2239 | project-lab/renewable_energy | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2240 | project-lab/retail_ops | `metric_profile.py` | summarize numeric measurements |
+| 2241 | project-lab/retail_ops | `threshold_audit.py` | classify observations against an operational threshold |
+| 2242 | project-lab/retail_ops | `rolling_trend.py` | calculate a rolling average and direction |
+| 2243 | project-lab/retail_ops | `frequency_audit.py` | count categorical observations and rank common values |
+| 2244 | project-lab/retail_ops | `record_validator.py` | validate required fields and report invalid records |
+| 2245 | project-lab/retail_ops | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2246 | project-lab/retail_ops | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2247 | project-lab/retail_ops | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2248 | project-lab/retail_ops | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2249 | project-lab/retail_ops | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2250 | project-lab/retail_ops | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2251 | project-lab/robotics | `metric_profile.py` | summarize numeric measurements |
+| 2252 | project-lab/robotics | `threshold_audit.py` | classify observations against an operational threshold |
+| 2253 | project-lab/robotics | `rolling_trend.py` | calculate a rolling average and direction |
+| 2254 | project-lab/robotics | `frequency_audit.py` | count categorical observations and rank common values |
+| 2255 | project-lab/robotics | `record_validator.py` | validate required fields and report invalid records |
+| 2256 | project-lab/robotics | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2257 | project-lab/robotics | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2258 | project-lab/robotics | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2259 | project-lab/robotics | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2260 | project-lab/robotics | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2261 | project-lab/robotics | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2262 | project-lab/scientific_computing | `metric_profile.py` | summarize numeric measurements |
+| 2263 | project-lab/scientific_computing | `threshold_audit.py` | classify observations against an operational threshold |
+| 2264 | project-lab/scientific_computing | `rolling_trend.py` | calculate a rolling average and direction |
+| 2265 | project-lab/scientific_computing | `frequency_audit.py` | count categorical observations and rank common values |
+| 2266 | project-lab/scientific_computing | `record_validator.py` | validate required fields and report invalid records |
+| 2267 | project-lab/scientific_computing | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2268 | project-lab/scientific_computing | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2269 | project-lab/scientific_computing | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2270 | project-lab/scientific_computing | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2271 | project-lab/scientific_computing | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2272 | project-lab/scientific_computing | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2273 | project-lab/shipping | `metric_profile.py` | summarize numeric measurements |
+| 2274 | project-lab/shipping | `threshold_audit.py` | classify observations against an operational threshold |
+| 2275 | project-lab/shipping | `rolling_trend.py` | calculate a rolling average and direction |
+| 2276 | project-lab/shipping | `frequency_audit.py` | count categorical observations and rank common values |
+| 2277 | project-lab/shipping | `record_validator.py` | validate required fields and report invalid records |
+| 2278 | project-lab/shipping | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2279 | project-lab/shipping | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2280 | project-lab/shipping | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2281 | project-lab/shipping | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2282 | project-lab/shipping | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2283 | project-lab/shipping | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2284 | project-lab/social_science | `metric_profile.py` | summarize numeric measurements |
+| 2285 | project-lab/social_science | `threshold_audit.py` | classify observations against an operational threshold |
+| 2286 | project-lab/social_science | `rolling_trend.py` | calculate a rolling average and direction |
+| 2287 | project-lab/social_science | `frequency_audit.py` | count categorical observations and rank common values |
+| 2288 | project-lab/social_science | `record_validator.py` | validate required fields and report invalid records |
+| 2289 | project-lab/social_science | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2290 | project-lab/social_science | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2291 | project-lab/social_science | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2292 | project-lab/social_science | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2293 | project-lab/social_science | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2294 | project-lab/social_science | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2295 | project-lab/software_delivery | `metric_profile.py` | summarize numeric measurements |
+| 2296 | project-lab/software_delivery | `threshold_audit.py` | classify observations against an operational threshold |
+| 2297 | project-lab/software_delivery | `rolling_trend.py` | calculate a rolling average and direction |
+| 2298 | project-lab/software_delivery | `frequency_audit.py` | count categorical observations and rank common values |
+| 2299 | project-lab/software_delivery | `record_validator.py` | validate required fields and report invalid records |
+| 2300 | project-lab/software_delivery | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2301 | project-lab/software_delivery | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2302 | project-lab/software_delivery | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2303 | project-lab/software_delivery | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2304 | project-lab/software_delivery | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2305 | project-lab/software_delivery | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2306 | project-lab/sports_operations | `metric_profile.py` | summarize numeric measurements |
+| 2307 | project-lab/sports_operations | `threshold_audit.py` | classify observations against an operational threshold |
+| 2308 | project-lab/sports_operations | `rolling_trend.py` | calculate a rolling average and direction |
+| 2309 | project-lab/sports_operations | `frequency_audit.py` | count categorical observations and rank common values |
+| 2310 | project-lab/sports_operations | `record_validator.py` | validate required fields and report invalid records |
+| 2311 | project-lab/sports_operations | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2312 | project-lab/sports_operations | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2313 | project-lab/sports_operations | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2314 | project-lab/sports_operations | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2315 | project-lab/sports_operations | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2316 | project-lab/sports_operations | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2317 | project-lab/statistics | `metric_profile.py` | summarize numeric measurements |
+| 2318 | project-lab/statistics | `threshold_audit.py` | classify observations against an operational threshold |
+| 2319 | project-lab/statistics | `rolling_trend.py` | calculate a rolling average and direction |
+| 2320 | project-lab/statistics | `frequency_audit.py` | count categorical observations and rank common values |
+| 2321 | project-lab/statistics | `record_validator.py` | validate required fields and report invalid records |
+| 2322 | project-lab/statistics | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2323 | project-lab/statistics | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2324 | project-lab/statistics | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2325 | project-lab/statistics | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2326 | project-lab/statistics | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2327 | project-lab/statistics | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2328 | project-lab/telecommunications | `metric_profile.py` | summarize numeric measurements |
+| 2329 | project-lab/telecommunications | `threshold_audit.py` | classify observations against an operational threshold |
+| 2330 | project-lab/telecommunications | `rolling_trend.py` | calculate a rolling average and direction |
+| 2331 | project-lab/telecommunications | `frequency_audit.py` | count categorical observations and rank common values |
+| 2332 | project-lab/telecommunications | `record_validator.py` | validate required fields and report invalid records |
+| 2333 | project-lab/telecommunications | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2334 | project-lab/telecommunications | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2335 | project-lab/telecommunications | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2336 | project-lab/telecommunications | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2337 | project-lab/telecommunications | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2338 | project-lab/telecommunications | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2339 | project-lab/textile_engineering | `metric_profile.py` | summarize numeric measurements |
+| 2340 | project-lab/textile_engineering | `threshold_audit.py` | classify observations against an operational threshold |
+| 2341 | project-lab/textile_engineering | `rolling_trend.py` | calculate a rolling average and direction |
+| 2342 | project-lab/textile_engineering | `frequency_audit.py` | count categorical observations and rank common values |
+| 2343 | project-lab/textile_engineering | `record_validator.py` | validate required fields and report invalid records |
+| 2344 | project-lab/textile_engineering | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2345 | project-lab/textile_engineering | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2346 | project-lab/textile_engineering | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2347 | project-lab/textile_engineering | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2348 | project-lab/textile_engineering | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2349 | project-lab/textile_engineering | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2350 | project-lab/tourism | `metric_profile.py` | summarize numeric measurements |
+| 2351 | project-lab/tourism | `threshold_audit.py` | classify observations against an operational threshold |
+| 2352 | project-lab/tourism | `rolling_trend.py` | calculate a rolling average and direction |
+| 2353 | project-lab/tourism | `frequency_audit.py` | count categorical observations and rank common values |
+| 2354 | project-lab/tourism | `record_validator.py` | validate required fields and report invalid records |
+| 2355 | project-lab/tourism | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2356 | project-lab/tourism | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2357 | project-lab/tourism | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2358 | project-lab/tourism | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2359 | project-lab/tourism | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2360 | project-lab/tourism | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2361 | project-lab/transport_planning | `metric_profile.py` | summarize numeric measurements |
+| 2362 | project-lab/transport_planning | `threshold_audit.py` | classify observations against an operational threshold |
+| 2363 | project-lab/transport_planning | `rolling_trend.py` | calculate a rolling average and direction |
+| 2364 | project-lab/transport_planning | `frequency_audit.py` | count categorical observations and rank common values |
+| 2365 | project-lab/transport_planning | `record_validator.py` | validate required fields and report invalid records |
+| 2366 | project-lab/transport_planning | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2367 | project-lab/transport_planning | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2368 | project-lab/transport_planning | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2369 | project-lab/transport_planning | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2370 | project-lab/transport_planning | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2371 | project-lab/transport_planning | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2372 | project-lab/urban_planning | `metric_profile.py` | summarize numeric measurements |
+| 2373 | project-lab/urban_planning | `threshold_audit.py` | classify observations against an operational threshold |
+| 2374 | project-lab/urban_planning | `rolling_trend.py` | calculate a rolling average and direction |
+| 2375 | project-lab/urban_planning | `frequency_audit.py` | count categorical observations and rank common values |
+| 2376 | project-lab/urban_planning | `record_validator.py` | validate required fields and report invalid records |
+| 2377 | project-lab/urban_planning | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2378 | project-lab/urban_planning | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2379 | project-lab/urban_planning | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2380 | project-lab/urban_planning | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2381 | project-lab/urban_planning | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2382 | project-lab/urban_planning | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2383 | project-lab/utilities | `metric_profile.py` | summarize numeric measurements |
+| 2384 | project-lab/utilities | `threshold_audit.py` | classify observations against an operational threshold |
+| 2385 | project-lab/utilities | `rolling_trend.py` | calculate a rolling average and direction |
+| 2386 | project-lab/utilities | `frequency_audit.py` | count categorical observations and rank common values |
+| 2387 | project-lab/utilities | `record_validator.py` | validate required fields and report invalid records |
+| 2388 | project-lab/utilities | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2389 | project-lab/utilities | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2390 | project-lab/utilities | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2391 | project-lab/utilities | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2392 | project-lab/utilities | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2393 | project-lab/utilities | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2394 | project-lab/veterinary_admin | `metric_profile.py` | summarize numeric measurements |
+| 2395 | project-lab/veterinary_admin | `threshold_audit.py` | classify observations against an operational threshold |
+| 2396 | project-lab/veterinary_admin | `rolling_trend.py` | calculate a rolling average and direction |
+| 2397 | project-lab/veterinary_admin | `frequency_audit.py` | count categorical observations and rank common values |
+| 2398 | project-lab/veterinary_admin | `record_validator.py` | validate required fields and report invalid records |
+| 2399 | project-lab/veterinary_admin | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2400 | project-lab/veterinary_admin | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2401 | project-lab/veterinary_admin | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2402 | project-lab/veterinary_admin | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2403 | project-lab/veterinary_admin | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2404 | project-lab/veterinary_admin | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2405 | project-lab/waste_management | `metric_profile.py` | summarize numeric measurements |
+| 2406 | project-lab/waste_management | `threshold_audit.py` | classify observations against an operational threshold |
+| 2407 | project-lab/waste_management | `rolling_trend.py` | calculate a rolling average and direction |
+| 2408 | project-lab/waste_management | `frequency_audit.py` | count categorical observations and rank common values |
+| 2409 | project-lab/waste_management | `record_validator.py` | validate required fields and report invalid records |
+| 2410 | project-lab/waste_management | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2411 | project-lab/waste_management | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2412 | project-lab/waste_management | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2413 | project-lab/waste_management | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2414 | project-lab/waste_management | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2415 | project-lab/waste_management | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2416 | project-lab/water_resources | `metric_profile.py` | summarize numeric measurements |
+| 2417 | project-lab/water_resources | `threshold_audit.py` | classify observations against an operational threshold |
+| 2418 | project-lab/water_resources | `rolling_trend.py` | calculate a rolling average and direction |
+| 2419 | project-lab/water_resources | `frequency_audit.py` | count categorical observations and rank common values |
+| 2420 | project-lab/water_resources | `record_validator.py` | validate required fields and report invalid records |
+| 2421 | project-lab/water_resources | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2422 | project-lab/water_resources | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2423 | project-lab/water_resources | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2424 | project-lab/water_resources | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2425 | project-lab/water_resources | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2426 | project-lab/water_resources | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2427 | project-lab/weather_services | `metric_profile.py` | summarize numeric measurements |
+| 2428 | project-lab/weather_services | `threshold_audit.py` | classify observations against an operational threshold |
+| 2429 | project-lab/weather_services | `rolling_trend.py` | calculate a rolling average and direction |
+| 2430 | project-lab/weather_services | `frequency_audit.py` | count categorical observations and rank common values |
+| 2431 | project-lab/weather_services | `record_validator.py` | validate required fields and report invalid records |
+| 2432 | project-lab/weather_services | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2433 | project-lab/weather_services | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2434 | project-lab/weather_services | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2435 | project-lab/weather_services | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2436 | project-lab/weather_services | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2437 | project-lab/weather_services | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2438 | project-lab/workforce_planning | `metric_profile.py` | summarize numeric measurements |
+| 2439 | project-lab/workforce_planning | `threshold_audit.py` | classify observations against an operational threshold |
+| 2440 | project-lab/workforce_planning | `rolling_trend.py` | calculate a rolling average and direction |
+| 2441 | project-lab/workforce_planning | `frequency_audit.py` | count categorical observations and rank common values |
+| 2442 | project-lab/workforce_planning | `record_validator.py` | validate required fields and report invalid records |
+| 2443 | project-lab/workforce_planning | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2444 | project-lab/workforce_planning | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2445 | project-lab/workforce_planning | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2446 | project-lab/workforce_planning | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2447 | project-lab/workforce_planning | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2448 | project-lab/workforce_planning | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2449 | project-lab/zoology | `metric_profile.py` | summarize numeric measurements |
+| 2450 | project-lab/zoology | `threshold_audit.py` | classify observations against an operational threshold |
+| 2451 | project-lab/zoology | `rolling_trend.py` | calculate a rolling average and direction |
+| 2452 | project-lab/zoology | `frequency_audit.py` | count categorical observations and rank common values |
+| 2453 | project-lab/zoology | `record_validator.py` | validate required fields and report invalid records |
+| 2454 | project-lab/zoology | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2455 | project-lab/zoology | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2456 | project-lab/zoology | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2457 | project-lab/zoology | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2458 | project-lab/zoology | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2459 | project-lab/zoology | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2460 | project-lab/supply_chain | `metric_profile.py` | summarize numeric measurements |
+| 2461 | project-lab/supply_chain | `threshold_audit.py` | classify observations against an operational threshold |
+| 2462 | project-lab/supply_chain | `rolling_trend.py` | calculate a rolling average and direction |
+| 2463 | project-lab/supply_chain | `frequency_audit.py` | count categorical observations and rank common values |
+| 2464 | project-lab/supply_chain | `record_validator.py` | validate required fields and report invalid records |
+| 2465 | project-lab/supply_chain | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2466 | project-lab/supply_chain | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2467 | project-lab/supply_chain | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2468 | project-lab/supply_chain | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2469 | project-lab/supply_chain | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2470 | project-lab/supply_chain | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2471 | project-lab/procurement | `metric_profile.py` | summarize numeric measurements |
+| 2472 | project-lab/procurement | `threshold_audit.py` | classify observations against an operational threshold |
+| 2473 | project-lab/procurement | `rolling_trend.py` | calculate a rolling average and direction |
+| 2474 | project-lab/procurement | `frequency_audit.py` | count categorical observations and rank common values |
+| 2475 | project-lab/procurement | `record_validator.py` | validate required fields and report invalid records |
+| 2476 | project-lab/procurement | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2477 | project-lab/procurement | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2478 | project-lab/procurement | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2479 | project-lab/procurement | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2480 | project-lab/procurement | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2481 | project-lab/procurement | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2482 | project-lab/research_admin | `metric_profile.py` | summarize numeric measurements |
+| 2483 | project-lab/research_admin | `threshold_audit.py` | classify observations against an operational threshold |
+| 2484 | project-lab/research_admin | `rolling_trend.py` | calculate a rolling average and direction |
+| 2485 | project-lab/research_admin | `frequency_audit.py` | count categorical observations and rank common values |
+| 2486 | project-lab/research_admin | `record_validator.py` | validate required fields and report invalid records |
+| 2487 | project-lab/research_admin | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2488 | project-lab/research_admin | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2489 | project-lab/research_admin | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2490 | project-lab/research_admin | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2491 | project-lab/research_admin | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2492 | project-lab/research_admin | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2493 | project-lab/education_ops | `metric_profile.py` | summarize numeric measurements |
+| 2494 | project-lab/education_ops | `threshold_audit.py` | classify observations against an operational threshold |
+| 2495 | project-lab/education_ops | `rolling_trend.py` | calculate a rolling average and direction |
+| 2496 | project-lab/education_ops | `frequency_audit.py` | count categorical observations and rank common values |
+| 2497 | project-lab/education_ops | `record_validator.py` | validate required fields and report invalid records |
+| 2498 | project-lab/education_ops | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2499 | project-lab/education_ops | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2500 | project-lab/education_ops | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2501 | project-lab/education_ops | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2502 | project-lab/education_ops | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2503 | project-lab/education_ops | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2504 | project-lab/museum_ops | `metric_profile.py` | summarize numeric measurements |
+| 2505 | project-lab/museum_ops | `threshold_audit.py` | classify observations against an operational threshold |
+| 2506 | project-lab/museum_ops | `rolling_trend.py` | calculate a rolling average and direction |
+| 2507 | project-lab/museum_ops | `frequency_audit.py` | count categorical observations and rank common values |
+| 2508 | project-lab/museum_ops | `record_validator.py` | validate required fields and report invalid records |
+| 2509 | project-lab/museum_ops | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2510 | project-lab/museum_ops | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2511 | project-lab/museum_ops | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2512 | project-lab/museum_ops | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2513 | project-lab/museum_ops | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2514 | project-lab/museum_ops | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2515 | project-lab/heritage_conservation | `metric_profile.py` | summarize numeric measurements |
+| 2516 | project-lab/heritage_conservation | `threshold_audit.py` | classify observations against an operational threshold |
+| 2517 | project-lab/heritage_conservation | `rolling_trend.py` | calculate a rolling average and direction |
+| 2518 | project-lab/heritage_conservation | `frequency_audit.py` | count categorical observations and rank common values |
+| 2519 | project-lab/heritage_conservation | `record_validator.py` | validate required fields and report invalid records |
+| 2520 | project-lab/heritage_conservation | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2521 | project-lab/heritage_conservation | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2522 | project-lab/heritage_conservation | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2523 | project-lab/heritage_conservation | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2524 | project-lab/heritage_conservation | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2525 | project-lab/heritage_conservation | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2526 | project-lab/community_services | `metric_profile.py` | summarize numeric measurements |
+| 2527 | project-lab/community_services | `threshold_audit.py` | classify observations against an operational threshold |
+| 2528 | project-lab/community_services | `rolling_trend.py` | calculate a rolling average and direction |
+| 2529 | project-lab/community_services | `frequency_audit.py` | count categorical observations and rank common values |
+| 2530 | project-lab/community_services | `record_validator.py` | validate required fields and report invalid records |
+| 2531 | project-lab/community_services | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2532 | project-lab/community_services | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2533 | project-lab/community_services | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2534 | project-lab/community_services | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2535 | project-lab/community_services | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2536 | project-lab/community_services | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2537 | project-lab/financial_controls | `metric_profile.py` | summarize numeric measurements |
+| 2538 | project-lab/financial_controls | `threshold_audit.py` | classify observations against an operational threshold |
+| 2539 | project-lab/financial_controls | `rolling_trend.py` | calculate a rolling average and direction |
+| 2540 | project-lab/financial_controls | `frequency_audit.py` | count categorical observations and rank common values |
+| 2541 | project-lab/financial_controls | `record_validator.py` | validate required fields and report invalid records |
+| 2542 | project-lab/financial_controls | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2543 | project-lab/financial_controls | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2544 | project-lab/financial_controls | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2545 | project-lab/financial_controls | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2546 | project-lab/financial_controls | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2547 | project-lab/financial_controls | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2548 | project-lab/data_governance | `metric_profile.py` | summarize numeric measurements |
+| 2549 | project-lab/data_governance | `threshold_audit.py` | classify observations against an operational threshold |
+| 2550 | project-lab/data_governance | `rolling_trend.py` | calculate a rolling average and direction |
+| 2551 | project-lab/data_governance | `frequency_audit.py` | count categorical observations and rank common values |
+| 2552 | project-lab/data_governance | `record_validator.py` | validate required fields and report invalid records |
+| 2553 | project-lab/data_governance | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2554 | project-lab/data_governance | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2555 | project-lab/data_governance | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2556 | project-lab/data_governance | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2557 | project-lab/data_governance | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2558 | project-lab/data_governance | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2559 | project-lab/privacy_operations | `metric_profile.py` | summarize numeric measurements |
+| 2560 | project-lab/privacy_operations | `threshold_audit.py` | classify observations against an operational threshold |
+| 2561 | project-lab/privacy_operations | `rolling_trend.py` | calculate a rolling average and direction |
+| 2562 | project-lab/privacy_operations | `frequency_audit.py` | count categorical observations and rank common values |
+| 2563 | project-lab/privacy_operations | `record_validator.py` | validate required fields and report invalid records |
+| 2564 | project-lab/privacy_operations | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2565 | project-lab/privacy_operations | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2566 | project-lab/privacy_operations | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2567 | project-lab/privacy_operations | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2568 | project-lab/privacy_operations | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2569 | project-lab/privacy_operations | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2570 | project-lab/platform_reliability | `metric_profile.py` | summarize numeric measurements |
+| 2571 | project-lab/platform_reliability | `threshold_audit.py` | classify observations against an operational threshold |
+| 2572 | project-lab/platform_reliability | `rolling_trend.py` | calculate a rolling average and direction |
+| 2573 | project-lab/platform_reliability | `frequency_audit.py` | count categorical observations and rank common values |
+| 2574 | project-lab/platform_reliability | `record_validator.py` | validate required fields and report invalid records |
+| 2575 | project-lab/platform_reliability | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2576 | project-lab/platform_reliability | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2577 | project-lab/platform_reliability | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2578 | project-lab/platform_reliability | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2579 | project-lab/platform_reliability | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2580 | project-lab/platform_reliability | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
+| 2581 | project-lab/digital_archives | `metric_profile.py` | summarize numeric measurements |
+| 2582 | project-lab/digital_archives | `threshold_audit.py` | classify observations against an operational threshold |
+| 2583 | project-lab/digital_archives | `rolling_trend.py` | calculate a rolling average and direction |
+| 2584 | project-lab/digital_archives | `frequency_audit.py` | count categorical observations and rank common values |
+| 2585 | project-lab/digital_archives | `record_validator.py` | validate required fields and report invalid records |
+| 2586 | project-lab/digital_archives | `duplicate_reconciler.py` | identify duplicate business identifiers without discarding source rows |
+| 2587 | project-lab/digital_archives | `interval_planner.py` | merge overlapping time or numeric intervals |
+| 2588 | project-lab/digital_archives | `allocation_solver.py` | allocate a finite budget proportionally using largest remainders |
+| 2589 | project-lab/digital_archives | `dependency_order.py` | topologically order prerequisites and detect cycles |
+| 2590 | project-lab/digital_archives | `text_signal_report.py` | extract token frequencies and keyword coverage from text |
+| 2591 | project-lab/digital_archives | `forecast_baseline.py` | produce a transparent linear least-squares baseline forecast |
