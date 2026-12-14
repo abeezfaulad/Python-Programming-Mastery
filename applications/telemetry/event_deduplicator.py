@@ -10,9 +10,9 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     seen=set(); out=[]
-        for x in data['events']:
-            if x['id'] not in seen: seen.add(x['id']); out.append(x)
-        return out
+    for x in data['events']:
+        if x['id'] not in seen: seen.add(x['id']); out.append(x)
+    return out
 
 
 def main() -> None:

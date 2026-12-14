@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     groups=defaultdict(list)
-        for x in data['points']: groups[datetime.fromisoformat(x['timestamp']).date().isoformat()].append(float(x['value']))
-        return {k:{'count':len(v),'sum':sum(v),'mean':statistics.mean(v)} for k,v in sorted(groups.items())}
+    for x in data['points']: groups[datetime.fromisoformat(x['timestamp']).date().isoformat()].append(float(x['value']))
+    return {k:{'count':len(v),'sum':sum(v),'mean':statistics.mean(v)} for k,v in sorted(groups.items())}
 
 
 def main() -> None:

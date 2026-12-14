@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     cats=defaultdict(float)
-        for x in data['expenses']: cats[x['category']]+=float(x['amount'])
-        return {'actual_by_category':dict(cats),'total_actual':sum(cats.values()),'budget_remaining':float(data['budget'])-sum(cats.values())}
+    for x in data['expenses']: cats[x['category']]+=float(x['amount'])
+    return {'actual_by_category':dict(cats),'total_actual':sum(cats.values()),'budget_remaining':float(data['budget'])-sum(cats.values())}
 
 
 def main() -> None:
