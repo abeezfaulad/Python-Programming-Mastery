@@ -1818,3 +1818,109 @@ Each of 25 domains has 20 independent utilities for validation, analysis, report
 | 1239 | applications/data_quality | `csv_row_width_auditor.py` | csv row width auditor application. |
 | 1240 | applications/data_quality | `outlier_iqr_report.py` | outlier iqr report application. |
 | 1241 | applications/data_quality | `null_rate_dashboard.py` | null rate dashboard application. |
+
+
+## Systems, computing, and domain applications — 100 new programs
+
+| # | Area | Program | Focus |
+|---:|---|---|---|
+| 1242 | applications/database_engineering | `migration_dependency_map.py` | Order schema migrations from dependency metadata. |
+| 1243 | applications/database_engineering | `index_candidate_ranker.py` | Rank index candidates from query frequency and selectivity. |
+| 1244 | applications/database_engineering | `bind_parameter_checker.py` | Detect missing or unused SQL bind parameters. |
+| 1245 | applications/database_engineering | `pool_capacity_estimator.py` | Estimate safe worker count from connection limits. |
+| 1246 | applications/database_engineering | `backup_checksum_auditor.py` | Verify backup entries against expected SHA-256 digests. |
+| 1247 | applications/database_engineering | `schema_field_diff.py` | Compare schema snapshots and list field changes. |
+| 1248 | applications/database_engineering | `deterministic_seed_selector.py` | Select deterministic seed records using a fixed seed. |
+| 1249 | applications/database_engineering | `transaction_backoff_calculator.py` | Calculate capped exponential transaction retry delays. |
+| 1250 | applications/database_engineering | `retention_policy_report.py` | Identify records older than a retention cutoff. |
+| 1251 | applications/database_engineering | `storage_growth_projection.py` | Project storage use from measured daily growth. |
+| 1252 | applications/platform_ops | `process_snapshot_report.py` | Summarize supplied process resource snapshots. |
+| 1253 | applications/platform_ops | `disk_exhaustion_forecast.py` | Estimate days until a volume reaches its capacity limit. |
+| 1254 | applications/platform_ops | `service_prerequisite_checker.py` | Validate declared service prerequisites. |
+| 1255 | applications/platform_ops | `log_retention_scheduler.py` | Schedule log deletion by age and size constraints. |
+| 1256 | applications/platform_ops | `environment_key_auditor.py` | Flag risky environment variable names without revealing values. |
+| 1257 | applications/platform_ops | `permission_mode_report.py` | Compare permission modes against an allowlist. |
+| 1258 | applications/platform_ops | `cron_field_validator.py` | Validate five-field cron expressions and ranges. |
+| 1259 | applications/platform_ops | `directory_size_inventory.py` | Aggregate file sizes from a path inventory. |
+| 1260 | applications/platform_ops | `archive_manifest_checker.py` | Compare archive member lists with an expected manifest. |
+| 1261 | applications/platform_ops | `availability_objective_report.py` | Calculate availability against a service objective. |
+| 1262 | applications/release_engineering | `version_order_validator.py` | Compare semantic versions with prerelease ordering. |
+| 1263 | applications/release_engineering | `release_note_compiler.py` | Compile categorized changes into release notes. |
+| 1264 | applications/release_engineering | `tag_sequence_auditor.py` | Find missing tags in a release sequence. |
+| 1265 | applications/release_engineering | `license_notice_inventory.py` | Inventory license declarations and notice requirements. |
+| 1266 | applications/release_engineering | `dependency_pin_checker.py` | Find dependencies without pinned versions. |
+| 1267 | applications/release_engineering | `config_drift_detector.py` | Report nested configuration drift paths. |
+| 1268 | applications/release_engineering | `dotenv_duplicate_finder.py` | Detect duplicate dotenv assignments. |
+| 1269 | applications/release_engineering | `api_compatibility_auditor.py` | Identify removed required API fields. |
+| 1270 | applications/release_engineering | `schema_required_fields.py` | Validate required keys in JSON records. |
+| 1271 | applications/release_engineering | `artifact_checksum_builder.py` | Build deterministic artifact checksum manifests. |
+| 1272 | applications/numerical_methods | `composite_trapezoid_integrator.py` | Integrate sampled points with the trapezoid rule. |
+| 1273 | applications/numerical_methods | `bracketed_bisection_solver.py` | Find a sign-changing root bracket with bisection. |
+| 1274 | applications/numerical_methods | `rectangular_matrix_transposer.py` | Transpose a rectangular matrix. |
+| 1275 | applications/numerical_methods | `piecewise_linear_interpolator.py` | Interpolate between two points on a line. |
+| 1276 | applications/numerical_methods | `signal_rms_analyzer.py` | Compute RMS and peak values over fixed windows. |
+| 1277 | applications/numerical_methods | `exponential_smoother.py` | Calculate exponential moving averages. |
+| 1278 | applications/numerical_methods | `monte_carlo_pi.py` | Estimate pi with seeded random sampling. |
+| 1279 | applications/numerical_methods | `uncertainty_combiner.py` | Combine independent standard uncertainties. |
+| 1280 | applications/numerical_methods | `bootstrap_sample_generator.py` | Generate bootstrap samples with a reproducible seed. |
+| 1281 | applications/numerical_methods | `standard_score_report.py` | Calculate z-scores from a sample. |
+| 1282 | applications/personal_workflows | `monthly_budget_book.py` | Track spending against category budgets. |
+| 1283 | applications/personal_workflows | `reading_velocity_log.py` | Summarize reading pace from session logs. |
+| 1284 | applications/personal_workflows | `household_asset_register.py` | Track household assets and warranty dates. |
+| 1285 | applications/personal_workflows | `study_block_allocator.py` | Allocate available study minutes across topics. |
+| 1286 | applications/personal_workflows | `recipe_batch_costing.py` | Calculate ingredient cost for scaled recipes. |
+| 1287 | applications/personal_workflows | `volunteer_roster_planner.py` | Assign volunteer shifts while checking availability. |
+| 1288 | applications/personal_workflows | `book_loan_register.py` | Track borrowed books and due dates. |
+| 1289 | applications/personal_workflows | `backup_snapshot_catalog.py` | Catalog backup snapshots and detect duplicate IDs. |
+| 1290 | applications/personal_workflows | `garden_job_calendar.py` | List garden tasks due by a selected date. |
+| 1291 | applications/personal_workflows | `subscription_renewal_audit.py` | Identify subscriptions with upcoming renewals. |
+| 1292 | applications/manufacturing_ops | `first_pass_yield_report.py` | Calculate first-pass yield from inspected and accepted counts. |
+| 1293 | applications/manufacturing_ops | `downtime_reason_summary.py` | Aggregate downtime by cause. |
+| 1294 | applications/manufacturing_ops | `work_order_ranker.py` | Rank work orders by urgency and impact. |
+| 1295 | applications/manufacturing_ops | `batch_traceability_auditor.py` | Check required batch traceability identifiers. |
+| 1296 | applications/manufacturing_ops | `scrap_cost_report.py` | Calculate scrap value from quantities and unit costs. |
+| 1297 | applications/manufacturing_ops | `machine_capacity_estimator.py` | Estimate machine output from cycle time and shifts. |
+| 1298 | applications/manufacturing_ops | `quality_hold_tracker.py` | Track quality holds and missing release evidence. |
+| 1299 | applications/manufacturing_ops | `shift_output_comparison.py` | Compare output totals between shifts. |
+| 1300 | applications/manufacturing_ops | `material_shortage_detector.py` | Compare material stock with planned demand. |
+| 1301 | applications/manufacturing_ops | `maintenance_due_calculator.py` | Calculate maintenance due status from operating hours. |
+| 1302 | applications/civic_administration | `permit_application_queue.py` | Prioritize permit applications by age and completeness. |
+| 1303 | applications/civic_administration | `service_request_sla_audit.py` | Check service requests against response and resolution targets. |
+| 1304 | applications/civic_administration | `community_asset_register.py` | Track condition and inspection metadata for civic assets. |
+| 1305 | applications/civic_administration | `grant_spend_tracker.py` | Compare grant spending with approved amounts. |
+| 1306 | applications/civic_administration | `venue_capacity_checker.py` | Check registrations against venue capacity. |
+| 1307 | applications/civic_administration | `inspection_followup_report.py` | List inspections with unresolved actions. |
+| 1308 | applications/civic_administration | `caseworkload_balancer.py` | Distribute cases by staff workload. |
+| 1309 | applications/civic_administration | `facility_booking_conflicts.py` | Detect overlapping facility reservations. |
+| 1310 | applications/civic_administration | `response_time_distribution.py` | Summarize response-time percentiles by service. |
+| 1311 | applications/civic_administration | `records_expiry_report.py` | Flag records approaching expiry. |
+| 1312 | applications/finance_operations | `invoice_aging_buckets.py` | Place invoices into standard aging buckets. |
+| 1313 | applications/finance_operations | `weekly_cash_position.py` | Forecast weekly net cash from dated transactions. |
+| 1314 | applications/finance_operations | `payment_waterfall_allocator.py` | Allocate a payment to oldest open invoices first. |
+| 1315 | applications/finance_operations | `ledger_reconciliation_report.py` | Report ledger differences beyond tolerance. |
+| 1316 | applications/finance_operations | `expense_policy_checker.py` | Flag expenses above policy limits. |
+| 1317 | applications/finance_operations | `progressive_withholding_estimator.py` | Estimate withholding across progressive bands. |
+| 1318 | applications/finance_operations | `budget_commitment_audit.py` | Compare committed funds with approved budgets. |
+| 1319 | applications/finance_operations | `vendor_concentration_report.py` | Calculate vendor spend concentration. |
+| 1320 | applications/finance_operations | `receivables_priority_queue.py` | Rank receivables by overdue amount and age. |
+| 1321 | applications/finance_operations | `currency_net_exposure.py` | Summarize net exposure by currency. |
+| 1322 | applications/academic_administration | `course_requirement_completion.py` | Calculate completion against course requirements. |
+| 1323 | applications/academic_administration | `assessment_weight_auditor.py` | Check assessment weights against a target total. |
+| 1324 | applications/academic_administration | `classroom_seat_allocator.py` | Assign students to rooms within capacity. |
+| 1325 | applications/academic_administration | `feedback_queue_ranker.py` | Prioritize unreviewed submissions by age. |
+| 1326 | applications/academic_administration | `scholarship_rule_checker.py` | Evaluate scholarship eligibility rules. |
+| 1327 | applications/academic_administration | `lab_checkout_register.py` | Track equipment checkout and due dates. |
+| 1328 | applications/academic_administration | `exam_schedule_conflicts.py` | Find overlapping examination slots for students. |
+| 1329 | applications/academic_administration | `student_progress_flags.py` | Flag progress values below a threshold. |
+| 1330 | applications/academic_administration | `faculty_hours_balancer.py` | Compare faculty assigned hours with workload limits. |
+| 1331 | applications/academic_administration | `course_delivery_cost.py` | Estimate cost per enrolled student. |
+| 1332 | applications/sustainability_metrics | `waste_diversion_calculator.py` | Calculate the share of waste diverted from disposal. |
+| 1333 | applications/sustainability_metrics | `water_intensity_report.py` | Measure water consumption per output unit. |
+| 1334 | applications/sustainability_metrics | `fleet_emission_summary.py` | Estimate fleet emissions from distance and factors. |
+| 1335 | applications/sustainability_metrics | `building_energy_baseline.py` | Calculate energy baseline from meter readings. |
+| 1336 | applications/sustainability_metrics | `recycling_contamination_check.py` | Flag recycling batches above contamination tolerance. |
+| 1337 | applications/sustainability_metrics | `tree_survival_dashboard.py` | Calculate tree survival rates by planting cohort. |
+| 1338 | applications/sustainability_metrics | `food_waste_costing.py` | Estimate discarded food cost by category. |
+| 1339 | applications/sustainability_metrics | `renewable_capacity_factor.py` | Calculate renewable generation capacity factor. |
+| 1340 | applications/sustainability_metrics | `journey_carbon_estimator.py` | Estimate travel emissions by transport mode. |
+| 1341 | applications/sustainability_metrics | `target_gap_analyzer.py` | Measure actual performance against targets. |
