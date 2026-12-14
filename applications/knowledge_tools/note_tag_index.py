@@ -10,9 +10,9 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     index=defaultdict(list)
-        for x in data['notes']:
-            for tag in x.get('tags',[]): index[tag].append(x['id'])
-        return dict(index)
+    for x in data['notes']:
+        for tag in x.get('tags',[]): index[tag].append(x['id'])
+    return dict(index)
 
 
 def main() -> None:

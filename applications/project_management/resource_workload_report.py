@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     groups=defaultdict(float)
-        for x in data['assignments']: groups[x['resource']]+=float(x['hours'])
-        return dict(groups)
+    for x in data['assignments']: groups[x['resource']]+=float(x['hours'])
+    return dict(groups)
 
 
 def main() -> None:

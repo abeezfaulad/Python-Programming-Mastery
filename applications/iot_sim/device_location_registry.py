@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     groups=defaultdict(list)
-        for x in data['devices']: groups[x['location']].append(x['id'])
-        return dict(groups)
+    for x in data['devices']: groups[x['location']].append(x['id'])
+    return dict(groups)
 
 
 def main() -> None:

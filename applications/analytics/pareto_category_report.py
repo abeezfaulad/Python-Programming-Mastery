@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     counts=Counter(data['categories']); total=sum(counts.values()); out=[]; cumulative=0
-        for k,v in counts.most_common(): cumulative+=v; out.append({'category':k,'count':v,'share_percent':100*v/total if total else 0,'cumulative_percent':100*cumulative/total if total else 0})
-        return out
+    for k,v in counts.most_common(): cumulative+=v; out.append({'category':k,'count':v,'share_percent':100*v/total if total else 0,'cumulative_percent':100*cumulative/total if total else 0})
+    return out
 
 
 def main() -> None:

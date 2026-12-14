@@ -10,10 +10,10 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     seen=set(); out=[]
-        for x in data['bookmarks']:
-            key=urllib.parse.urldefrag(x['url'].strip().rstrip('/'))[0].casefold()
-            if key not in seen: seen.add(key); out.append(x)
-        return out
+    for x in data['bookmarks']:
+        key=urllib.parse.urldefrag(x['url'].strip().rstrip('/'))[0].casefold()
+        if key not in seen: seen.add(key); out.append(x)
+    return out
 
 
 def main() -> None:

@@ -10,10 +10,10 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     items=data['entries']; valid=[]; invalid=[]
-        for x in items:
-            try: valid.append(str(ipaddress.ip_network(x,strict=False)))
-            except ValueError: invalid.append(x)
-        return {'invalid':invalid,'duplicates':[k for k,n in Counter(valid).items() if n>1]}
+    for x in items:
+        try: valid.append(str(ipaddress.ip_network(x,strict=False)))
+        except ValueError: invalid.append(x)
+    return {'invalid':invalid,'duplicates':[k for k,n in Counter(valid).items() if n>1]}
 
 
 def main() -> None:
