@@ -4,14 +4,14 @@ import importlib.util
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 APP_ROOT=ROOT/"applications"
-NEW_AREAS=["finance","education","text","data","productivity","business","planning","devtools","environment","games","ai_ml","cybersecurity","web_api","databases","networking","science","geospatial","cli_tools","quality","media","home_management","events","ecommerce","logistics","research","math","language","accessibility","monitoring","agriculture","travel","sports_analytics","manufacturing","legal_admin","personal_finance","food_service","robotics_sim","documents","telemetry","education_ops"]
+NEW_AREAS=["finance","education","text","data","productivity","business","planning","devtools","environment","games","ai_ml","cybersecurity","web_api","databases","networking","science","geospatial","cli_tools","quality","media","home_management","events","ecommerce","logistics","research","math","language","accessibility","monitoring","agriculture","travel","sports_analytics","manufacturing","legal_admin","personal_finance","food_service","robotics_sim","documents","telemetry","education_ops","hr","project_management","customer_support","security_ops","analytics","supply_chain","real_estate","library_system","knowledge_tools","iot_sim"]
 def _load(path:Path):
     name="app_"+"_".join(path.relative_to(APP_ROOT).with_suffix("").parts)
     spec=importlib.util.spec_from_file_location(name,path); assert spec and spec.loader
     module=importlib.util.module_from_spec(spec); spec.loader.exec_module(module); return module
 def test_every_new_application_module_imports():
     paths=sorted(p for area in NEW_AREAS for p in (APP_ROOT/area).glob("*.py") if p.name!="__init__.py")
-    assert len(paths)==403
+    assert len(paths)==504
     for path in paths: assert callable(_load(path).run)
 def test_loan_amortization_reaches_zero_balance():
     rows=_load(APP_ROOT/"finance"/"loan_amortization.py").run({"principal":1200,"annual_rate":0,"months":12})
@@ -49,3 +49,9 @@ def test_travel_document_expiry():
 def test_robot_grid_pathfinder():
     result=_load(APP_ROOT/"robotics_sim"/"grid_pathfinder.py").run({"start":[0,0],"goal":[1,1],"blocked":[],"rows":2,"cols":2})
     assert result[0]==[0,0] and result[-1]==[1,1]
+def test_employee_leave_balance():
+    result=_load(APP_ROOT/"hr"/"leave_balance_calculator.py").run({"employees":{"A":{"allowance":20,"used":7}}})
+    assert result["A"]==13
+def test_customer_ticket_sla():
+    result=_load(APP_ROOT/"customer_support"/"ticket_sla_audit.py").run({"response_sla":60,"resolution_sla":24,"tickets":[{"id":1,"response_minutes":30,"resolution_hours":25}]})
+    assert result[0]["response_breached"] is False and result[0]["resolution_breached"] is True

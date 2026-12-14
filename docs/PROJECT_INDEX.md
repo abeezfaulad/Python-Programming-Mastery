@@ -1609,3 +1609,109 @@ Each of 25 domains has 20 independent utilities for validation, analysis, report
 | 1041 | applications/travel | `travel_document_expiry.py` | travel document expiry application. |
 | 1042 | applications/travel | `trip_budget_tracker.py` | trip budget tracker application. |
 | 1043 | applications/travel | `trip_expense_splitter.py` | trip expense splitter application. |
+
+## Business and operations application batch — 101 programs
+
+| # | Area | Program | Focus |
+|---:|---|---|---|
+| 1044 | applications/analytics | `ab_test_lift_calculator.py` | ab test lift calculator application. |
+| 1045 | applications/analytics | `cohort_retention_table.py` | cohort retention table application. |
+| 1046 | applications/analytics | `conversion_funnel_report.py` | conversion funnel report application. |
+| 1047 | applications/analytics | `customer_lifetime_value_simple.py` | customer lifetime value simple application. |
+| 1048 | applications/analytics | `distribution_summary.py` | distribution summary application. |
+| 1049 | applications/analytics | `funnel_dropoff_report.py` | funnel dropoff report application. |
+| 1050 | applications/analytics | `kpi_target_tracker.py` | kpi target tracker application. |
+| 1051 | applications/analytics | `pareto_category_report.py` | pareto category report application. |
+| 1052 | applications/analytics | `segment_comparison_report.py` | segment comparison report application. |
+| 1053 | applications/analytics | `weighted_kpi_score.py` | weighted kpi score application. |
+| 1054 | applications/customer_support | `agent_workload_report.py` | agent workload report application. |
+| 1055 | applications/customer_support | `csat_score_report.py` | csat score report application. |
+| 1056 | applications/customer_support | `customer_issue_classifier.py` | customer issue classifier application. |
+| 1057 | applications/customer_support | `duplicate_ticket_finder.py` | duplicate ticket finder application. |
+| 1058 | applications/customer_support | `first_response_time_report.py` | first response time report application. |
+| 1059 | applications/customer_support | `support_tag_aggregator.py` | support tag aggregator application. |
+| 1060 | applications/customer_support | `ticket_backlog_summary.py` | ticket backlog summary application. |
+| 1061 | applications/customer_support | `ticket_escalation_router.py` | ticket escalation router application. |
+| 1062 | applications/customer_support | `ticket_resolution_duration.py` | ticket resolution duration application. |
+| 1063 | applications/customer_support | `ticket_sla_audit.py` | ticket sla audit application. |
+| 1064 | applications/hr | `employee_directory_search.py` | employee directory search application. |
+| 1065 | applications/hr | `employee_tenure_report.py` | employee tenure report application. |
+| 1066 | applications/hr | `headcount_by_department.py` | headcount by department application. |
+| 1067 | applications/hr | `leave_balance_calculator.py` | leave balance calculator application. |
+| 1068 | applications/hr | `onboarding_checklist.py` | onboarding checklist application. |
+| 1069 | applications/hr | `overtime_audit.py` | overtime audit application. |
+| 1070 | applications/hr | `payroll_gross_calculator.py` | payroll gross calculator application. |
+| 1071 | applications/hr | `salary_band_comparator.py` | salary band comparator application. |
+| 1072 | applications/hr | `staffing_gap_report.py` | staffing gap report application. |
+| 1073 | applications/hr | `training_completion_report.py` | training completion report application. |
+| 1074 | applications/iot_sim | `device_firmware_inventory.py` | device firmware inventory application. |
+| 1075 | applications/iot_sim | `device_location_registry.py` | device location registry application. |
+| 1076 | applications/iot_sim | `device_message_rate.py` | device message rate application. |
+| 1077 | applications/iot_sim | `device_registry_validator.py` | device registry validator application. |
+| 1078 | applications/iot_sim | `iot_command_allowlist.py` | iot command allowlist application. |
+| 1079 | applications/iot_sim | `iot_message_deduplicator.py` | iot message deduplicator application. |
+| 1080 | applications/iot_sim | `iot_payload_validator.py` | iot payload validator application. |
+| 1081 | applications/iot_sim | `mqtt_topic_matcher.py` | mqtt topic matcher application. |
+| 1082 | applications/iot_sim | `sensor_calibration_report.py` | sensor calibration report application. |
+| 1083 | applications/iot_sim | `sensor_unit_conversion.py` | sensor unit conversion application. |
+| 1084 | applications/knowledge_tools | `bookmark_deduplicator.py` | bookmark deduplicator application. |
+| 1085 | applications/knowledge_tools | `bookmark_domain_summary.py` | bookmark domain summary application. |
+| 1086 | applications/knowledge_tools | `knowledge_gap_report.py` | knowledge gap report application. |
+| 1087 | applications/knowledge_tools | `meeting_note_action_extractor.py` | meeting note action extractor application. |
+| 1088 | applications/knowledge_tools | `note_search_ranker.py` | note search ranker application. |
+| 1089 | applications/knowledge_tools | `note_tag_index.py` | note tag index application. |
+| 1090 | applications/knowledge_tools | `note_word_count_report.py` | note word count report application. |
+| 1091 | applications/knowledge_tools | `personal_glossary_builder.py` | personal glossary builder application. |
+| 1092 | applications/knowledge_tools | `reading_queue_prioritizer.py` | reading queue prioritizer application. |
+| 1093 | applications/knowledge_tools | `study_reference_formatter.py` | study reference formatter application. |
+| 1094 | applications/library_system | `book_search_index.py` | book search index application. |
+| 1095 | applications/library_system | `book_tag_aggregator.py` | book tag aggregator application. |
+| 1096 | applications/library_system | `circulation_statistics.py` | circulation statistics application. |
+| 1097 | applications/library_system | `isbn10_validator.py` | isbn10 validator application. |
+| 1098 | applications/library_system | `library_fine_calculator.py` | library fine calculator application. |
+| 1099 | applications/library_system | `library_overdue_report.py` | library overdue report application. |
+| 1100 | applications/library_system | `loan_eligibility_checker.py` | loan eligibility checker application. |
+| 1101 | applications/library_system | `membership_expiry_report.py` | membership expiry report application. |
+| 1102 | applications/library_system | `reservation_queue_position.py` | reservation queue position application. |
+| 1103 | applications/library_system | `shelf_code_generator.py` | shelf code generator application. |
+| 1104 | applications/project_management | `burndown_projection.py` | burndown projection application. |
+| 1105 | applications/project_management | `change_log_builder.py` | change log builder application. |
+| 1106 | applications/project_management | `milestone_status_report.py` | milestone status report application. |
+| 1107 | applications/project_management | `project_budget_variance.py` | project budget variance application. |
+| 1108 | applications/project_management | `project_phase_gate.py` | project phase gate application. |
+| 1109 | applications/project_management | `resource_workload_report.py` | resource workload report application. |
+| 1110 | applications/project_management | `risk_register_score.py` | risk register score application. |
+| 1111 | applications/project_management | `sprint_capacity_planner.py` | sprint capacity planner application. |
+| 1112 | applications/project_management | `sprint_velocity_report.py` | sprint velocity report application. |
+| 1113 | applications/project_management | `task_completion_dashboard.py` | task completion dashboard application. |
+| 1114 | applications/real_estate | `lease_expiry_tracker.py` | lease expiry tracker application. |
+| 1115 | applications/real_estate | `maintenance_cost_per_unit.py` | maintenance cost per unit application. |
+| 1116 | applications/real_estate | `property_area_converter.py` | property area converter application. |
+| 1117 | applications/real_estate | `property_cap_rate.py` | property cap rate application. |
+| 1118 | applications/real_estate | `property_comparison_ranker.py` | property comparison ranker application. |
+| 1119 | applications/real_estate | `property_occupancy_report.py` | property occupancy report application. |
+| 1120 | applications/real_estate | `real_estate_cashflow.py` | real estate cashflow application. |
+| 1121 | applications/real_estate | `rent_escalation_schedule.py` | rent escalation schedule application. |
+| 1122 | applications/real_estate | `rental_yield_calculator.py` | rental yield calculator application. |
+| 1123 | applications/real_estate | `tenant_payment_ledger.py` | tenant payment ledger application. |
+| 1124 | applications/security_ops | `allowlist_review.py` | allowlist review application. |
+| 1125 | applications/security_ops | `audit_event_summary.py` | audit event summary application. |
+| 1126 | applications/security_ops | `certificate_expiry_report.py` | certificate expiry report application. |
+| 1127 | applications/security_ops | `configuration_baseline_diff.py` | configuration baseline diff application. |
+| 1128 | applications/security_ops | `file_hash_manifest.py` | file hash manifest application. |
+| 1129 | applications/security_ops | `login_anomaly_summary.py` | login anomaly summary application. |
+| 1130 | applications/security_ops | `policy_control_matrix.py` | policy control matrix application. |
+| 1131 | applications/security_ops | `privilege_review_report.py` | privilege review report application. |
+| 1132 | applications/security_ops | `security_exception_expiry.py` | security exception expiry application. |
+| 1133 | applications/security_ops | `sensitive_pattern_scanner.py` | sensitive pattern scanner application. |
+| 1134 | applications/supply_chain | `demand_forecast_moving_average.py` | demand forecast moving average application. |
+| 1135 | applications/supply_chain | `inventory_age_buckets.py` | inventory age buckets application. |
+| 1136 | applications/supply_chain | `inventory_turnover_ratio.py` | inventory turnover ratio application. |
+| 1137 | applications/supply_chain | `order_fill_rate.py` | order fill rate application. |
+| 1138 | applications/supply_chain | `purchase_order_variance.py` | purchase order variance application. |
+| 1139 | applications/supply_chain | `reorder_quantity_report.py` | reorder quantity report application. |
+| 1140 | applications/supply_chain | `safety_stock_calculator.py` | safety stock calculator application. |
+| 1141 | applications/supply_chain | `shipment_exception_report.py` | shipment exception report application. |
+| 1142 | applications/supply_chain | `supplier_lead_time_report.py` | supplier lead time report application. |
+| 1143 | applications/supply_chain | `supplier_reliability_score.py` | supplier reliability score application. |
+| 1144 | applications/supply_chain | `warehouse_bin_utilization.py` | warehouse bin utilization application. |
