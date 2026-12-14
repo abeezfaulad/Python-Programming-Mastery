@@ -1191,132 +1191,104 @@ Each of 25 domains has 20 independent utilities for validation, analysis, report
 
 | # | Area | Program | Focus |
 |---:|---|---|---|
-| 641 | applications/assignment_tracker.py | `assignment_tracker.py` | assignment tracker application. |
-| 642 | applications/attendance_planner.py | `attendance_planner.py` | attendance planner application. |
-| 643 | applications/business | `appointment_gap_finder.py` | appointment gap finder application. |
-| 644 | applications/business | `customer_rfm_segments.py` | customer rfm segments application. |
-| 645 | applications/business | `expense_policy_audit.py` | expense policy audit application. |
-| 646 | applications/business | `inventory_reorder_report.py` | inventory reorder report application. |
-| 647 | applications/business | `product_margin_report.py` | product margin report application. |
-| 648 | applications/business | `purchase_order_checker.py` | purchase order checker application. |
-| 649 | applications/business | `sales_commission.py` | sales commission application. |
-| 650 | applications/business | `service_level_report.py` | service level report application. |
-| 651 | applications/business | `shift_roster_checker.py` | shift roster checker application. |
-| 652 | applications/business | `supplier_scorecard.py` | supplier scorecard application. |
-| 653 | applications/contact_search.py | `contact_search.py` | contact search application. |
-| 654 | applications/data | `correlation_matrix.py` | correlation matrix application. |
-| 655 | applications/data | `csv_to_json.py` | csv to json application. |
-| 656 | applications/data | `data_quality_score.py` | data quality score application. |
-| 657 | applications/data | `dataset_sampler.py` | dataset sampler application. |
-| 658 | applications/data | `grouped_aggregate.py` | grouped aggregate application. |
-| 659 | applications/data | `json_schema_checker.py` | json schema checker application. |
-| 660 | applications/data | `jsonl_validator.py` | jsonl validator application. |
-| 661 | applications/data | `null_value_report.py` | null value report application. |
-| 662 | applications/data | `numeric_outlier_iqr.py` | numeric outlier iqr application. |
-| 663 | applications/data | `time_series_resampler.py` | time series resampler application. |
-| 664 | applications/devtools | `checksum_manifest.py` | checksum manifest application. |
-| 665 | applications/devtools | `config_merge.py` | config merge application. |
-| 666 | applications/devtools | `dependency_inventory.py` | dependency inventory application. |
-| 667 | applications/devtools | `env_file_parser.py` | env file parser application. |
-| 668 | applications/devtools | `http_status_classifier.py` | http status classifier application. |
-| 669 | applications/devtools | `log_level_counter.py` | log level counter application. |
-| 670 | applications/devtools | `port_list_normalizer.py` | port list normalizer application. |
-| 671 | applications/devtools | `regex_testbench.py` | regex testbench application. |
-| 672 | applications/devtools | `release_notes_builder.py` | release notes builder application. |
-| 673 | applications/devtools | `semantic_version_sorter.py` | semantic version sorter application. |
-| 674 | applications/education | `attendance_report.py` | attendance report application. |
-| 675 | applications/education | `citation_formatter.py` | citation formatter application. |
-| 676 | applications/education | `exam_countdown.py` | exam countdown application. |
-| 677 | applications/education | `flashcard_scheduler.py` | flashcard scheduler application. |
-| 678 | applications/education | `gradebook_summary.py` | gradebook summary application. |
-| 679 | applications/education | `quiz_grader.py` | quiz grader application. |
-| 680 | applications/education | `reading_progress.py` | reading progress application. |
-| 681 | applications/education | `rubric_score.py` | rubric score application. |
-| 682 | applications/education | `study_session_planner.py` | study session planner application. |
-| 683 | applications/education | `vocabulary_practice.py` | vocabulary practice application. |
-| 684 | applications/environment | `carbon_activity_ledger.py` | carbon activity ledger application. |
-| 685 | applications/environment | `compost_mix_calculator.py` | compost mix calculator application. |
-| 686 | applications/environment | `energy_cost_estimator.py` | energy cost estimator application. |
-| 687 | applications/environment | `garden_watering_calendar.py` | garden watering calendar application. |
-| 688 | applications/environment | `planting_date_planner.py` | planting date planner application. |
-| 689 | applications/environment | `rainfall_monthly_total.py` | rainfall monthly total application. |
-| 690 | applications/environment | `recycling_sort_guide.py` | recycling sort guide application. |
-| 691 | applications/environment | `seed_inventory.py` | seed inventory application. |
-| 692 | applications/environment | `water_usage_report.py` | water usage report application. |
-| 693 | applications/environment | `weather_summary.py` | weather summary application. |
-| 694 | applications/expense_splitter.py | `expense_splitter.py` | expense splitter application. |
-| 695 | applications/expense_tracker.py | `expense_tracker.py` | expense tracker application. |
-| 696 | applications/finance | `break_even_units.py` | break even units application. |
-| 697 | applications/finance | `budget_allocator.py` | budget allocator application. |
-| 698 | applications/finance | `cashflow_forecast.py` | cashflow forecast application. |
-| 699 | applications/finance | `compound_growth.py` | compound growth application. |
-| 700 | applications/finance | `debt_payoff_order.py` | debt payoff order application. |
-| 701 | applications/finance | `discount_comparator.py` | discount comparator application. |
-| 702 | applications/finance | `invoice_totals.py` | invoice totals application. |
-| 703 | applications/finance | `loan_amortization.py` | loan amortization application. |
-| 704 | applications/finance | `savings_goal.py` | savings goal application. |
-| 705 | applications/finance | `tax_bracket_calculator.py` | tax bracket calculator application. |
-| 706 | applications/flashcard_scheduler.py | `flashcard_scheduler.py` | flashcard scheduler application. |
-| 707 | applications/games | `bingo_card_generator.py` | bingo card generator application. |
-| 708 | applications/games | `bracket_builder.py` | bracket builder application. |
-| 709 | applications/games | `connect_four_winner.py` | connect four winner application. |
-| 710 | applications/games | `dice_probability_simulator.py` | dice probability simulator application. |
-| 711 | applications/games | `hangman_state.py` | hangman state application. |
-| 712 | applications/games | `number_guessing_engine.py` | number guessing engine application. |
-| 713 | applications/games | `scoreboard_ranker.py` | scoreboard ranker application. |
-| 714 | applications/games | `tic_tac_toe_validator.py` | tic tac toe validator application. |
-| 715 | applications/games | `word_frequency_puzzle.py` | word frequency puzzle application. |
-| 716 | applications/games | `word_scramble.py` | word scramble application. |
-| 717 | applications/gradebook.py | `gradebook.py` | gradebook application. |
-| 718 | applications/habit_streak.py | `habit_streak.py` | habit streak application. |
-| 719 | applications/habit_tracker.py | `habit_tracker.py` | habit tracker application. |
-| 720 | applications/inventory_reorder.py | `inventory_reorder.py` | inventory reorder application. |
-| 721 | applications/library_catalog.py | `library_catalog.py` | library catalog application. |
-| 722 | applications/meeting_minutes.py | `meeting_minutes.py` | meeting minutes application. |
-| 723 | applications/planning | `calendar_conflict_report.py` | calendar conflict report application. |
-| 724 | applications/planning | `delivery_window_checker.py` | delivery window checker application. |
-| 725 | applications/planning | `event_capacity_planner.py` | event capacity planner application. |
-| 726 | applications/planning | `packing_list_builder.py` | packing list builder application. |
-| 727 | applications/planning | `project_dependency_order.py` | project dependency order application. |
-| 728 | applications/planning | `resource_capacity_check.py` | resource capacity check application. |
-| 729 | applications/planning | `room_seating_plan.py` | room seating plan application. |
-| 730 | applications/planning | `route_distance_total.py` | route distance total application. |
-| 731 | applications/planning | `subscription_renewal_calendar.py` | subscription renewal calendar application. |
-| 732 | applications/planning | `travel_budget_split.py` | travel budget split application. |
-| 733 | applications/planning | `workload_balancer.py` | workload balancer application. |
-| 734 | applications/poll_tally.py | `poll_tally.py` | poll tally application. |
-| 735 | applications/pomodoro_planner.py | `pomodoro_planner.py` | pomodoro planner application. |
-| 736 | applications/productivity | `break_reminder_plan.py` | break reminder plan application. |
-| 737 | applications/productivity | `daily_checklist.py` | daily checklist application. |
-| 738 | applications/productivity | `deadline_tracker.py` | deadline tracker application. |
-| 739 | applications/productivity | `decision_scorecard.py` | decision scorecard application. |
-| 740 | applications/productivity | `goal_milestone_splitter.py` | goal milestone splitter application. |
-| 741 | applications/productivity | `habit_streaks.py` | habit streaks application. |
-| 742 | applications/productivity | `meeting_agenda_builder.py` | meeting agenda builder application. |
-| 743 | applications/productivity | `pomodoro_plan.py` | pomodoro plan application. |
-| 744 | applications/productivity | `task_priority_matrix.py` | task priority matrix application. |
-| 745 | applications/productivity | `weekly_time_budget.py` | weekly time budget application. |
-| 746 | applications/project_risk_ranker.py | `project_risk_ranker.py` | project risk ranker application. |
-| 747 | applications/quiz_application.py | `quiz_application.py` | quiz application application. |
-| 748 | applications/quiz_score_report.py | `quiz_score_report.py` | quiz score report application. |
-| 749 | applications/reading_progress.py | `reading_progress.py` | reading progress application. |
-| 750 | applications/recipe_scaler.py | `recipe_scaler.py` | recipe scaler application. |
-| 751 | applications/room_booking.py | `room_booking.py` | room booking application. |
-| 752 | applications/round_robin_fixtures.py | `round_robin_fixtures.py` | round robin fixtures application. |
-| 753 | applications/shopping_cart.py | `shopping_cart.py` | shopping cart application. |
-| 754 | applications/study_log_report.py | `study_log_report.py` | study log report application. |
-| 755 | applications/study_planner.py | `study_planner.py` | study planner application. |
-| 756 | applications/task_dependency_order.py | `task_dependency_order.py` | task dependency order application. |
-| 757 | applications/team_workload.py | `team_workload.py` | team workload application. |
-| 758 | applications/text | `csv_column_profile.py` | csv column profile application. |
-| 759 | applications/text | `duplicate_line_report.py` | duplicate line report application. |
-| 760 | applications/text | `keyword_extractor.py` | keyword extractor application. |
-| 761 | applications/text | `markdown_toc.py` | markdown toc application. |
-| 762 | applications/text | `reading_time_estimator.py` | reading time estimator application. |
-| 763 | applications/text | `sentence_splitter.py` | sentence splitter application. |
-| 764 | applications/text | `slug_batch.py` | slug batch application. |
-| 765 | applications/text | `text_cleaner.py` | text cleaner application. |
-| 766 | applications/text | `text_diff_summary.py` | text diff summary application. |
-| 767 | applications/text | `word_wrap.py` | word wrap application. |
-| 768 | applications/todo_cli.py | `todo_cli.py` | todo cli application. |
-| 769 | applications/weekly_goal_tracker.py | `weekly_goal_tracker.py` | weekly goal tracker application. |
+| 641 | applications/business | `appointment_gap_finder.py` | appointment gap finder application. |
+| 642 | applications/business | `customer_rfm_segments.py` | customer rfm segments application. |
+| 643 | applications/business | `expense_policy_audit.py` | expense policy audit application. |
+| 644 | applications/business | `inventory_reorder_report.py` | inventory reorder report application. |
+| 645 | applications/business | `product_margin_report.py` | product margin report application. |
+| 646 | applications/business | `purchase_order_checker.py` | purchase order checker application. |
+| 647 | applications/business | `sales_commission.py` | sales commission application. |
+| 648 | applications/business | `service_level_report.py` | service level report application. |
+| 649 | applications/business | `shift_roster_checker.py` | shift roster checker application. |
+| 650 | applications/business | `supplier_scorecard.py` | supplier scorecard application. |
+| 651 | applications/data | `correlation_matrix.py` | correlation matrix application. |
+| 652 | applications/data | `csv_to_json.py` | csv to json application. |
+| 653 | applications/data | `data_quality_score.py` | data quality score application. |
+| 654 | applications/data | `dataset_sampler.py` | dataset sampler application. |
+| 655 | applications/data | `grouped_aggregate.py` | grouped aggregate application. |
+| 656 | applications/data | `json_schema_checker.py` | json schema checker application. |
+| 657 | applications/data | `jsonl_validator.py` | jsonl validator application. |
+| 658 | applications/data | `null_value_report.py` | null value report application. |
+| 659 | applications/data | `numeric_outlier_iqr.py` | numeric outlier iqr application. |
+| 660 | applications/data | `time_series_resampler.py` | time series resampler application. |
+| 661 | applications/devtools | `checksum_manifest.py` | checksum manifest application. |
+| 662 | applications/devtools | `config_merge.py` | config merge application. |
+| 663 | applications/devtools | `dependency_inventory.py` | dependency inventory application. |
+| 664 | applications/devtools | `env_file_parser.py` | env file parser application. |
+| 665 | applications/devtools | `http_status_classifier.py` | http status classifier application. |
+| 666 | applications/devtools | `log_level_counter.py` | log level counter application. |
+| 667 | applications/devtools | `port_list_normalizer.py` | port list normalizer application. |
+| 668 | applications/devtools | `regex_testbench.py` | regex testbench application. |
+| 669 | applications/devtools | `release_notes_builder.py` | release notes builder application. |
+| 670 | applications/devtools | `semantic_version_sorter.py` | semantic version sorter application. |
+| 671 | applications/education | `attendance_report.py` | attendance report application. |
+| 672 | applications/education | `citation_formatter.py` | citation formatter application. |
+| 673 | applications/education | `exam_countdown.py` | exam countdown application. |
+| 674 | applications/education | `flashcard_scheduler.py` | flashcard scheduler application. |
+| 675 | applications/education | `gradebook_summary.py` | gradebook summary application. |
+| 676 | applications/education | `quiz_grader.py` | quiz grader application. |
+| 677 | applications/education | `reading_progress.py` | reading progress application. |
+| 678 | applications/education | `rubric_score.py` | rubric score application. |
+| 679 | applications/education | `study_session_planner.py` | study session planner application. |
+| 680 | applications/education | `vocabulary_practice.py` | vocabulary practice application. |
+| 681 | applications/environment | `carbon_activity_ledger.py` | carbon activity ledger application. |
+| 682 | applications/environment | `compost_mix_calculator.py` | compost mix calculator application. |
+| 683 | applications/environment | `energy_cost_estimator.py` | energy cost estimator application. |
+| 684 | applications/environment | `garden_watering_calendar.py` | garden watering calendar application. |
+| 685 | applications/environment | `planting_date_planner.py` | planting date planner application. |
+| 686 | applications/environment | `rainfall_monthly_total.py` | rainfall monthly total application. |
+| 687 | applications/environment | `recycling_sort_guide.py` | recycling sort guide application. |
+| 688 | applications/environment | `seed_inventory.py` | seed inventory application. |
+| 689 | applications/environment | `water_usage_report.py` | water usage report application. |
+| 690 | applications/environment | `weather_summary.py` | weather summary application. |
+| 691 | applications/finance | `break_even_units.py` | break even units application. |
+| 692 | applications/finance | `budget_allocator.py` | budget allocator application. |
+| 693 | applications/finance | `cashflow_forecast.py` | cashflow forecast application. |
+| 694 | applications/finance | `compound_growth.py` | compound growth application. |
+| 695 | applications/finance | `debt_payoff_order.py` | debt payoff order application. |
+| 696 | applications/finance | `discount_comparator.py` | discount comparator application. |
+| 697 | applications/finance | `invoice_totals.py` | invoice totals application. |
+| 698 | applications/finance | `loan_amortization.py` | loan amortization application. |
+| 699 | applications/finance | `savings_goal.py` | savings goal application. |
+| 700 | applications/finance | `tax_bracket_calculator.py` | tax bracket calculator application. |
+| 701 | applications/games | `bingo_card_generator.py` | bingo card generator application. |
+| 702 | applications/games | `bracket_builder.py` | bracket builder application. |
+| 703 | applications/games | `connect_four_winner.py` | connect four winner application. |
+| 704 | applications/games | `dice_probability_simulator.py` | dice probability simulator application. |
+| 705 | applications/games | `hangman_state.py` | hangman state application. |
+| 706 | applications/games | `number_guessing_engine.py` | number guessing engine application. |
+| 707 | applications/games | `scoreboard_ranker.py` | scoreboard ranker application. |
+| 708 | applications/games | `tic_tac_toe_validator.py` | tic tac toe validator application. |
+| 709 | applications/games | `word_frequency_puzzle.py` | word frequency puzzle application. |
+| 710 | applications/games | `word_scramble.py` | word scramble application. |
+| 711 | applications/planning | `calendar_conflict_report.py` | calendar conflict report application. |
+| 712 | applications/planning | `delivery_window_checker.py` | delivery window checker application. |
+| 713 | applications/planning | `event_capacity_planner.py` | event capacity planner application. |
+| 714 | applications/planning | `packing_list_builder.py` | packing list builder application. |
+| 715 | applications/planning | `project_dependency_order.py` | project dependency order application. |
+| 716 | applications/planning | `resource_capacity_check.py` | resource capacity check application. |
+| 717 | applications/planning | `room_seating_plan.py` | room seating plan application. |
+| 718 | applications/planning | `route_distance_total.py` | route distance total application. |
+| 719 | applications/planning | `subscription_renewal_calendar.py` | subscription renewal calendar application. |
+| 720 | applications/planning | `travel_budget_split.py` | travel budget split application. |
+| 721 | applications/planning | `workload_balancer.py` | workload balancer application. |
+| 722 | applications/productivity | `break_reminder_plan.py` | break reminder plan application. |
+| 723 | applications/productivity | `daily_checklist.py` | daily checklist application. |
+| 724 | applications/productivity | `deadline_tracker.py` | deadline tracker application. |
+| 725 | applications/productivity | `decision_scorecard.py` | decision scorecard application. |
+| 726 | applications/productivity | `goal_milestone_splitter.py` | goal milestone splitter application. |
+| 727 | applications/productivity | `habit_streaks.py` | habit streaks application. |
+| 728 | applications/productivity | `meeting_agenda_builder.py` | meeting agenda builder application. |
+| 729 | applications/productivity | `pomodoro_plan.py` | pomodoro plan application. |
+| 730 | applications/productivity | `task_priority_matrix.py` | task priority matrix application. |
+| 731 | applications/productivity | `weekly_time_budget.py` | weekly time budget application. |
+| 732 | applications/text | `csv_column_profile.py` | csv column profile application. |
+| 733 | applications/text | `duplicate_line_report.py` | duplicate line report application. |
+| 734 | applications/text | `keyword_extractor.py` | keyword extractor application. |
+| 735 | applications/text | `markdown_toc.py` | markdown toc application. |
+| 736 | applications/text | `reading_time_estimator.py` | reading time estimator application. |
+| 737 | applications/text | `sentence_splitter.py` | sentence splitter application. |
+| 738 | applications/text | `slug_batch.py` | slug batch application. |
+| 739 | applications/text | `text_cleaner.py` | text cleaner application. |
+| 740 | applications/text | `text_diff_summary.py` | text diff summary application. |
+| 741 | applications/text | `word_wrap.py` | word wrap application. |
