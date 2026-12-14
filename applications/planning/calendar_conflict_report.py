@@ -19,11 +19,11 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     events=sorted(data['events'],key=lambda x:x['start']); conflicts=[]
-        for i,a in enumerate(events):
-            for b in events[i+1:]:
-                if b['start']>=a['end']: break
-                conflicts.append({'first':a['title'],'second':b['title']})
-        return conflicts
+    for i,a in enumerate(events):
+        for b in events[i+1:]:
+            if b['start']>=a['end']: break
+            conflicts.append({'first':a['title'],'second':b['title']})
+    return conflicts
 
 
 def main() -> None:

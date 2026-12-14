@@ -19,8 +19,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     criteria=data['criteria']; alternatives=data['alternatives']; denom=sum(float(v) for v in criteria.values()); scores=[]
-        for name,ratings in alternatives.items(): scores.append({'name':name,'score':sum(float(ratings[k])*float(w) for k,w in criteria.items())/denom if denom else 0})
-        return sorted(scores,key=lambda x:x['score'],reverse=True)
+    for name,ratings in alternatives.items(): scores.append({'name':name,'score':sum(float(ratings[k])*float(w) for k,w in criteria.items())/denom if denom else 0})
+    return sorted(scores,key=lambda x:x['score'],reverse=True)
 
 
 def main() -> None:

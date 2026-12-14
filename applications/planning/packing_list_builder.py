@@ -19,9 +19,9 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     items=defaultdict(int)
-        for x in data['lists']:
-            for item,qty in x.items(): items[item]+=int(qty)
-        return dict(sorted(items.items()))
+    for x in data['lists']:
+        for item,qty in x.items(): items[item]+=int(qty)
+    return dict(sorted(items.items()))
 
 
 def main() -> None:

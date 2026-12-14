@@ -19,9 +19,9 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     today=date.fromisoformat(data.get('today',date.today().isoformat())); out=[]
-        for task in data['tasks']:
-            due=date.fromisoformat(task['due']); days=(due-today).days; out.append({'task':task['task'],'days_left':days,'status':'overdue' if days<0 else ('due_soon' if days<=3 else 'upcoming')})
-        return out
+    for task in data['tasks']:
+        due=date.fromisoformat(task['due']); days=(due-today).days; out.append({'task':task['task'],'days_left':days,'status':'overdue' if days<0 else ('due_soon' if days<=3 else 'upcoming')})
+    return out
 
 
 def main() -> None:

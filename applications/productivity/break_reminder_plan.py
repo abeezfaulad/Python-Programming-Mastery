@@ -19,10 +19,10 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     work=int(data.get('work_minutes',50)); rest=int(data.get('rest_minutes',10)); total=int(data['total_minutes']); blocks=[]; elapsed=0
-        while elapsed<total:
-            duration=min(work,total-elapsed); blocks.append({'kind':'work','start':elapsed,'minutes':duration}); elapsed+=duration
-            if elapsed<total: duration=min(rest,total-elapsed); blocks.append({'kind':'rest','start':elapsed,'minutes':duration}); elapsed+=duration
-        return blocks
+    while elapsed<total:
+        duration=min(work,total-elapsed); blocks.append({'kind':'work','start':elapsed,'minutes':duration}); elapsed+=duration
+        if elapsed<total: duration=min(rest,total-elapsed); blocks.append({'kind':'rest','start':elapsed,'minutes':duration}); elapsed+=duration
+    return blocks
 
 
 def main() -> None:

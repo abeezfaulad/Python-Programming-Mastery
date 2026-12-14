@@ -19,8 +19,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     word=data['word']; chars=list(word); random.Random(data.get('seed',0)).shuffle(chars); scrambled=''.join(chars)
-        if scrambled==word and len(chars)>1: chars=chars[1:]+chars[:1]; scrambled=''.join(chars)
-        return {'scrambled':scrambled,'length':len(word)}
+    if scrambled==word and len(chars)>1: chars=chars[1:]+chars[:1]; scrambled=''.join(chars)
+    return {'scrambled':scrambled,'length':len(word)}
 
 
 def main() -> None:

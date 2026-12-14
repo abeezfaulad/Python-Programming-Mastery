@@ -19,9 +19,9 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     balance=float(data.get('opening_balance',0)); rows=[]
-        for item in data['months']:
-            net=float(item.get('income',0))-float(item.get('expenses',0)); balance+=net; rows.append({'period':item['period'],'net':round(net,2),'closing_balance':round(balance,2)})
-        return rows
+    for item in data['months']:
+        net=float(item.get('income',0))-float(item.get('expenses',0)); balance+=net; rows.append({'period':item['period'],'net':round(net,2),'closing_balance':round(balance,2)})
+    return rows
 
 
 def main() -> None:

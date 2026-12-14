@@ -19,9 +19,9 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     totals=defaultdict(float)
-        for row in data['readings']:
-            key=date.fromisoformat(row['date']).strftime('%Y-%m'); totals[key]+=float(row['millimetres'])
-        return dict(sorted(totals.items()))
+    for row in data['readings']:
+        key=date.fromisoformat(row['date']).strftime('%Y-%m'); totals[key]+=float(row['millimetres'])
+    return dict(sorted(totals.items()))
 
 
 def main() -> None:
