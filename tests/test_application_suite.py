@@ -11,7 +11,7 @@ def _load(path:Path):
     module=importlib.util.module_from_spec(spec); spec.loader.exec_module(module); return module
 def test_every_new_application_module_imports():
     paths=sorted(p for area in NEW_AREAS for p in (APP_ROOT/area).glob("*.py") if p.name!="__init__.py")
-    assert len(paths)==504
+    assert len(paths)==561
     for path in paths: assert callable(_load(path).run)
 def test_loan_amortization_reaches_zero_balance():
     rows=_load(APP_ROOT/"finance"/"loan_amortization.py").run({"principal":1200,"annual_rate":0,"months":12})
