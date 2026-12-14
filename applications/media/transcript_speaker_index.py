@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Execute the transcript speaker index workflow."""
     groups=defaultdict(list)
-        for x in data['segments']: groups[x['speaker']].append(x['text'])
-        return dict(groups)
+    for x in data['segments']: groups[x['speaker']].append(x['text'])
+    return dict(groups)
 
 
 def main() -> None:
