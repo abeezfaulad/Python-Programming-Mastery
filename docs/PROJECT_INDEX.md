@@ -1716,107 +1716,105 @@ Each of 25 domains has 20 independent utilities for validation, analysis, report
 | 1143 | applications/supply_chain | `supplier_reliability_score.py` | supplier reliability score application. |
 | 1144 | applications/supply_chain | `warehouse_bin_utilization.py` | warehouse bin utilization application. |
 
-## Extended practical applications — 100 programs
+
+## Extended practical applications — 97 new programs
 
 | # | Area | Program | Focus |
 |---:|---|---|---|
-| 1145 | applications/healthcare_admin | `appointment_gap_report.py` | Summarize appointment slots by availability and clinician. |
-| 1146 | applications/healthcare_admin | `clinic_queue_estimator.py` | Estimate waiting time from queue position and average consultation duration. |
-| 1147 | applications/healthcare_admin | `medical_inventory_reorder.py` | Flag clinic supplies below reorder level and calculate order quantity. |
-| 1148 | applications/healthcare_admin | `staff_shift_coverage.py` | Compare clinic shift staffing with required role coverage. |
-| 1149 | applications/healthcare_admin | `patient_feedback_topics.py` | Count feedback mentions using a supplied topic keyword map. |
-| 1150 | applications/healthcare_admin | `clinic_invoice_balance.py` | Calculate outstanding invoice balances and overdue flags. |
-| 1151 | applications/healthcare_admin | `appointment_reminder_queue.py` | Select appointments requiring reminders within a configured time window. |
-| 1152 | applications/healthcare_admin | `clinic_room_utilization.py` | Calculate utilization percentage for clinic rooms. |
-| 1153 | applications/healthcare_admin | `referral_status_dashboard.py` | Summarize referral records by status and destination. |
-| 1154 | applications/healthcare_admin | `service_capacity_planner.py` | Estimate daily service capacity from staff count and average slot length. |
-| 1155 | applications/energy | `electricity_bill_estimator.py` | Estimate electricity charges from tiered consumption rates. |
-| 1156 | applications/energy | `solar_daily_yield_estimator.py` | Estimate daily solar energy yield from capacity, sun hours, and system efficiency. |
-| 1157 | applications/energy | `energy_intensity_report.py` | Calculate energy use per unit of production by facility. |
-| 1158 | applications/energy | `peak_demand_window.py` | Find the highest rolling average demand window in a time series. |
-| 1159 | applications/energy | `carbon_emissions_estimator.py` | Estimate emissions from activity quantities and emission factors. |
-| 1160 | applications/energy | `battery_runtime_estimator.py` | Estimate runtime from usable battery energy and average load. |
-| 1161 | applications/energy | `power_factor_corrector.py` | Estimate capacitor kVAr needed to improve power factor. |
-| 1162 | applications/energy | `utility_meter_anomaly.py` | Flag meter readings with unusually large changes from previous readings. |
-| 1163 | applications/energy | `charging_session_cost.py` | Calculate EV charging session energy and cost from meter readings. |
-| 1164 | applications/energy | `renewable_mix_report.py` | Calculate renewable share of total supplied energy. |
-| 1165 | applications/agriculture | `crop_calendar_scheduler.py` | Generate crop task dates from planting date and day offsets. |
-| 1166 | applications/agriculture | `irrigation_volume_calculator.py` | Estimate irrigation volume from area and water depth. |
-| 1167 | applications/agriculture | `seed_rate_calculator.py` | Calculate seed quantity from field area and recommended rate. |
-| 1168 | applications/agriculture | `harvest_loss_estimator.py` | Calculate harvest loss percentage and lost mass. |
-| 1169 | applications/agriculture | `farm_input_costing.py` | Calculate total farm input cost by category. |
-| 1170 | applications/agriculture | `soil_sample_summary.py` | Summarize soil sample pH and nutrient measurements. |
-| 1171 | applications/agriculture | `livestock_feed_planner.py` | Calculate daily feed requirements by animal group. |
-| 1172 | applications/agriculture | `produce_grade_distribution.py` | Summarize produce quantities by quality grade. |
-| 1173 | applications/agriculture | `field_yield_comparator.py` | Compare crop yield per hectare across fields. |
-| 1174 | applications/agriculture | `pesticide_application_log.py` | Create a chronological application log and validate dosage ceilings. |
-| 1175 | applications/events | `event_budget_variance.py` | Compare event spending with budget by category. |
-| 1176 | applications/events | `event_registration_capacity.py` | Calculate registration availability and waitlist count. |
-| 1177 | applications/events | `event_run_of_show.py` | Sort event agenda entries by start time and flag overlaps. |
-| 1178 | applications/events | `vendor_payment_tracker.py` | Calculate outstanding balances for event vendors. |
-| 1179 | applications/events | `attendee_checkin_report.py` | Summarize attendee check-ins by ticket type. |
-| 1180 | applications/events | `event_feedback_score.py` | Calculate event feedback rating distribution and average. |
-| 1181 | applications/events | `session_room_allocator.py` | Assign sessions to rooms based on room capacity. |
-| 1182 | applications/events | `event_task_deadline_report.py` | Flag event tasks that are overdue or due soon. |
-| 1183 | applications/events | `sponsor_deliverable_audit.py` | Check sponsor deliverables against completion evidence. |
-| 1184 | applications/events | `event_transport_manifest.py` | Group event transport bookings by departure and route. |
-| 1185 | applications/ecommerce | `cart_abandonment_report.py` | Calculate cart abandonment rates by acquisition channel. |
-| 1186 | applications/ecommerce | `product_margin_calculator.py` | Calculate product gross margin and margin percentage. |
-| 1187 | applications/ecommerce | `discount_stack_validator.py` | Validate discount combinations against stackability and maximum discount policy. |
-| 1188 | applications/ecommerce | `order_fulfillment_queue.py` | Prioritize unfulfilled orders by promised dispatch date and priority. |
-| 1189 | applications/ecommerce | `return_rate_by_sku.py` | Calculate product return rates from sold and returned quantities. |
-| 1190 | applications/ecommerce | `product_catalog_completeness.py` | Score product listings for required catalog fields. |
-| 1191 | applications/ecommerce | `coupon_redemption_summary.py` | Summarize coupon usage and discount value. |
-| 1192 | applications/ecommerce | `shipping_fee_estimator.py` | Estimate shipping from base fee, weight, and distance bands. |
-| 1193 | applications/ecommerce | `stockout_risk_report.py` | Estimate days of stock remaining and flag imminent stockouts. |
-| 1194 | applications/ecommerce | `order_reconciliation.py` | Compare order totals with payment and refund ledger entries. |
-| 1195 | applications/logistics | `vehicle_fuel_efficiency.py` | Calculate vehicle fuel efficiency from distance and fuel used. |
-| 1196 | applications/logistics | `delivery_window_planner.py` | Assign delivery stops to a route window based on earliest deadlines. |
-| 1197 | applications/logistics | `fleet_maintenance_due.py` | Identify fleet vehicles due for maintenance by mileage or date. |
-| 1198 | applications/logistics | `shipment_weight_audit.py` | Flag shipments exceeding vehicle payload capacity. |
-| 1199 | applications/logistics | `route_distance_summary.py` | Calculate total distance and average leg length for a route. |
-| 1200 | applications/logistics | `delivery_success_rate.py` | Calculate successful delivery percentage by carrier. |
-| 1201 | applications/logistics | `dispatch_manifest_builder.py` | Build a manifest grouped by vehicle and delivery zone. |
-| 1202 | applications/logistics | `freight_cost_allocator.py` | Allocate shipment freight cost proportionally by weight. |
-| 1203 | applications/logistics | `warehouse_pick_path.py` | Order warehouse pick locations by aisle and shelf. |
-| 1204 | applications/logistics | `delivery_delay_analyzer.py` | Calculate delay durations and average delay for late deliveries. |
-| 1205 | applications/media | `subtitle_timing_validator.py` | Find subtitle cues with invalid or overlapping timestamps. |
-| 1206 | applications/media | `audio_loudness_summary.py` | Summarize supplied audio loudness measurements. |
-| 1207 | applications/media | `video_render_time_estimator.py` | Estimate render duration from frames and processing throughput. |
-| 1208 | applications/media | `media_asset_manifest.py` | Build a sorted manifest of media asset metadata. |
-| 1209 | applications/media | `podcast_episode_scheduler.py` | Generate planned podcast release dates at a weekly interval. |
-| 1210 | applications/media | `image_dimension_audit.py` | Flag image assets outside configured dimension constraints. |
-| 1211 | applications/media | `transcript_speaker_index.py` | Index transcript segments by speaker. |
-| 1212 | applications/media | `content_release_calendar.py` | Sort media releases and flag same-day scheduling collisions. |
-| 1213 | applications/media | `video_aspect_ratio_report.py` | Calculate aspect ratios and classify common video formats. |
-| 1214 | applications/media | `media_storage_forecast.py` | Project storage requirements from average asset growth. |
-| 1215 | applications/education_tools | `exam_seating_allocator.py` | Allocate candidates to seats in supplied rooms without exceeding capacity. |
-| 1216 | applications/education_tools | `assignment_late_submission_report.py` | Calculate assignment lateness in days for submitted work. |
-| 1217 | applications/education_tools | `course_prerequisite_validator.py` | Check whether a learner has completed all course prerequisites. |
-| 1218 | applications/education_tools | `class_attendance_summary.py` | Calculate attendance percentage for each learner. |
-| 1219 | applications/education_tools | `question_bank_balance.py` | Summarize question bank coverage by topic and difficulty. |
-| 1220 | applications/education_tools | `study_session_planner.py` | Split available study minutes across topics proportional to priority weights. |
-| 1221 | applications/education_tools | `certificate_eligibility_checker.py` | Check course completion and score criteria for certificate eligibility. |
-| 1222 | applications/education_tools | `learning_objective_coverage.py` | Map assessment questions to learning objectives and identify uncovered objectives. |
-| 1223 | applications/education_tools | `classroom_resource_scheduler.py` | Detect overlapping bookings for shared classroom resources. |
-| 1224 | applications/education_tools | `grade_boundary_analyzer.py` | Assign letter grades from configurable descending score boundaries. |
-| 1225 | applications/research | `experiment_run_comparator.py` | Compare experiment runs by metric and rank best results. |
-| 1226 | applications/research | `dataset_split_auditor.py` | Check dataset split sizes and identifier overlap. |
-| 1227 | applications/research | `confidence_interval_mean.py` | Calculate a normal-approximation confidence interval for a sample mean. |
-| 1228 | applications/research | `citation_key_generator.py` | Generate stable citation keys from author, year, and title. |
-| 1229 | applications/research | `survey_response_cleaner.py` | Normalize survey response whitespace and remove empty responses. |
-| 1230 | applications/research | `missing_data_profile.py` | Calculate missing-value counts and percentages per dataset column. |
-| 1231 | applications/research | `study_sample_size_summary.py` | Summarize sample sizes by experimental group. |
-| 1232 | applications/research | `research_task_tracker.py` | Summarize research tasks by owner and status. |
-| 1233 | applications/research | `bibliography_duplicate_finder.py` | Find duplicate bibliography records by normalized DOI or title. |
-| 1234 | applications/research | `metric_regression_report.py` | Compare metric values between baseline and candidate experiment runs. |
-| 1235 | applications/data_quality | `schema_required_field_check.py` | Check records for missing required fields. |
-| 1236 | applications/data_quality | `numeric_range_validator.py` | Validate numeric fields against configured inclusive bounds. |
-| 1237 | applications/data_quality | `date_format_auditor.py` | Find date fields that do not match an expected ISO date format. |
-| 1238 | applications/data_quality | `duplicate_record_detector.py` | Find duplicate records using a composite key. |
-| 1239 | applications/data_quality | `categorical_value_profiler.py` | Profile unique values and frequencies for categorical columns. |
-| 1240 | applications/data_quality | `whitespace_normalizer.py` | Trim and collapse whitespace in selected string fields. |
-| 1241 | applications/data_quality | `foreign_key_integrity_check.py` | Find child records whose foreign key is absent from the parent key set. |
-| 1242 | applications/data_quality | `csv_row_width_auditor.py` | Check CSV-like rows for inconsistent column counts. |
-| 1243 | applications/data_quality | `outlier_iqr_report.py` | Identify numeric outliers beyond configurable IQR fences. |
-| 1244 | applications/data_quality | `null_rate_dashboard.py` | Calculate null rates for named fields. |
+| 1145 | applications/healthcare_admin | `appointment_gap_report.py` | appointment gap report application. |
+| 1146 | applications/healthcare_admin | `clinic_queue_estimator.py` | clinic queue estimator application. |
+| 1147 | applications/healthcare_admin | `medical_inventory_reorder.py` | medical inventory reorder application. |
+| 1148 | applications/healthcare_admin | `staff_shift_coverage.py` | staff shift coverage application. |
+| 1149 | applications/healthcare_admin | `patient_feedback_topics.py` | patient feedback topics application. |
+| 1150 | applications/healthcare_admin | `clinic_invoice_balance.py` | clinic invoice balance application. |
+| 1151 | applications/healthcare_admin | `appointment_reminder_queue.py` | appointment reminder queue application. |
+| 1152 | applications/healthcare_admin | `clinic_room_utilization.py` | clinic room utilization application. |
+| 1153 | applications/healthcare_admin | `referral_status_dashboard.py` | referral status dashboard application. |
+| 1154 | applications/healthcare_admin | `service_capacity_planner.py` | service capacity planner application. |
+| 1155 | applications/energy | `electricity_bill_estimator.py` | electricity bill estimator application. |
+| 1156 | applications/energy | `solar_daily_yield_estimator.py` | solar daily yield estimator application. |
+| 1157 | applications/energy | `energy_intensity_report.py` | energy intensity report application. |
+| 1158 | applications/energy | `peak_demand_window.py` | peak demand window application. |
+| 1159 | applications/energy | `carbon_emissions_estimator.py` | carbon emissions estimator application. |
+| 1160 | applications/energy | `battery_runtime_estimator.py` | battery runtime estimator application. |
+| 1161 | applications/energy | `power_factor_corrector.py` | power factor corrector application. |
+| 1162 | applications/energy | `utility_meter_anomaly.py` | utility meter anomaly application. |
+| 1163 | applications/energy | `charging_session_cost.py` | charging session cost application. |
+| 1164 | applications/energy | `renewable_mix_report.py` | renewable mix report application. |
+| 1165 | applications/agriculture | `crop_calendar_scheduler.py` | crop calendar scheduler application. |
+| 1166 | applications/agriculture | `harvest_loss_estimator.py` | harvest loss estimator application. |
+| 1167 | applications/agriculture | `farm_input_costing.py` | farm input costing application. |
+| 1168 | applications/agriculture | `soil_sample_summary.py` | soil sample summary application. |
+| 1169 | applications/agriculture | `livestock_feed_planner.py` | livestock feed planner application. |
+| 1170 | applications/agriculture | `produce_grade_distribution.py` | produce grade distribution application. |
+| 1171 | applications/agriculture | `field_yield_comparator.py` | field yield comparator application. |
+| 1172 | applications/agriculture | `pesticide_application_log.py` | pesticide application log application. |
+| 1173 | applications/events | `event_budget_variance.py` | event budget variance application. |
+| 1174 | applications/events | `event_registration_capacity.py` | event registration capacity application. |
+| 1175 | applications/events | `event_run_of_show.py` | event run of show application. |
+| 1176 | applications/events | `vendor_payment_tracker.py` | vendor payment tracker application. |
+| 1177 | applications/events | `event_feedback_score.py` | event feedback score application. |
+| 1178 | applications/events | `session_room_allocator.py` | session room allocator application. |
+| 1179 | applications/events | `event_task_deadline_report.py` | event task deadline report application. |
+| 1180 | applications/events | `sponsor_deliverable_audit.py` | sponsor deliverable audit application. |
+| 1181 | applications/events | `event_transport_manifest.py` | event transport manifest application. |
+| 1182 | applications/ecommerce | `cart_abandonment_report.py` | cart abandonment report application. |
+| 1183 | applications/ecommerce | `product_margin_calculator.py` | product margin calculator application. |
+| 1184 | applications/ecommerce | `discount_stack_validator.py` | discount stack validator application. |
+| 1185 | applications/ecommerce | `order_fulfillment_queue.py` | order fulfillment queue application. |
+| 1186 | applications/ecommerce | `return_rate_by_sku.py` | return rate by sku application. |
+| 1187 | applications/ecommerce | `product_catalog_completeness.py` | product catalog completeness application. |
+| 1188 | applications/ecommerce | `coupon_redemption_summary.py` | coupon redemption summary application. |
+| 1189 | applications/ecommerce | `shipping_fee_estimator.py` | shipping fee estimator application. |
+| 1190 | applications/ecommerce | `stockout_risk_report.py` | stockout risk report application. |
+| 1191 | applications/ecommerce | `order_reconciliation.py` | order reconciliation application. |
+| 1192 | applications/logistics | `vehicle_fuel_efficiency.py` | vehicle fuel efficiency application. |
+| 1193 | applications/logistics | `delivery_window_planner.py` | delivery window planner application. |
+| 1194 | applications/logistics | `fleet_maintenance_due.py` | fleet maintenance due application. |
+| 1195 | applications/logistics | `shipment_weight_audit.py` | shipment weight audit application. |
+| 1196 | applications/logistics | `route_distance_summary.py` | route distance summary application. |
+| 1197 | applications/logistics | `delivery_success_rate.py` | delivery success rate application. |
+| 1198 | applications/logistics | `dispatch_manifest_builder.py` | dispatch manifest builder application. |
+| 1199 | applications/logistics | `freight_cost_allocator.py` | freight cost allocator application. |
+| 1200 | applications/logistics | `warehouse_pick_path.py` | warehouse pick path application. |
+| 1201 | applications/logistics | `delivery_delay_analyzer.py` | delivery delay analyzer application. |
+| 1202 | applications/media | `subtitle_timing_validator.py` | subtitle timing validator application. |
+| 1203 | applications/media | `audio_loudness_summary.py` | audio loudness summary application. |
+| 1204 | applications/media | `video_render_time_estimator.py` | video render time estimator application. |
+| 1205 | applications/media | `media_asset_manifest.py` | media asset manifest application. |
+| 1206 | applications/media | `podcast_episode_scheduler.py` | podcast episode scheduler application. |
+| 1207 | applications/media | `image_dimension_audit.py` | image dimension audit application. |
+| 1208 | applications/media | `transcript_speaker_index.py` | transcript speaker index application. |
+| 1209 | applications/media | `content_release_calendar.py` | content release calendar application. |
+| 1210 | applications/media | `video_aspect_ratio_report.py` | video aspect ratio report application. |
+| 1211 | applications/media | `media_storage_forecast.py` | media storage forecast application. |
+| 1212 | applications/education_tools | `exam_seating_allocator.py` | exam seating allocator application. |
+| 1213 | applications/education_tools | `assignment_late_submission_report.py` | assignment late submission report application. |
+| 1214 | applications/education_tools | `course_prerequisite_validator.py` | course prerequisite validator application. |
+| 1215 | applications/education_tools | `class_attendance_summary.py` | class attendance summary application. |
+| 1216 | applications/education_tools | `question_bank_balance.py` | question bank balance application. |
+| 1217 | applications/education_tools | `study_session_planner.py` | study session planner application. |
+| 1218 | applications/education_tools | `certificate_eligibility_checker.py` | certificate eligibility checker application. |
+| 1219 | applications/education_tools | `learning_objective_coverage.py` | learning objective coverage application. |
+| 1220 | applications/education_tools | `classroom_resource_scheduler.py` | classroom resource scheduler application. |
+| 1221 | applications/education_tools | `grade_boundary_analyzer.py` | grade boundary analyzer application. |
+| 1222 | applications/research | `experiment_run_comparator.py` | experiment run comparator application. |
+| 1223 | applications/research | `dataset_split_auditor.py` | dataset split auditor application. |
+| 1224 | applications/research | `confidence_interval_mean.py` | confidence interval mean application. |
+| 1225 | applications/research | `citation_key_generator.py` | citation key generator application. |
+| 1226 | applications/research | `survey_response_cleaner.py` | survey response cleaner application. |
+| 1227 | applications/research | `missing_data_profile.py` | missing data profile application. |
+| 1228 | applications/research | `study_sample_size_summary.py` | study sample size summary application. |
+| 1229 | applications/research | `research_task_tracker.py` | research task tracker application. |
+| 1230 | applications/research | `bibliography_duplicate_finder.py` | bibliography duplicate finder application. |
+| 1231 | applications/research | `metric_regression_report.py` | metric regression report application. |
+| 1232 | applications/data_quality | `schema_required_field_check.py` | schema required field check application. |
+| 1233 | applications/data_quality | `numeric_range_validator.py` | numeric range validator application. |
+| 1234 | applications/data_quality | `date_format_auditor.py` | date format auditor application. |
+| 1235 | applications/data_quality | `duplicate_record_detector.py` | duplicate record detector application. |
+| 1236 | applications/data_quality | `categorical_value_profiler.py` | categorical value profiler application. |
+| 1237 | applications/data_quality | `whitespace_normalizer.py` | whitespace normalizer application. |
+| 1238 | applications/data_quality | `foreign_key_integrity_check.py` | foreign key integrity check application. |
+| 1239 | applications/data_quality | `csv_row_width_auditor.py` | csv row width auditor application. |
+| 1240 | applications/data_quality | `outlier_iqr_report.py` | outlier iqr report application. |
+| 1241 | applications/data_quality | `null_rate_dashboard.py` | null rate dashboard application. |
