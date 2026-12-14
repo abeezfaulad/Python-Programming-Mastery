@@ -14,19 +14,19 @@ PROJECT = "duplicate_reconciler"
 
 def run(data: dict) -> dict:
     """Run the electrical engineering duplicate reconciler analysis on a JSON-compatible mapping."""
-    if not isinstance(data, dict):
-        raise TypeError("data must be a dictionary")
-    records = data.get("records", [])
-        key = str(data.get("key", "id"))
-        seen = {}
-        duplicates = []
-        for index, row in enumerate(records):
-            value = row.get(key) if isinstance(row, dict) else None
-            if value in seen:
-                duplicates.append({"value": value, "first_index": seen[value], "duplicate_index": index})
-            else:
-                seen[value] = index
-        result = {"unique": len(seen), "duplicates": duplicates}
+if not isinstance(data, dict):
+    raise TypeError("data must be a dictionary")
+records = data.get("records", [])
+    key = str(data.get("key", "id"))
+    seen = {}
+    duplicates = []
+    for index, row in enumerate(records):
+        value = row.get(key) if isinstance(row, dict) else None
+        if value in seen:
+            duplicates.append({"value": value, "first_index": seen[value], "duplicate_index": index})
+        else:
+            seen[value] = index
+    result = {"unique": len(seen), "duplicates": duplicates}
     return {"domain": DOMAIN, "project": PROJECT, "result": result}
 
 

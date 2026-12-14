@@ -1,4 +1,4 @@
-"""agriculture frequency audit: count categorical observations and rank common values.""" 
+"""data governance frequency audit: count categorical observations and rank common values.""" 
 from __future__ import annotations
 import json
 import math
@@ -14,11 +14,11 @@ PROJECT = "frequency_audit"
 
 def run(data: dict) -> dict:
     """Run the data governance frequency audit analysis on a JSON-compatible mapping."""
-    if not isinstance(data, dict):
-        raise TypeError("data must be a dictionary")
-    items = [str(x) for x in data.get("items", [])]
-        counts = Counter(items)
-        result = {"distinct": len(counts), "counts": dict(sorted(counts.items())), "most_common": counts.most_common(5)}
+if not isinstance(data, dict):
+    raise TypeError("data must be a dictionary")
+items = [str(x) for x in data.get("items", [])]
+    counts = Counter(items)
+    result = {"distinct": len(counts), "counts": dict(sorted(counts.items())), "most_common": counts.most_common(5)}
     return {"domain": DOMAIN, "project": PROJECT, "result": result}
 
 

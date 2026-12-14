@@ -14,13 +14,13 @@ PROJECT = "metric_profile"
 
 def run(data: dict) -> dict:
     """Run the tourism metric profile analysis on a JSON-compatible mapping."""
-    if not isinstance(data, dict):
-        raise TypeError("data must be a dictionary")
-    values = [float(x) for x in data.get("values", [])]
-        if any(not math.isfinite(x) for x in values):
-            raise ValueError("values must be finite numbers")
-        ordered = sorted(values)
-        result = {"count": len(ordered), "total": sum(ordered), "mean": statistics.fmean(ordered) if ordered else None, "minimum": min(ordered) if ordered else None, "maximum": max(ordered) if ordered else None}
+if not isinstance(data, dict):
+    raise TypeError("data must be a dictionary")
+values = [float(x) for x in data.get("values", [])]
+    if any(not math.isfinite(x) for x in values):
+        raise ValueError("values must be finite numbers")
+    ordered = sorted(values)
+    result = {"count": len(ordered), "total": sum(ordered), "mean": statistics.fmean(ordered) if ordered else None, "minimum": min(ordered) if ordered else None, "maximum": max(ordered) if ordered else None}
     return {"domain": DOMAIN, "project": PROJECT, "result": result}
 
 
