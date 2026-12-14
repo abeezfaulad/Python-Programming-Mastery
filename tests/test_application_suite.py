@@ -4,14 +4,14 @@ import importlib.util
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 APP_ROOT=ROOT/"applications"
-NEW_AREAS={"finance","education","text","data","productivity","business","planning","devtools","environment","games","ai_ml","cybersecurity","web_api","databases","networking","science","geospatial","cli_tools","quality","media","home_management","events","ecommerce","logistics","research","math","language","accessibility","monitoring","agriculture"}
+NEW_AREAS=["finance","education","text","data","productivity","business","planning","devtools","environment","games","ai_ml","cybersecurity","web_api","databases","networking","science","geospatial","cli_tools","quality","media","home_management","events","ecommerce","logistics","research","math","language","accessibility","monitoring","agriculture","travel","sports_analytics","manufacturing","legal_admin","personal_finance","food_service","robotics_sim","documents","telemetry","education_ops"]
 def _load(path:Path):
     name="app_"+"_".join(path.relative_to(APP_ROOT).with_suffix("").parts)
     spec=importlib.util.spec_from_file_location(name,path); assert spec and spec.loader
     module=importlib.util.module_from_spec(spec); spec.loader.exec_module(module); return module
 def test_every_new_application_module_imports():
     paths=sorted(p for area in NEW_AREAS for p in (APP_ROOT/area).glob("*.py") if p.name!="__init__.py")
-    assert len(paths)==302
+    assert len(paths)==403
     for path in paths: assert callable(_load(path).run)
 def test_loan_amortization_reaches_zero_balance():
     rows=_load(APP_ROOT/"finance"/"loan_amortization.py").run({"principal":1200,"annual_rate":0,"months":12})
@@ -43,3 +43,9 @@ def test_contrast_ratio_is_symmetric_and_positive():
 def test_pantries_flag_expired_items():
     result=_load(APP_ROOT/"home_management"/"pantry_expiry_report.py").run({"today":"2026-01-01","items":[{"name":"rice","expiry":"2025-12-31"}]})
     assert result[0]["expired"] is True
+def test_travel_document_expiry():
+    result=_load(APP_ROOT/"travel"/"travel_document_expiry.py").run({"return_date":"2026-10-01","documents":[{"name":"passport","expiry":"2027-01-01"}]})
+    assert result[0]["valid_for_trip"] is True
+def test_robot_grid_pathfinder():
+    result=_load(APP_ROOT/"robotics_sim"/"grid_pathfinder.py").run({"start":[0,0],"goal":[1,1],"blocked":[],"rows":2,"cols":2})
+    assert result[0]==[0,0] and result[-1]==[1,1]

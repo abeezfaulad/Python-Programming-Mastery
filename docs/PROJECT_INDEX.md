@@ -1503,3 +1503,109 @@ Each of 25 domains has 20 independent utilities for validation, analysis, report
 | 940 | applications/research | `response_anonymizer.py` | response anonymizer application. |
 | 941 | applications/research | `sample_size_margin.py` | sample size margin application. |
 | 942 | applications/research | `survey_response_summary.py` | survey response summary application. |
+
+## Broad domain application batch — 101 programs
+
+| # | Area | Program | Focus |
+|---:|---|---|---|
+| 943 | applications/documents | `document_checksum_audit.py` | document checksum audit application. |
+| 944 | applications/documents | `document_metadata_report.py` | document metadata report application. |
+| 945 | applications/documents | `document_page_estimator.py` | document page estimator application. |
+| 946 | applications/documents | `document_retention_report.py` | document retention report application. |
+| 947 | applications/documents | `document_section_splitter.py` | document section splitter application. |
+| 948 | applications/documents | `document_word_index.py` | document word index application. |
+| 949 | applications/documents | `file_manifest_builder.py` | file manifest builder application. |
+| 950 | applications/documents | `filename_collision_checker.py` | filename collision checker application. |
+| 951 | applications/documents | `markdown_link_extractor.py` | markdown link extractor application. |
+| 952 | applications/documents | `text_encoding_detector.py` | text encoding detector application. |
+| 953 | applications/education_ops | `assignment_grade_distribution.py` | assignment grade distribution application. |
+| 954 | applications/education_ops | `assignment_late_checker.py` | assignment late checker application. |
+| 955 | applications/education_ops | `classroom_group_maker.py` | classroom group maker application. |
+| 956 | applications/education_ops | `classroom_seat_allocator.py` | classroom seat allocator application. |
+| 957 | applications/education_ops | `course_completion_report.py` | course completion report application. |
+| 958 | applications/education_ops | `course_prerequisite_checker.py` | course prerequisite checker application. |
+| 959 | applications/education_ops | `learning_objective_mapper.py` | learning objective mapper application. |
+| 960 | applications/education_ops | `learning_time_summary.py` | learning time summary application. |
+| 961 | applications/education_ops | `lesson_duration_planner.py` | lesson duration planner application. |
+| 962 | applications/education_ops | `study_goal_progress.py` | study goal progress application. |
+| 963 | applications/food_service | `allergen_label_audit.py` | allergen label audit application. |
+| 964 | applications/food_service | `food_waste_report.py` | food waste report application. |
+| 965 | applications/food_service | `ingredient_cost_calculator.py` | ingredient cost calculator application. |
+| 966 | applications/food_service | `kitchen_prep_list.py` | kitchen prep list application. |
+| 967 | applications/food_service | `menu_margin_report.py` | menu margin report application. |
+| 968 | applications/food_service | `order_prep_priority.py` | order prep priority application. |
+| 969 | applications/food_service | `recipe_scaler.py` | recipe scaler application. |
+| 970 | applications/food_service | `reservation_capacity_checker.py` | reservation capacity checker application. |
+| 971 | applications/food_service | `service_charge_calculator.py` | service charge calculator application. |
+| 972 | applications/food_service | `table_turnover_report.py` | table turnover report application. |
+| 973 | applications/legal_admin | `approval_chain_checker.py` | approval chain checker application. |
+| 974 | applications/legal_admin | `case_chronology_builder.py` | case chronology builder application. |
+| 975 | applications/legal_admin | `contract_clause_inventory.py` | contract clause inventory application. |
+| 976 | applications/legal_admin | `document_deadline_tracker.py` | document deadline tracker application. |
+| 977 | applications/legal_admin | `document_version_comparator.py` | document version comparator application. |
+| 978 | applications/legal_admin | `form_completeness_audit.py` | form completeness audit application. |
+| 979 | applications/legal_admin | `meeting_minutes_action_tracker.py` | meeting minutes action tracker application. |
+| 980 | applications/legal_admin | `policy_acknowledgement_report.py` | policy acknowledgement report application. |
+| 981 | applications/legal_admin | `records_register_builder.py` | records register builder application. |
+| 982 | applications/legal_admin | `retention_schedule_checker.py` | retention schedule checker application. |
+| 983 | applications/manufacturing | `batch_capacity_planner.py` | batch capacity planner application. |
+| 984 | applications/manufacturing | `bill_of_materials_cost.py` | bill of materials cost application. |
+| 985 | applications/manufacturing | `cycle_time_analyzer.py` | cycle time analyzer application. |
+| 986 | applications/manufacturing | `defect_rate_report.py` | defect rate report application. |
+| 987 | applications/manufacturing | `downtime_summary.py` | downtime summary application. |
+| 988 | applications/manufacturing | `material_requirement_planner.py` | material requirement planner application. |
+| 989 | applications/manufacturing | `oee_calculator.py` | oee calculator application. |
+| 990 | applications/manufacturing | `production_schedule_checker.py` | production schedule checker application. |
+| 991 | applications/manufacturing | `production_yield_report.py` | production yield report application. |
+| 992 | applications/manufacturing | `scrap_cost_report.py` | scrap cost report application. |
+| 993 | applications/personal_finance | `bill_due_reminder_list.py` | bill due reminder list application. |
+| 994 | applications/personal_finance | `cash_reserve_projection.py` | cash reserve projection application. |
+| 995 | applications/personal_finance | `debt_to_income_ratio.py` | debt to income ratio application. |
+| 996 | applications/personal_finance | `emergency_fund_months.py` | emergency fund months application. |
+| 997 | applications/personal_finance | `monthly_expense_rollup.py` | monthly expense rollup application. |
+| 998 | applications/personal_finance | `net_worth_statement.py` | net worth statement application. |
+| 999 | applications/personal_finance | `recurring_payment_calendar.py` | recurring payment calendar application. |
+| 1000 | applications/personal_finance | `rent_share_calculator.py` | rent share calculator application. |
+| 1001 | applications/personal_finance | `savings_rate_report.py` | savings rate report application. |
+| 1002 | applications/personal_finance | `spending_category_ranker.py` | spending category ranker application. |
+| 1003 | applications/robotics_sim | `battery_runtime_estimator.py` | battery runtime estimator application. |
+| 1004 | applications/robotics_sim | `command_sequence_validator.py` | command sequence validator application. |
+| 1005 | applications/robotics_sim | `grid_obstacle_map.py` | grid obstacle map application. |
+| 1006 | applications/robotics_sim | `grid_pathfinder.py` | grid pathfinder application. |
+| 1007 | applications/robotics_sim | `motor_rpm_converter.py` | motor rpm converter application. |
+| 1008 | applications/robotics_sim | `pid_controller_step.py` | pid controller step application. |
+| 1009 | applications/robotics_sim | `robot_arm_reach_check.py` | robot arm reach check application. |
+| 1010 | applications/robotics_sim | `robot_pose_transform.py` | robot pose transform application. |
+| 1011 | applications/robotics_sim | `sensor_moving_average.py` | sensor moving average application. |
+| 1012 | applications/robotics_sim | `sensor_range_audit.py` | sensor range audit application. |
+| 1013 | applications/robotics_sim | `wheel_odometry.py` | wheel odometry application. |
+| 1014 | applications/sports_analytics | `basketball_efficiency.py` | basketball efficiency application. |
+| 1015 | applications/sports_analytics | `fixture_round_generator.py` | fixture round generator application. |
+| 1016 | applications/sports_analytics | `league_table_builder.py` | league table builder application. |
+| 1017 | applications/sports_analytics | `player_average_report.py` | player average report application. |
+| 1018 | applications/sports_analytics | `player_ranking_calculator.py` | player ranking calculator application. |
+| 1019 | applications/sports_analytics | `race_pace_calculator.py` | race pace calculator application. |
+| 1020 | applications/sports_analytics | `score_difference_report.py` | score difference report application. |
+| 1021 | applications/sports_analytics | `tennis_tiebreak_checker.py` | tennis tiebreak checker application. |
+| 1022 | applications/sports_analytics | `tournament_round_robin.py` | tournament round robin application. |
+| 1023 | applications/sports_analytics | `win_loss_streak_report.py` | win loss streak report application. |
+| 1024 | applications/telemetry | `anomaly_threshold_report.py` | anomaly threshold report application. |
+| 1025 | applications/telemetry | `daily_metric_rollup.py` | daily metric rollup application. |
+| 1026 | applications/telemetry | `device_battery_alert.py` | device battery alert application. |
+| 1027 | applications/telemetry | `device_uptime_summary.py` | device uptime summary application. |
+| 1028 | applications/telemetry | `event_deduplicator.py` | event deduplicator application. |
+| 1029 | applications/telemetry | `sensor_calibration_apply.py` | sensor calibration apply application. |
+| 1030 | applications/telemetry | `sensor_correlation_report.py` | sensor correlation report application. |
+| 1031 | applications/telemetry | `sensor_reading_aggregator.py` | sensor reading aggregator application. |
+| 1032 | applications/telemetry | `telemetry_gap_report.py` | telemetry gap report application. |
+| 1033 | applications/telemetry | `telemetry_unit_normalizer.py` | telemetry unit normalizer application. |
+| 1034 | applications/travel | `destination_checklist.py` | destination checklist application. |
+| 1035 | applications/travel | `flight_connection_checker.py` | flight connection checker application. |
+| 1036 | applications/travel | `hotel_rate_comparator.py` | hotel rate comparator application. |
+| 1037 | applications/travel | `itinerary_day_splitter.py` | itinerary day splitter application. |
+| 1038 | applications/travel | `packing_weight_checker.py` | packing weight checker application. |
+| 1039 | applications/travel | `timezone_offset_converter.py` | timezone offset converter application. |
+| 1040 | applications/travel | `travel_day_counter.py` | travel day counter application. |
+| 1041 | applications/travel | `travel_document_expiry.py` | travel document expiry application. |
+| 1042 | applications/travel | `trip_budget_tracker.py` | trip budget tracker application. |
+| 1043 | applications/travel | `trip_expense_splitter.py` | trip expense splitter application. |
