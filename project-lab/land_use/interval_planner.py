@@ -1,4 +1,4 @@
-"""land use interval planner: merge overlapping time or numeric intervals.""" 
+"""land use interval planner: domain-specific analysis utility."""
 from __future__ import annotations
 import json
 import math
@@ -7,25 +7,24 @@ import statistics
 import sys
 from collections import Counter, defaultdict, deque
 
-
 DOMAIN = "land_use"
 PROJECT = "interval_planner"
 
 
 def run(data: dict) -> dict:
-    """Run the land use interval planner analysis on a JSON-compatible mapping."""
+    """Run this project's focused analysis."""
     if not isinstance(data, dict):
         raise TypeError("data must be a dictionary")
-    intervals = sorted((float(a), float(b)) for a, b in data.get("intervals", []))
-        if any(a > b for a, b in intervals):
-            raise ValueError("interval start must not exceed end")
-        merged = []
-        for start, end in intervals:
-            if merged and start <= merged[-1][1]:
-                merged[-1][1] = max(merged[-1][1], end)
-            else:
-                merged.append([start, end])
-        result = {"merged": merged, "covered_span": sum(b-a for a,b in merged)}
+    intervals = sorted((float(a), float(b)) for a, b in data.get('intervals', []))
+    if any(a > b for a, b in intervals):
+        raise ValueError('interval start must not exceed end')
+    merged = []
+    for start, end in intervals:
+        if merged and start <= merged[-1][1]:
+            merged[-1][1] = max(merged[-1][1], end)
+        else:
+            merged.append([start, end])
+    result = {'merged': merged, 'covered_span': sum(b-a for a,b in merged)}
     return {"domain": DOMAIN, "project": PROJECT, "result": result}
 
 

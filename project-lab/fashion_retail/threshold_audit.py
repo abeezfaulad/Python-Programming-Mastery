@@ -1,4 +1,4 @@
-"""fashion retail threshold audit: classify observations against an operational threshold.""" 
+"""fashion retail threshold audit: domain-specific analysis utility."""
 from __future__ import annotations
 import json
 import math
@@ -7,18 +7,17 @@ import statistics
 import sys
 from collections import Counter, defaultdict, deque
 
-
 DOMAIN = "fashion_retail"
 PROJECT = "threshold_audit"
 
 
 def run(data: dict) -> dict:
-    """Run the fashion retail threshold audit analysis on a JSON-compatible mapping."""
+    """Run this project's focused analysis."""
     if not isinstance(data, dict):
         raise TypeError("data must be a dictionary")
-    values = [float(x) for x in data.get("values", [])]
-        threshold = float(data.get("threshold", 0))
-        result = {"threshold": threshold, "below": [x for x in values if x < threshold], "at_or_above": [x for x in values if x >= threshold], "breaches": sum(x < threshold for x in values)}
+    values = [float(x) for x in data.get('values', [])]
+    threshold = float(data.get('threshold', 0))
+    result = {'threshold': threshold, 'below': [x for x in values if x < threshold], 'at_or_above': [x for x in values if x >= threshold], 'breaches': sum(x < threshold for x in values)}
     return {"domain": DOMAIN, "project": PROJECT, "result": result}
 
 

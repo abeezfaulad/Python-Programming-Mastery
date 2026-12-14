@@ -1,4 +1,4 @@
-"""heritage conservation frequency audit: count categorical observations and rank common values.""" 
+"""heritage conservation frequency audit: domain-specific analysis utility."""
 from __future__ import annotations
 import json
 import math
@@ -7,18 +7,17 @@ import statistics
 import sys
 from collections import Counter, defaultdict, deque
 
-
 DOMAIN = "heritage_conservation"
 PROJECT = "frequency_audit"
 
 
 def run(data: dict) -> dict:
-    """Run the heritage conservation frequency audit analysis on a JSON-compatible mapping."""
+    """Run this project's focused analysis."""
     if not isinstance(data, dict):
         raise TypeError("data must be a dictionary")
-    items = [str(x) for x in data.get("items", [])]
-        counts = Counter(items)
-        result = {"distinct": len(counts), "counts": dict(sorted(counts.items())), "most_common": counts.most_common(5)}
+    items = [str(x) for x in data.get('items', [])]
+    counts = Counter(items)
+    result = {'distinct': len(counts), 'counts': dict(sorted(counts.items())), 'most_common': counts.most_common(5)}
     return {"domain": DOMAIN, "project": PROJECT, "result": result}
 
 
