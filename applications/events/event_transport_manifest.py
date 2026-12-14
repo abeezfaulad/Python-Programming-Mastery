@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Execute the event transport manifest workflow."""
     groups=defaultdict(int)
-        for x in data['bookings']: groups[(x['departure'],x['route'])]+=int(x['passengers'])
-        return [{'departure':k[0],'route':k[1],'passengers':v} for k,v in sorted(groups.items())]
+    for x in data['bookings']: groups[(x['departure'],x['route'])]+=int(x['passengers'])
+    return [{'departure':k[0],'route':k[1],'passengers':v} for k,v in sorted(groups.items())]
 
 
 def main() -> None:

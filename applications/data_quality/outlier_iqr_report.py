@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Execute the outlier iqr report workflow."""
     v=sorted(map(float,data['values']));
-        if len(v)<4: return []
-        q1=statistics.median(v[:len(v)//2]); q3=statistics.median(v[(len(v)+1)//2:]); spread=q3-q1; lo=q1-float(data.get('factor',1.5))*spread; hi=q3+float(data.get('factor',1.5))*spread; return [x for x in v if x<lo or x>hi]
+    if len(v)<4: return []
+    q1=statistics.median(v[:len(v)//2]); q3=statistics.median(v[(len(v)+1)//2:]); spread=q3-q1; lo=q1-float(data.get('factor',1.5))*spread; hi=q3+float(data.get('factor',1.5))*spread; return [x for x in v if x<lo or x>hi]
 
 
 def main() -> None:

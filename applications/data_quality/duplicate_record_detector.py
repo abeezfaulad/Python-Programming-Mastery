@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Execute the duplicate record detector workflow."""
     groups=defaultdict(list)
-        for i,row in enumerate(data['records']): groups(tuple(row.get(k) for k in data['key_fields'])).append(i)
-        return [v for v in groups.values() if len(v)>1]
+    for i,row in enumerate(data['records']): groups(tuple(row.get(k) for k in data['key_fields'])).append(i)
+    return [v for v in groups.values() if len(v)>1]
 
 
 def main() -> None:

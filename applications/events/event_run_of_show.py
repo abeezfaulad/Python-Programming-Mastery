@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Execute the event run of show workflow."""
     items=sorted(data['agenda'],key=lambda x:x['start']); out=[]
-        for i,x in enumerate(items): out.append({**x,'overlaps_previous':i>0 and x['start']<items[i-1]['end']})
-        return out
+    for i,x in enumerate(items): out.append({**x,'overlaps_previous':i>0 and x['start']<items[i-1]['end']})
+    return out
 
 
 def main() -> None:

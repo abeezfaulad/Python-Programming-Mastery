@@ -10,11 +10,11 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Execute the date format auditor workflow."""
     bad=[]
-        for i,row in enumerate(data['records']):
-            for k in data['date_fields']:
-                try: date.fromisoformat(row[k])
-                except (KeyError,ValueError,TypeError): bad.append({'row':i,'field':k})
-        return bad
+    for i,row in enumerate(data['records']):
+        for k in data['date_fields']:
+            try: date.fromisoformat(row[k])
+            except (KeyError,ValueError,TypeError): bad.append({'row':i,'field':k})
+    return bad
 
 
 def main() -> None:

@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Execute the event budget variance workflow."""
     actual=defaultdict(float)
-        for x in data['expenses']: actual[x['category']]+=float(x['amount'])
-        return {k:{'budget':float(v),'actual':actual[k],'variance':actual[k]-float(v)} for k,v in data['budget'].items()}
+    for x in data['expenses']: actual[x['category']]+=float(x['amount'])
+    return {k:{'budget':float(v),'actual':actual[k],'variance':actual[k]-float(v)} for k,v in data['budget'].items()}
 
 
 def main() -> None:

@@ -10,9 +10,9 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Execute the order reconciliation workflow."""
     paid=defaultdict(float); refunded=defaultdict(float)
-        for x in data['payments']: paid[x['order']]+=float(x['amount'])
-        for x in data['refunds']: refunded[x['order']]+=float(x['amount'])
-        return [{'order':x['id'],'expected':float(x['total']),'net_paid':paid[x['id']]-refunded[x['id']],'balanced':math.isclose(float(x['total']),paid[x['id']]-refunded[x['id']],abs_tol=0.01)} for x in data['orders']]
+    for x in data['payments']: paid[x['order']]+=float(x['amount'])
+    for x in data['refunds']: refunded[x['order']]+=float(x['amount'])
+    return [{'order':x['id'],'expected':float(x['total']),'net_paid':paid[x['id']]-refunded[x['id']],'balanced':math.isclose(float(x['total']),paid[x['id']]-refunded[x['id']],abs_tol=0.01)} for x in data['orders']]
 
 
 def main() -> None:

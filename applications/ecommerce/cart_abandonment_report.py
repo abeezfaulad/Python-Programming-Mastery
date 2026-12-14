@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Execute the cart abandonment report workflow."""
     groups=defaultdict(lambda:[0,0])
-        for x in data['sessions']: groups[x['channel']][0]+=1; groups[x['channel']][1]+=bool(x.get('purchased'))
-        return {k:{'sessions':v[0],'purchases':v[1],'abandonment_percent':100*(v[0]-v[1])/v[0] if v[0] else 0} for k,v in groups.items()}
+    for x in data['sessions']: groups[x['channel']][0]+=1; groups[x['channel']][1]+=bool(x.get('purchased'))
+    return {k:{'sessions':v[0],'purchases':v[1],'abandonment_percent':100*(v[0]-v[1])/v[0] if v[0] else 0} for k,v in groups.items()}
 
 
 def main() -> None:

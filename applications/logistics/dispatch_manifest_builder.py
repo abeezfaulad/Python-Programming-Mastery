@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Execute the dispatch manifest builder workflow."""
     groups=defaultdict(list)
-        for x in data['orders']: groups[(x['vehicle'],x['zone'])].append(x['order_id'])
-        return [{'vehicle':k[0],'zone':k[1],'orders':v} for k,v in sorted(groups.items())]
+    for x in data['orders']: groups[(x['vehicle'],x['zone'])].append(x['order_id'])
+    return [{'vehicle':k[0],'zone':k[1],'orders':v} for k,v in sorted(groups.items())]
 
 
 def main() -> None:

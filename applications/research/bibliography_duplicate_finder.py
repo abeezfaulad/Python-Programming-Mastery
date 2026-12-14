@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Execute the bibliography duplicate finder workflow."""
     groups=defaultdict(list)
-        for x in data['references']: groups[(x.get('doi') or re.sub(r'\W+','',x['title'].casefold()))].append(x['id'])
-        return [v for v in groups.values() if len(v)>1]
+    for x in data['references']: groups[(x.get('doi') or re.sub(r'\W+','',x['title'].casefold()))].append(x['id'])
+    return [v for v in groups.values() if len(v)>1]
 
 
 def main() -> None:

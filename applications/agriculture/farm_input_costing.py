@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Execute the farm input costing workflow."""
     groups=defaultdict(float)
-        for x in data['inputs']: groups[x['category']]+=float(x['quantity'])*float(x['unit_cost'])
-        return {'by_category':dict(groups),'total':sum(groups.values())}
+    for x in data['inputs']: groups[x['category']]+=float(x['quantity'])*float(x['unit_cost'])
+    return {'by_category':dict(groups),'total':sum(groups.values())}
 
 
 def main() -> None:

@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Execute the delivery success rate workflow."""
     groups=defaultdict(lambda:[0,0])
-        for x in data['deliveries']: groups[x['carrier']][0]+=1; groups[x['carrier']][1]+=bool(x['delivered'])
-        return {k:100*v[1]/v[0] if v[0] else 0 for k,v in groups.items()}
+    for x in data['deliveries']: groups[x['carrier']][0]+=1; groups[x['carrier']][1]+=bool(x['delivered'])
+    return {k:100*v[1]/v[0] if v[0] else 0 for k,v in groups.items()}
 
 
 def main() -> None:

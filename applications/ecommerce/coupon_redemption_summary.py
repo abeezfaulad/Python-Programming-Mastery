@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Execute the coupon redemption summary workflow."""
     groups=defaultdict(lambda:[0,0.0])
-        for x in data['redemptions']: groups[x['coupon']][0]+=1; groups[x['coupon']][1]+=float(x['discount'])
-        return {k:{'redemptions':v[0],'discount_total':v[1]} for k,v in groups.items()}
+    for x in data['redemptions']: groups[x['coupon']][0]+=1; groups[x['coupon']][1]+=float(x['discount'])
+    return {k:{'redemptions':v[0],'discount_total':v[1]} for k,v in groups.items()}
 
 
 def main() -> None:

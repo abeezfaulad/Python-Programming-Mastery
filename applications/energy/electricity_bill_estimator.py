@@ -10,10 +10,10 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Execute the electricity bill estimator workflow."""
     units=float(data['units']); total=0.0; lower=0.0
-        for tier in data['tiers']:
-            upper=float(tier['upto']); used=max(0,min(units,upper)-lower); total+=used*float(tier['rate']); lower=upper
-            if units<=upper: break
-        return round(total+float(data.get('fixed_charge',0)),2)
+    for tier in data['tiers']:
+        upper=float(tier['upto']); used=max(0,min(units,upper)-lower); total+=used*float(tier['rate']); lower=upper
+        if units<=upper: break
+    return round(total+float(data.get('fixed_charge',0)),2)
 
 
 def main() -> None:
