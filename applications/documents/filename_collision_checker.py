@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     groups=defaultdict(list)
-        for name in data['filenames']: groups[name.casefold()].append(name)
-        return [v for v in groups.values() if len(v)>1]
+    for name in data['filenames']: groups[name.casefold()].append(name)
+    return [v for v in groups.values() if len(v)>1]
 
 
 def main() -> None:

@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     balance=float(data['opening_balance']); rows=[]
-        for x in data['months']: balance+=float(x['income'])-float(x['expenses']); rows.append({'month':x['month'],'balance':round(balance,2)})
-        return rows
+    for x in data['months']: balance+=float(x['income'])-float(x['expenses']); rows.append({'month':x['month'],'balance':round(balance,2)})
+    return rows
 
 
 def main() -> None:

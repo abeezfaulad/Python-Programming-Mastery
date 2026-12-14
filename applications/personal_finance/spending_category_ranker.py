@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     totals=Counter()
-        for x in data['transactions']: totals[x['category']]+=float(x['amount'])
-        return totals.most_common()
+    for x in data['transactions']: totals[x['category']]+=float(x['amount'])
+    return totals.most_common()
 
 
 def main() -> None:

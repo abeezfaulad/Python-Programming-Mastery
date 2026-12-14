@@ -10,10 +10,10 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     raw=bytes.fromhex(data['hex']); results=[]
-        for enc in data.get('encodings',['utf-8','utf-16','latin-1']):
-            try: results.append({'encoding':enc,'valid':True,'text':raw.decode(enc)})
-            except UnicodeDecodeError: results.append({'encoding':enc,'valid':False})
-        return results
+    for enc in data.get('encodings',['utf-8','utf-16','latin-1']):
+        try: results.append({'encoding':enc,'valid':True,'text':raw.decode(enc)})
+        except UnicodeDecodeError: results.append({'encoding':enc,'valid':False})
+    return results
 
 
 def main() -> None:

@@ -10,9 +10,9 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     index=defaultdict(set)
-        for name,text in data['documents'].items():
-            for word in set(re.findall(r'\b\w+\b',text.lower())): index[word].add(name)
-        return {k:sorted(v) for k,v in sorted(index.items())}
+    for name,text in data['documents'].items():
+        for word in set(re.findall(r'\b\w+\b',text.lower())): index[word].add(name)
+    return {k:sorted(v) for k,v in sorted(index.items())}
 
 
 def main() -> None:

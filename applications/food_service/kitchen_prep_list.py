@@ -10,9 +10,9 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     totals=defaultdict(float)
-        for recipe in data['recipes']:
-            for ingredient,qty in recipe['ingredients'].items(): totals[ingredient]+=float(qty)*int(recipe['portions'])
-        return dict(sorted(totals.items()))
+    for recipe in data['recipes']:
+        for ingredient,qty in recipe['ingredients'].items(): totals[ingredient]+=float(qty)*int(recipe['portions'])
+    return dict(sorted(totals.items()))
 
 
 def main() -> None:

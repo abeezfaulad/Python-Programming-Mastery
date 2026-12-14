@@ -10,8 +10,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     diff=defaultdict(int)
-        for m in data['matches']: diff[m['team']]+=int(m['for'])-int(m['against'])
-        return dict(sorted(diff.items(),key=lambda x:x[1],reverse=True))
+    for m in data['matches']: diff[m['team']]+=int(m['for'])-int(m['against'])
+    return dict(sorted(diff.items(),key=lambda x:x[1],reverse=True))
 
 
 def main() -> None:

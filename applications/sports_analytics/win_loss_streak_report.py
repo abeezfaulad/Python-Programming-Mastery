@@ -10,11 +10,11 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     out={}
-        for team,results in data['results'].items():
-            longest=current=0
-            for result in results: current=current+1 if result=='W' else 0; longest=max(longest,current)
-            out[team]={'current':current,'longest':longest}
-        return out
+    for team,results in data['results'].items():
+        longest=current=0
+        for result in results: current=current+1 if result=='W' else 0; longest=max(longest,current)
+        out[team]={'current':current,'longest':longest}
+    return out
 
 
 def main() -> None:
