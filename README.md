@@ -5,8 +5,8 @@ A structured, continuously expanding Python learning and engineering repository.
 ## Roadmap
 
 - **Current milestone:** 3,000 implemented programs; this is not a permanent maximum.
-- **Current implemented projects:** 1,341 (1,241 previous programs + 100 additional applications).
-- **Remaining to milestone:** 1,659.
+- **Current implemented projects:** 1,491 (1,341 previous programs + 150 additional applications).
+- **Remaining to milestone:** 1,509.
 - **Daily expansion:** 20 new, non-duplicate projects per successful run.
 - **Quality:** runnable code, input validation, useful errors, type hints where appropriate, and tests for non-trivial logic.
 - **Naming:** descriptive filenames without numeric prefixes.
