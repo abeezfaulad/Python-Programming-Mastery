@@ -1,0 +1,20 @@
+"""Evaluate release gates from required boolean checks. Accepts a JSON object on standard input."""
+
+from __future__ import annotations
+import base64, csv, hashlib, hmac, io, ipaddress, json, math, os, pathlib, random, re, shlex, statistics, textwrap, unicodedata, urllib.parse
+from collections import Counter, defaultdict, deque
+from datetime import date, datetime, timedelta
+from typing import Any
+
+
+def run(data: dict[str, Any]) -> Any:
+    """Run this focused application."""
+    checks=data['checks']; failed=[k for k,v in checks.items() if not bool(v)]; return {'ready':not failed,'failed_gates':failed,'passed':len(checks)-len(failed),'total':len(checks)}
+
+
+def main() -> None:
+    print(json.dumps(run(json.load(__import__('sys').stdin)), indent=2, default=str))
+
+
+if __name__ == "__main__":
+    main()
