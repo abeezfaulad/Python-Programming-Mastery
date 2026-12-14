@@ -19,9 +19,9 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     out=[]
-        for c in data['customers']:
-            r=int(c['days_since_purchase']); f=int(c['orders']); m=float(c['spend']); segment='champion' if r<=30 and f>=5 and m>=500 else ('at_risk' if r>90 and f>=3 else ('new' if f==1 else 'regular')); out.append({'customer':c['id'],'segment':segment})
-        return out
+    for c in data['customers']:
+        r=int(c['days_since_purchase']); f=int(c['orders']); m=float(c['spend']); segment='champion' if r<=30 and f>=5 and m>=500 else ('at_risk' if r>90 and f>=3 else ('new' if f==1 else 'regular')); out.append({'customer':c['id'],'segment':segment})
+    return out
 
 
 def main() -> None:

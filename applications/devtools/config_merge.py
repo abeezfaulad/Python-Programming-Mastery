@@ -19,10 +19,10 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     def merge(a,b):
-            out=dict(a)
-            for k,v in b.items(): out[k]=merge(out[k],v) if isinstance(out.get(k),dict) and isinstance(v,dict) else v
-            return out
-        return merge(data.get('base',{}),data.get('override',{}))
+        out=dict(a)
+        for k,v in b.items(): out[k]=merge(out[k],v) if isinstance(out.get(k),dict) and isinstance(v,dict) else v
+        return out
+    return merge(data.get('base',{}),data.get('override',{}))
 
 
 def main() -> None:

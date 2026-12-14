@@ -19,10 +19,10 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     items=sorted(data['appointments'],key=lambda x:x['start']); gaps=[]
-        for a,b in zip(items,items[1:]):
-            end=datetime.fromisoformat(a['end']); start=datetime.fromisoformat(b['start']); minutes=int((start-end).total_seconds()/60)
-            if minutes>0: gaps.append({'from':end.isoformat(),'to':start.isoformat(),'minutes':minutes})
-        return gaps
+    for a,b in zip(items,items[1:]):
+        end=datetime.fromisoformat(a['end']); start=datetime.fromisoformat(b['start']); minutes=int((start-end).total_seconds()/60)
+        if minutes>0: gaps.append({'from':end.isoformat(),'to':start.isoformat(),'minutes':minutes})
+    return gaps
 
 
 def main() -> None:

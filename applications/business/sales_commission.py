@@ -19,9 +19,9 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     sales=float(data['sales']); tiers=sorted(data['tiers'],key=lambda x:float(x['threshold'])); rate=0.0
-        for tier in tiers:
-            if sales>=float(tier['threshold']): rate=float(tier['rate'])
-        return round(sales*rate/100,2)
+    for tier in tiers:
+        if sales>=float(tier['threshold']): rate=float(tier['rate'])
+    return round(sales*rate/100,2)
 
 
 def main() -> None:

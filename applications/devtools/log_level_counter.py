@@ -19,10 +19,10 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     counts=Counter()
-        for line in data['lines']:
-            match=re.search(r'\b(DEBUG|INFO|WARNING|ERROR|CRITICAL)\b',line.upper())
-            if match: counts[match.group(1)]+=1
-        return dict(counts)
+    for line in data['lines']:
+        match=re.search(r'\b(DEBUG|INFO|WARNING|ERROR|CRITICAL)\b',line.upper())
+        if match: counts[match.group(1)]+=1
+    return dict(counts)
 
 
 def main() -> None:

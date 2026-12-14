@@ -19,12 +19,12 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     issues=[]; grouped=defaultdict(list)
-        for s in data['shifts']: grouped[s['employee']].append((datetime.fromisoformat(s['start']),datetime.fromisoformat(s['end'])))
-        for name,shifts in grouped.items():
-            shifts.sort()
-            for a,b in zip(shifts,shifts[1:]):
-                if a[1]>b[0]: issues.append({'employee':name,'overlap_start':b[0].isoformat()})
-        return issues
+    for s in data['shifts']: grouped[s['employee']].append((datetime.fromisoformat(s['start']),datetime.fromisoformat(s['end'])))
+    for name,shifts in grouped.items():
+        shifts.sort()
+        for a,b in zip(shifts,shifts[1:]):
+            if a[1]>b[0]: issues.append({'employee':name,'overlap_start':b[0].isoformat()})
+    return issues
 
 
 def main() -> None:

@@ -19,11 +19,11 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     result={}
-        for line in data['text'].splitlines():
-            line=line.strip()
-            if line and not line.startswith('#') and '=' in line:
-                k,v=line.split('=',1); result[k.strip()]=v.strip().strip('"\'')
-        return result
+    for line in data['text'].splitlines():
+        line=line.strip()
+        if line and not line.startswith('#') and '=' in line:
+            k,v=line.split('=',1); result[k.strip()]=v.strip().strip('"\'')
+    return result
 
 
 def main() -> None:

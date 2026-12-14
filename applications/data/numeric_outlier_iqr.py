@@ -19,8 +19,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     values=sorted(float(x) for x in data['values']);
-        if len(values)<4: return []
-        mid=len(values)//2; lower=values[:mid]; upper=values[(len(values)+1)//2:]; q1=statistics.median(lower); q3=statistics.median(upper); spread=q3-q1; return [x for x in values if x<q1-1.5*spread or x>q3+1.5*spread]
+    if len(values)<4: return []
+    mid=len(values)//2; lower=values[:mid]; upper=values[(len(values)+1)//2:]; q1=statistics.median(lower); q3=statistics.median(upper); spread=q3-q1; return [x for x in values if x<q1-1.5*spread or x>q3+1.5*spread]
 
 
 def main() -> None:

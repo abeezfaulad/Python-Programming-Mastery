@@ -19,8 +19,8 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     groups=defaultdict(list)
-        for row in data['rows']: groups[datetime.fromisoformat(row['timestamp']).date().isoformat()].append(float(row['value']))
-        return [{'date':k,'mean':statistics.mean(v),'count':len(v)} for k,v in sorted(groups.items())]
+    for row in data['rows']: groups[datetime.fromisoformat(row['timestamp']).date().isoformat()].append(float(row['value']))
+    return [{'date':k,'mean':statistics.mean(v),'count':len(v)} for k,v in sorted(groups.items())]
 
 
 def main() -> None:

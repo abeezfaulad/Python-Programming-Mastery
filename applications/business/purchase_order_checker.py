@@ -19,10 +19,10 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     issues=[]
-        for i,item in enumerate(data['items'],1):
-            if float(item['quantity'])<=0: issues.append(f'line {i}: quantity must be positive')
-            if float(item['unit_price'])<0: issues.append(f'line {i}: unit price cannot be negative')
-        return {'valid':not issues,'issues':issues}
+    for i,item in enumerate(data['items'],1):
+        if float(item['quantity'])<=0: issues.append(f'line {i}: quantity must be positive')
+        if float(item['unit_price'])<0: issues.append(f'line {i}: unit price cannot be negative')
+    return {'valid':not issues,'issues':issues}
 
 
 def main() -> None:

@@ -19,11 +19,11 @@ from typing import Any
 def run(data: dict[str, Any]) -> Any:
     """Run the application using a JSON-compatible input mapping."""
     errors=[]
-        for n,line in enumerate(data['text'].splitlines(),1):
-            if line.strip():
-                try: json.loads(line)
-                except json.JSONDecodeError as exc: errors.append({'line':n,'error':exc.msg})
-        return {'valid':not errors,'errors':errors}
+    for n,line in enumerate(data['text'].splitlines(),1):
+        if line.strip():
+            try: json.loads(line)
+            except json.JSONDecodeError as exc: errors.append({'line':n,'error':exc.msg})
+    return {'valid':not errors,'errors':errors}
 
 
 def main() -> None:
