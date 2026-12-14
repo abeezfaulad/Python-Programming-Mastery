@@ -11,8 +11,8 @@ def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
     allowed=set(data['allowed_columns']); clauses=[]; values=[]
     for key,value in data['filters'].items():
-        if key not in allowed or not re.fullmatch(r'[A-Za-z_][A-Za-z0-9_]*',key): raise ValueError('unapproved filter column')
-        clauses.append(f'"{key}" = ?'); values.append(value)
+    if key not in allowed or not re.fullmatch(r'[A-Za-z_][A-Za-z0-9_]*',key): raise ValueError('unapproved filter column')
+    clauses.append(f'"{key}" = ?'); values.append(value)
     return {'where':' AND '.join(clauses) if clauses else '1=1','parameters':values}
 
 

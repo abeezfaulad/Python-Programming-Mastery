@@ -1292,3 +1292,108 @@ Each of 25 domains has 20 independent utilities for validation, analysis, report
 | 739 | applications/text | `text_cleaner.py` | text cleaner application. |
 | 740 | applications/text | `text_diff_summary.py` | text diff summary application. |
 | 741 | applications/text | `word_wrap.py` | word wrap application. |
+
+## Advanced application batch — 100 programs
+
+| # | Area | Program | Focus |
+|---:|---|---|---|
+| 742 | applications/ai_ml | `classification_metrics.py` | classification metrics application. |
+| 743 | applications/ai_ml | `confusion_matrix.py` | confusion matrix application. |
+| 744 | applications/ai_ml | `cosine_similarity_matrix.py` | cosine similarity matrix application. |
+| 745 | applications/ai_ml | `euclidean_distance.py` | euclidean distance application. |
+| 746 | applications/ai_ml | `knn_classifier.py` | knn classifier application. |
+| 747 | applications/ai_ml | `linear_regression_fit.py` | linear regression fit application. |
+| 748 | applications/ai_ml | `minmax_scaler.py` | minmax scaler application. |
+| 749 | applications/ai_ml | `regression_metrics.py` | regression metrics application. |
+| 750 | applications/ai_ml | `standard_scaler.py` | standard scaler application. |
+| 751 | applications/ai_ml | `train_test_split.py` | train test split application. |
+| 752 | applications/cli_tools | `backup_filename_builder.py` | backup filename builder application. |
+| 753 | applications/cli_tools | `csv_preview.py` | csv preview application. |
+| 754 | applications/cli_tools | `environment_diff.py` | environment diff application. |
+| 755 | applications/cli_tools | `file_suffix_report.py` | file suffix report application. |
+| 756 | applications/cli_tools | `human_file_size.py` | human file size application. |
+| 757 | applications/cli_tools | `json_pretty_printer.py` | json pretty printer application. |
+| 758 | applications/cli_tools | `line_count_report.py` | line count report application. |
+| 759 | applications/cli_tools | `markdown_table_builder.py` | markdown table builder application. |
+| 760 | applications/cli_tools | `shell_argument_quote.py` | shell argument quote application. |
+| 761 | applications/cli_tools | `text_checksum.py` | text checksum application. |
+| 762 | applications/cybersecurity | `digest_verifier.py` | digest verifier application. |
+| 763 | applications/cybersecurity | `failed_login_summary.py` | failed login summary application. |
+| 764 | applications/cybersecurity | `file_extension_policy.py` | file extension policy application. |
+| 765 | applications/cybersecurity | `ip_allowlist_check.py` | ip allowlist check application. |
+| 766 | applications/cybersecurity | `password_policy_audit.py` | password policy audit application. |
+| 767 | applications/cybersecurity | `permission_mode_summary.py` | permission mode summary application. |
+| 768 | applications/cybersecurity | `secret_redactor.py` | secret redactor application. |
+| 769 | applications/cybersecurity | `security_header_audit.py` | security header audit application. |
+| 770 | applications/cybersecurity | `sha256_text_digest.py` | sha256 text digest application. |
+| 771 | applications/cybersecurity | `url_scheme_audit.py` | url scheme audit application. |
+| 772 | applications/databases | `connection_string_redactor.py` | connection string redactor application. |
+| 773 | applications/databases | `csv_header_mapper.py` | csv header mapper application. |
+| 774 | applications/databases | `duplicate_primary_key_finder.py` | duplicate primary key finder application. |
+| 775 | applications/databases | `foreign_key_integrity_check.py` | foreign key integrity check application. |
+| 776 | applications/databases | `index_candidate_report.py` | index candidate report application. |
+| 777 | applications/databases | `insert_batch_sizer.py` | insert batch sizer application. |
+| 778 | applications/databases | `migration_order_checker.py` | migration order checker application. |
+| 779 | applications/databases | `parameterized_filter_builder.py` | parameterized filter builder application. |
+| 780 | applications/databases | `schema_diff_report.py` | schema diff report application. |
+| 781 | applications/databases | `sql_identifier_validator.py` | sql identifier validator application. |
+| 782 | applications/geospatial | `bounding_box_builder.py` | bounding box builder application. |
+| 783 | applications/geospatial | `coordinate_bounds_checker.py` | coordinate bounds checker application. |
+| 784 | applications/geospatial | `coordinate_centroid.py` | coordinate centroid application. |
+| 785 | applications/geospatial | `geofence_event_filter.py` | geofence event filter application. |
+| 786 | applications/geospatial | `haversine_distance.py` | haversine distance application. |
+| 787 | applications/geospatial | `initial_bearing.py` | initial bearing application. |
+| 788 | applications/geospatial | `nearest_coordinate.py` | nearest coordinate application. |
+| 789 | applications/geospatial | `point_in_rectangle.py` | point in rectangle application. |
+| 790 | applications/geospatial | `route_cumulative_distance.py` | route cumulative distance application. |
+| 791 | applications/geospatial | `route_distance_matrix.py` | route distance matrix application. |
+| 792 | applications/media | `audio_bitrate_estimator.py` | audio bitrate estimator application. |
+| 793 | applications/media | `color_distance.py` | color distance application. |
+| 794 | applications/media | `frame_rate_duration.py` | frame rate duration application. |
+| 795 | applications/media | `hex_color_converter.py` | hex color converter application. |
+| 796 | applications/media | `image_aspect_ratio.py` | image aspect ratio application. |
+| 797 | applications/media | `playlist_duration.py` | playlist duration application. |
+| 798 | applications/media | `rgb_hex_converter.py` | rgb hex converter application. |
+| 799 | applications/media | `srt_timestamp_parser.py` | srt timestamp parser application. |
+| 800 | applications/media | `subtitle_duration.py` | subtitle duration application. |
+| 801 | applications/media | `video_storage_estimator.py` | video storage estimator application. |
+| 802 | applications/networking | `cidr_network_report.py` | cidr network report application. |
+| 803 | applications/networking | `dns_hostname_validator.py` | dns hostname validator application. |
+| 804 | applications/networking | `integer_ipv4_converter.py` | integer ipv4 converter application. |
+| 805 | applications/networking | `ip_address_sorter.py` | ip address sorter application. |
+| 806 | applications/networking | `ipv4_integer_converter.py` | ipv4 integer converter application. |
+| 807 | applications/networking | `mac_address_normalizer.py` | mac address normalizer application. |
+| 808 | applications/networking | `network_membership_checker.py` | network membership checker application. |
+| 809 | applications/networking | `port_range_expander.py` | port range expander application. |
+| 810 | applications/networking | `private_ip_classifier.py` | private ip classifier application. |
+| 811 | applications/networking | `subnet_overlap_checker.py` | subnet overlap checker application. |
+| 812 | applications/quality | `coverage_percentage.py` | coverage percentage application. |
+| 813 | applications/quality | `defect_density.py` | defect density application. |
+| 814 | applications/quality | `deployment_frequency.py` | deployment frequency application. |
+| 815 | applications/quality | `incident_rate.py` | incident rate application. |
+| 816 | applications/quality | `latency_percentile.py` | latency percentile application. |
+| 817 | applications/quality | `lead_time_summary.py` | lead time summary application. |
+| 818 | applications/quality | `release_readiness_gate.py` | release readiness gate application. |
+| 819 | applications/quality | `service_uptime.py` | service uptime application. |
+| 820 | applications/quality | `slo_error_budget.py` | slo error budget application. |
+| 821 | applications/quality | `test_result_summary.py` | test result summary application. |
+| 822 | applications/science | `determinant_two_by_two.py` | determinant two by two application. |
+| 823 | applications/science | `frequency_distribution.py` | frequency distribution application. |
+| 824 | applications/science | `matrix_multiply.py` | matrix multiply application. |
+| 825 | applications/science | `matrix_transpose.py` | matrix transpose application. |
+| 826 | applications/science | `moving_average.py` | moving average application. |
+| 827 | applications/science | `polynomial_evaluator.py` | polynomial evaluator application. |
+| 828 | applications/science | `significant_figures_rounder.py` | significant figures rounder application. |
+| 829 | applications/science | `unit_conversion_table.py` | unit conversion table application. |
+| 830 | applications/science | `weighted_average_calculator.py` | weighted average calculator application. |
+| 831 | applications/science | `z_score_report.py` | z score report application. |
+| 832 | applications/web_api | `api_response_validator.py` | api response validator application. |
+| 833 | applications/web_api | `content_type_normalizer.py` | content type normalizer application. |
+| 834 | applications/web_api | `http_cache_key.py` | http cache key application. |
+| 835 | applications/web_api | `http_status_family.py` | http status family application. |
+| 836 | applications/web_api | `pagination_window.py` | pagination window application. |
+| 837 | applications/web_api | `query_string_builder.py` | query string builder application. |
+| 838 | applications/web_api | `rate_limit_status.py` | rate limit status application. |
+| 839 | applications/web_api | `retry_delay_plan.py` | retry delay plan application. |
+| 840 | applications/web_api | `url_component_parser.py` | url component parser application. |
+| 841 | applications/web_api | `webhook_signature_verifier.py` | webhook signature verifier application. |

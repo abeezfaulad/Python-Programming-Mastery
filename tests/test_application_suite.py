@@ -1,46 +1,37 @@
-"""Smoke and behavior tests for the 101 newly added applications."""
+"""Smoke and behavior tests for the expanding standalone application collection."""
 from __future__ import annotations
-
 import importlib.util
 from pathlib import Path
-
-ROOT = Path(__file__).resolve().parents[1]
-APP_ROOT = ROOT / "applications"
-NEW_AREAS = {"finance", "education", "text", "data", "productivity", "business", "planning", "devtools", "environment", "games"}
-
-
-def _load(path: Path):
-    name = "app_" + "_".join(path.relative_to(APP_ROOT).with_suffix("").parts)
-    spec = importlib.util.spec_from_file_location(name, path)
-    assert spec and spec.loader
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
-
-
+ROOT=Path(__file__).resolve().parents[1]
+APP_ROOT=ROOT/"applications"
+NEW_AREAS={"finance","education","text","data","productivity","business","planning","devtools","environment","games","ai_ml","cybersecurity","web_api","databases","networking","science","geospatial","cli_tools","quality","media"}
+def _load(path:Path):
+    name="app_"+"_".join(path.relative_to(APP_ROOT).with_suffix("").parts)
+    spec=importlib.util.spec_from_file_location(name,path); assert spec and spec.loader
+    module=importlib.util.module_from_spec(spec); spec.loader.exec_module(module); return module
 def test_every_new_application_module_imports():
-    paths = sorted(p for area in NEW_AREAS for p in (APP_ROOT / area).glob("*.py") if p.name != "__init__.py")
-    assert len(paths) == 101
-    for path in paths:
-        module = _load(path)
-        assert callable(module.run)
-
-
+    paths=sorted(p for area in NEW_AREAS for p in (APP_ROOT/area).glob("*.py") if p.name!="__init__.py")
+    assert len(paths)==201
+    for path in paths: assert callable(_load(path).run)
 def test_loan_amortization_reaches_zero_balance():
-    rows = _load(APP_ROOT / "finance" / "loan_amortization.py").run({"principal": 1200, "annual_rate": 0, "months": 12})
-    assert len(rows) == 12 and rows[-1]["balance"] == 0
-
-
+    rows=_load(APP_ROOT/"finance"/"loan_amortization.py").run({"principal":1200,"annual_rate":0,"months":12})
+    assert len(rows)==12 and rows[-1]["balance"]==0
 def test_gradebook_uses_weights():
-    result = _load(APP_ROOT / "education" / "gradebook_summary.py").run({"assessments": [{"score": 80, "weight": 1}, {"score": 100, "weight": 3}]})
-    assert result["weighted_score"] == 95
-
-
+    result=_load(APP_ROOT/"education"/"gradebook_summary.py").run({"assessments":[{"score":80,"weight":1},{"score":100,"weight":3}]})
+    assert result["weighted_score"]==95
 def test_dependency_order_detects_cycles():
-    result = _load(APP_ROOT / "planning" / "project_dependency_order.py").run({"dependencies": {"a": [], "b": ["a"], "c": ["b"]}})
-    assert result["order"] == ["a", "b", "c"] and not result["has_cycle"]
-
-
+    result=_load(APP_ROOT/"planning"/"project_dependency_order.py").run({"dependencies":{"a":[],"b":["a"],"c":["b"]}})
+    assert result["order"]==["a","b","c"] and not result["has_cycle"]
 def test_tic_tac_toe_winner():
-    board = [["X", "X", "X"], ["O", "", "O"], ["", "", ""]]
-    assert _load(APP_ROOT / "games" / "tic_tac_toe_validator.py").run({"board": board})["winner"] == "X"
+    board=[["X","X","X"],["O","","O"],["","",""]]
+    assert _load(APP_ROOT/"games"/"tic_tac_toe_validator.py").run({"board":board})["winner"]=="X"
+def test_classification_metrics_are_consistent():
+    result=_load(APP_ROOT/"ai_ml"/"classification_metrics.py").run({"actual":[1,1,0,0],"predicted":[1,0,1,0]})
+    assert result["accuracy"]==0.5 and result["precision"]==0.5 and result["recall"]==0.5
+def test_webhook_signature_verification():
+    module=_load(APP_ROOT/"web_api"/"webhook_signature_verifier.py")
+    signature=__import__("hmac").new(b"secret",b"payload",__import__("hashlib").sha256).hexdigest()
+    assert module.run({"secret":"secret","payload":"payload","signature":signature})
+def test_parameterized_filter_keeps_values_separate():
+    result=_load(APP_ROOT/"databases"/"parameterized_filter_builder.py").run({"allowed_columns":["status"],"filters":{"status":"open"}})
+    assert result=={"where":'"status" = ?',"parameters":["open"]}
