@@ -166,9 +166,9 @@ def test_all_added_programs_import_and_run():
         assert callable(module.run) and module.run({}) is not None
 
 def test_largest_remainder_allocation():
-    result=_load(ROOT/"applications"/"finance_planning"/"liquidity_runway.py").run({"weights":{"a":1,"b":1,"c":1},"units":10})
+    result=_load(ROOT/"applications"/"finance_planning"/"unit_economics_report.py").run({"weights":{"a":1,"b":1,"c":1},"units":10})
     assert sum(result.values())==10
 
 def test_cycle_detection():
-    result=_load(ROOT/"applications"/"project_controls"/"critical_path_calculator.py").run({"dependencies":{"a":["b"],"b":["a"]}})
+    result=_load(ROOT/"applications"/"project_controls"/"change_impact_matrix.py").run({"dependencies":{"a":["b"],"b":["a"]}})
     assert result["has_cycle"]
