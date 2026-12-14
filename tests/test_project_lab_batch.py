@@ -8,7 +8,7 @@ PROJECTS = ROOT / "project-lab"
 
 
 def test_all_one_thousand_projects_import_and_run():
-    paths = sorted(PROJECTS.glob("*/*.py"))
+    paths = sorted(p for p in PROJECTS.glob("*/*.py") if p.name != "__init__.py")
     assert len(paths) == 1000
     for path in paths:
         spec = importlib.util.spec_from_file_location("project_" + path.parent.name + "_" + path.stem, path)
