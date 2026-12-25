@@ -75,3 +75,51 @@ def test_numeric_range_validator_reports_out_of_range_values() -> None:
         }
     )
     assert result == [{"row": 0, "field": "score", "value": 12}]
+
+
+def test_contrast_ratio_black_and_white() -> None:
+    from applications.accessibility.contrast_ratio_calculator import run
+
+    assert round(run({"foreground": "#000000", "background": "#ffffff"}), 2) == 21.0
+
+
+def test_mqtt_topic_matcher_supports_single_and_multi_level_wildcards() -> None:
+    from applications.iot_sim.mqtt_topic_matcher import run
+
+    result = run(
+        {
+            "filters": ["sensors/+/temperature", "sensors/#"],
+            "topics": [
+                "sensors/room1/temperature",
+                "sensors/room2/humidity",
+                "sensors/temperature",
+            ],
+        }
+    )
+    assert result["sensors/+/temperature"] == ["sensors/room1/temperature"]
+    assert result["sensors/#"] == [
+        "sensors/room1/temperature",
+        "sensors/room2/humidity",
+        "sensors/temperature",
+    ]
+
+
+def test_bisection_root_finder_approximates_square_root_two() -> None:
+    import math
+
+    from applications.math.bisection_root_finder import run
+
+    root = run({"coefficients": [1, 0, -2], "interval": [0, 2], "iterations": 60})
+    assert math.isclose(root, math.sqrt(2), rel_tol=0, abs_tol=1e-10)
+
+
+def test_numerical_derivative_uses_central_difference() -> None:
+    from applications.math.numerical_derivative import run
+
+    assert abs(run({"coefficients": [1, 0, 0], "x": 3}) - 6) < 1e-6
+
+
+def test_subtitle_duration_parses_milliseconds() -> None:
+    from applications.media.subtitle_duration import run
+
+    assert run({"start": "00:00:01,200", "end": "00:00:02,750"}) == 1550
