@@ -3,9 +3,10 @@
 Run this module directly to see a small example.
 """
 
+
 def sequence(start):
     if start <= 0:
-        raise ValueError('start must be positive')
+        raise ValueError("start must be positive")
     values = [start]
     while values[-1] != 1:
         current = values[-1]

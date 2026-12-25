@@ -3,9 +3,10 @@
 Run this module directly to see a small example.
 """
 
+
 def factorize(number):
     if number < 2:
-        raise ValueError('number must be at least 2')
+        raise ValueError("number must be at least 2")
     factors = []
     divisor = 2
     while divisor * divisor <= number:

@@ -1,11 +1,11 @@
 """government services metric profile: domain-specific analysis utility."""
+
 from __future__ import annotations
+
 import json
 import math
-import re
 import statistics
 import sys
-from collections import Counter, defaultdict, deque
 
 DOMAIN = "government_services"
 PROJECT = "metric_profile"
@@ -15,11 +15,17 @@ def run(data: dict) -> dict:
     """Run this project's focused analysis."""
     if not isinstance(data, dict):
         raise TypeError("data must be a dictionary")
-    values = [float(x) for x in data.get('values', [])]
+    values = [float(x) for x in data.get("values", [])]
     if any(not math.isfinite(x) for x in values):
-        raise ValueError('values must be finite numbers')
+        raise ValueError("values must be finite numbers")
     ordered = sorted(values)
-    result = {'count': len(ordered), 'total': sum(ordered), 'mean': statistics.fmean(ordered) if ordered else None, 'minimum': min(ordered) if ordered else None, 'maximum': max(ordered) if ordered else None}
+    result = {
+        "count": len(ordered),
+        "total": sum(ordered),
+        "mean": statistics.fmean(ordered) if ordered else None,
+        "minimum": min(ordered) if ordered else None,
+        "maximum": max(ordered) if ordered else None,
+    }
     return {"domain": DOMAIN, "project": PROJECT, "result": result}
 
 

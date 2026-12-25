@@ -1,19 +1,26 @@
 """Check course completion and score criteria for certificate eligibility. Run with a JSON object on standard input."""
+
 from __future__ import annotations
-import json, math, re, statistics
-from collections import Counter, defaultdict
-from datetime import date, datetime, timedelta
-from pathlib import Path
+
+import json
 from typing import Any
 
 
 def run(data: dict[str, Any]) -> Any:
     """Execute the certificate eligibility checker workflow."""
-    return [{'student':x['student'],'eligible':bool(x['completed']) and float(x['score'])>=float(data.get('minimum_score',0))} for x in data['students']]
+    return [
+        {
+            "student": x["student"],
+            "eligible": bool(x["completed"])
+            and float(x["score"]) >= float(data.get("minimum_score", 0)),
+        }
+        for x in data["students"]
+    ]
 
 
 def main() -> None:
     import sys
+
     print(json.dumps(run(json.load(sys.stdin)), indent=2, default=str))
 
 

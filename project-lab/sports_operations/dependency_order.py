@@ -1,11 +1,10 @@
 """sports operations dependency order: domain-specific analysis utility."""
+
 from __future__ import annotations
+
 import json
-import math
-import re
-import statistics
 import sys
-from collections import Counter, defaultdict, deque
+from collections import defaultdict, deque
 
 DOMAIN = "sports_operations"
 PROJECT = "dependency_order"
@@ -15,7 +14,10 @@ def run(data: dict) -> dict:
     """Run this project's focused analysis."""
     if not isinstance(data, dict):
         raise TypeError("data must be a dictionary")
-    graph = {str(k): [str(v) for v in vals] for k, vals in data.get('dependencies', {}).items()}
+    graph = {
+        str(k): [str(v) for v in vals]
+        for k, vals in data.get("dependencies", {}).items()
+    }
     nodes = set(graph)
     for vals in graph.values():
         nodes.update(vals)
@@ -25,7 +27,7 @@ def run(data: dict) -> dict:
         for prereq in prereqs:
             followers[prereq].append(node)
             indegree[node] += 1
-    ready = deque(sorted(n for n,d in indegree.items() if d == 0))
+    ready = deque(sorted(n for n, d in indegree.items() if d == 0))
     order = []
     while ready:
         node = ready.popleft()
@@ -34,7 +36,11 @@ def run(data: dict) -> dict:
             indegree[nxt] -= 1
             if indegree[nxt] == 0:
                 ready.append(nxt)
-    result = {'order': order, 'has_cycle': len(order) != len(nodes), 'blocked': sorted(nodes-set(order))}
+    result = {
+        "order": order,
+        "has_cycle": len(order) != len(nodes),
+        "blocked": sorted(nodes - set(order)),
+    }
     return {"domain": DOMAIN, "project": PROJECT, "result": result}
 
 

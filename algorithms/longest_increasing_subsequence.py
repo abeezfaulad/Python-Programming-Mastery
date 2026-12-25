@@ -5,6 +5,7 @@ Run this module directly to see a small example.
 
 from bisect import bisect_left
 
+
 def lis_length(values):
     tails = []
     for value in values:

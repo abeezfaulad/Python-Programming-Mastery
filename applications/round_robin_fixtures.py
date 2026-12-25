@@ -3,10 +3,11 @@
 Run this module directly to see a small example.
 """
 
+
 def fixtures(players):
     participants = list(players)
     if len(participants) < 2:
-        raise ValueError('at least two players are required')
+        raise ValueError("at least two players are required")
     if len(participants) % 2:
         participants.append(None)
     rounds = []
@@ -22,4 +23,4 @@ def fixtures(players):
 
 
 if __name__ == "__main__":
-    print(fixtures(['A', 'B', 'C', 'D', 'E']))
+    print(fixtures(["A", "B", "C", "D", "E"]))

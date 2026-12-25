@@ -13,12 +13,12 @@ def _relative_luminance(color: str) -> float:
 
     channels = [int(value[index : index + 2], 16) / 255 for index in (0, 2, 4)]
     linear = [
-        channel / 12.92
-        if channel <= 0.04045
-        else ((channel + 0.055) / 1.055) ** 2.4
+        channel / 12.92 if channel <= 0.04045 else ((channel + 0.055) / 1.055) ** 2.4
         for channel in channels
     ]
-    return sum(weight * channel for weight, channel in zip((0.2126, 0.7152, 0.0722), linear))
+    return sum(
+        weight * channel for weight, channel in zip((0.2126, 0.7152, 0.0722), linear)
+    )
 
 
 def run(data: dict[str, str]) -> float:

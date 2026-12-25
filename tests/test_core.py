@@ -1,4 +1,5 @@
 """Regression tests for the first reusable Python mastery modules."""
+
 from algorithms.binary_search import binary_search
 from algorithms.merge_sort import merge_sort
 from fundamentals.grade_calculator import letter_grade

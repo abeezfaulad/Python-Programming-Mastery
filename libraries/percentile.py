@@ -3,9 +3,10 @@
 Run this module directly to see a small example.
 """
 
+
 def percentile(values, percent):
     if not values or not 0 <= percent <= 100:
-        raise ValueError('values must be non-empty and percent must be 0..100')
+        raise ValueError("values must be non-empty and percent must be 0..100")
     ordered = sorted(values)
     position = (len(ordered) - 1) * percent / 100
     lower = int(position)

@@ -5,6 +5,7 @@ Run this module directly to see a small example.
 
 from collections import deque
 
+
 def topological_sort(graph):
     nodes = set(graph)
     for neighbors in graph.values():
@@ -23,9 +24,9 @@ def topological_sort(graph):
             if indegree[neighbor] == 0:
                 queue.append(neighbor)
     if len(order) != len(nodes):
-        raise ValueError('graph contains a cycle')
+        raise ValueError("graph contains a cycle")
     return order
 
 
 if __name__ == "__main__":
-    print(topological_sort({'design': [], 'build': ['design'], 'test': ['build']}))
+    print(topological_sort({"design": [], "build": ["design"], "test": ["build"]}))

@@ -9,7 +9,12 @@ class Catalog:
 
     def add(self, identifier: str, title: str) -> None:
         """Add a book after validating its identifier and title."""
-        if not isinstance(identifier, str) or not identifier.strip() or not isinstance(title, str) or not title.strip():
+        if (
+            not isinstance(identifier, str)
+            or not identifier.strip()
+            or not isinstance(title, str)
+            or not title.strip()
+        ):
             raise ValueError("identifier and title are required")
         if identifier in self._books:
             raise KeyError(identifier)
@@ -18,7 +23,11 @@ class Catalog:
     def search(self, query: str) -> dict:
         """Return books whose titles contain query, case-insensitively."""
         needle = query.casefold()
-        return {key: title for key, title in self._books.items() if needle in title.casefold()}
+        return {
+            key: title
+            for key, title in self._books.items()
+            if needle in title.casefold()
+        }
 
     def remove(self, identifier: str) -> str:
         """Remove and return a book title."""

@@ -1,13 +1,16 @@
 """duplicate file hashes utility; Python 3.11+, standard library only."""
+
 from __future__ import annotations
 
 
 def duplicate_file_hashes(root: str):
     """Perform duplicate file hashes with explicit validation where needed."""
-    from pathlib import Path
     import hashlib
+    from pathlib import Path
+
     path = Path(root)
-    if not path.is_dir(): raise ValueError("root must be a directory")
+    if not path.is_dir():
+        raise ValueError("root must be a directory")
     groups = {}
     for file in path.rglob("*"):
         if file.is_file() and not file.is_symlink():
@@ -17,4 +20,4 @@ def duplicate_file_hashes(root: str):
 
 
 if __name__ == "__main__":
-    print(duplicate_file_hashes('.'))
+    print(duplicate_file_hashes("."))

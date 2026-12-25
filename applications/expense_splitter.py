@@ -3,9 +3,10 @@
 Run this module directly to see a small example.
 """
 
+
 def settle(balances):
     if round(sum(balances.values()), 2) != 0:
-        raise ValueError('balances must sum to zero')
+        raise ValueError("balances must sum to zero")
     debtors = [[name, -amount] for name, amount in balances.items() if amount < 0]
     creditors = [[name, amount] for name, amount in balances.items() if amount > 0]
     transfers = []
@@ -23,4 +24,4 @@ def settle(balances):
 
 
 if __name__ == "__main__":
-    print(settle({'Asha': -50, 'Ben': 20, 'Chen': 30}))
+    print(settle({"Asha": -50, "Ben": 20, "Chen": 30}))

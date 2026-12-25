@@ -1,11 +1,10 @@
 """cyber safety allocation solver: domain-specific analysis utility."""
+
 from __future__ import annotations
+
 import json
 import math
-import re
-import statistics
 import sys
-from collections import Counter, defaultdict, deque
 
 DOMAIN = "cyber_safety"
 PROJECT = "allocation_solver"
@@ -15,16 +14,22 @@ def run(data: dict) -> dict:
     """Run this project's focused analysis."""
     if not isinstance(data, dict):
         raise TypeError("data must be a dictionary")
-    weights = [float(x) for x in data.get('weights', [])]
-    budget = int(data.get('budget', 0))
+    weights = [float(x) for x in data.get("weights", [])]
+    budget = int(data.get("budget", 0))
     if budget < 0 or any(x < 0 or not math.isfinite(x) for x in weights):
-        raise ValueError('budget and weights must be non-negative and finite')
+        raise ValueError("budget and weights must be non-negative and finite")
     total = sum(weights)
-    exact = [budget*x/total for x in weights] if total else [0.0]*len(weights)
+    exact = [budget * x / total for x in weights] if total else [0.0] * len(weights)
     allocated = [math.floor(x) for x in exact]
-    for i in sorted(range(len(exact)), key=lambda j: exact[j]-allocated[j], reverse=True)[:budget-sum(allocated)]:
+    for i in sorted(
+        range(len(exact)), key=lambda j: exact[j] - allocated[j], reverse=True
+    )[: budget - sum(allocated)]:
         allocated[i] += 1
-    result = {'allocation': allocated, 'allocated_total': sum(allocated), 'unallocated': budget-sum(allocated)}
+    result = {
+        "allocation": allocated,
+        "allocated_total": sum(allocated),
+        "unallocated": budget - sum(allocated),
+    }
     return {"domain": DOMAIN, "project": PROJECT, "result": result}
 
 

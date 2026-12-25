@@ -3,6 +3,7 @@
 Run this module directly to see a small example.
 """
 
+
 def find_pair(values, target):
     positions = {}
     for index, value in enumerate(values):

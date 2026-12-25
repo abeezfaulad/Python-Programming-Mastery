@@ -1,4 +1,5 @@
 """utf8 byte length utility; Python 3.11+, standard library only."""
+
 from __future__ import annotations
 
 
@@ -8,4 +9,4 @@ def utf8_byte_length(text: str):
 
 
 if __name__ == "__main__":
-    print(utf8_byte_length('café'))
+    print(utf8_byte_length("café"))

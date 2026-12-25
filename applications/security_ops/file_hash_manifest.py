@@ -1,19 +1,19 @@
 """Create SHA-256 digests for named in-memory file contents. Accepts a JSON object on standard input."""
 
 from __future__ import annotations
-import hashlib, itertools, json, math, random, re, statistics, urllib.parse, ipaddress
-from collections import Counter, defaultdict, deque
-from datetime import date, datetime, timedelta
+
+import hashlib
+import json
 from typing import Any
 
 
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
-    return {k:hashlib.sha256(v.encode()).hexdigest() for k,v in data['files'].items()}
+    return {k: hashlib.sha256(v.encode()).hexdigest() for k, v in data["files"].items()}
 
 
 def main() -> None:
-    print(json.dumps(run(json.load(__import__('sys').stdin)), indent=2, default=str))
+    print(json.dumps(run(json.load(__import__("sys").stdin)), indent=2, default=str))
 
 
 if __name__ == "__main__":

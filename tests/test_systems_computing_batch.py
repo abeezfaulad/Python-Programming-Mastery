@@ -1,8 +1,10 @@
 """Import and behavior tests for the systems and computing batch."""
+
 import importlib.util
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[1]
-FILES=[
+
+ROOT = Path(__file__).resolve().parents[1]
+FILES = [
     ROOT / "applications" / "database_engineering" / "migration_dependency_map.py",
     ROOT / "applications" / "database_engineering" / "index_candidate_ranker.py",
     ROOT / "applications" / "database_engineering" / "bind_parameter_checker.py",
@@ -10,7 +12,10 @@ FILES=[
     ROOT / "applications" / "database_engineering" / "backup_checksum_auditor.py",
     ROOT / "applications" / "database_engineering" / "schema_field_diff.py",
     ROOT / "applications" / "database_engineering" / "deterministic_seed_selector.py",
-    ROOT / "applications" / "database_engineering" / "transaction_backoff_calculator.py",
+    ROOT
+    / "applications"
+    / "database_engineering"
+    / "transaction_backoff_calculator.py",
     ROOT / "applications" / "database_engineering" / "retention_policy_report.py",
     ROOT / "applications" / "database_engineering" / "storage_growth_projection.py",
     ROOT / "applications" / "platform_ops" / "process_snapshot_report.py",
@@ -78,12 +83,18 @@ FILES=[
     ROOT / "applications" / "finance_operations" / "payment_waterfall_allocator.py",
     ROOT / "applications" / "finance_operations" / "ledger_reconciliation_report.py",
     ROOT / "applications" / "finance_operations" / "expense_policy_checker.py",
-    ROOT / "applications" / "finance_operations" / "progressive_withholding_estimator.py",
+    ROOT
+    / "applications"
+    / "finance_operations"
+    / "progressive_withholding_estimator.py",
     ROOT / "applications" / "finance_operations" / "budget_commitment_audit.py",
     ROOT / "applications" / "finance_operations" / "vendor_concentration_report.py",
     ROOT / "applications" / "finance_operations" / "receivables_priority_queue.py",
     ROOT / "applications" / "finance_operations" / "currency_net_exposure.py",
-    ROOT / "applications" / "academic_administration" / "course_requirement_completion.py",
+    ROOT
+    / "applications"
+    / "academic_administration"
+    / "course_requirement_completion.py",
     ROOT / "applications" / "academic_administration" / "assessment_weight_auditor.py",
     ROOT / "applications" / "academic_administration" / "classroom_seat_allocator.py",
     ROOT / "applications" / "academic_administration" / "feedback_queue_ranker.py",
@@ -97,29 +108,44 @@ FILES=[
     ROOT / "applications" / "sustainability_metrics" / "water_intensity_report.py",
     ROOT / "applications" / "sustainability_metrics" / "fleet_emission_summary.py",
     ROOT / "applications" / "sustainability_metrics" / "building_energy_baseline.py",
-    ROOT / "applications" / "sustainability_metrics" / "recycling_contamination_check.py",
+    ROOT
+    / "applications"
+    / "sustainability_metrics"
+    / "recycling_contamination_check.py",
     ROOT / "applications" / "sustainability_metrics" / "tree_survival_dashboard.py",
     ROOT / "applications" / "sustainability_metrics" / "food_waste_costing.py",
     ROOT / "applications" / "sustainability_metrics" / "renewable_capacity_factor.py",
     ROOT / "applications" / "sustainability_metrics" / "journey_carbon_estimator.py",
     ROOT / "applications" / "sustainability_metrics" / "target_gap_analyzer.py",
 ]
+
+
 def test_all_new_programs_import_and_run():
-    assert len(FILES)==100
+    assert len(FILES) == 100
     for path in FILES:
-        spec=importlib.util.spec_from_file_location("milestone_"+path.stem,path)
+        spec = importlib.util.spec_from_file_location("milestone_" + path.stem, path)
         assert spec and spec.loader
-        module=importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
         assert callable(module.run) and module.run({}) is not None
 
+
 def test_interval_conflict_detection():
-    path=ROOT/"applications"/"numerical_methods"/"monte_carlo_pi.py"
-    spec=importlib.util.spec_from_file_location("overlap_check",path)
-    module=importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
-    assert module.run({"intervals":[[0,4],[3,6],[7,9]]})["count"]==1
+    path = ROOT / "applications" / "numerical_methods" / "monte_carlo_pi.py"
+    spec = importlib.util.spec_from_file_location("overlap_check", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    assert module.run({"intervals": [[0, 4], [3, 6], [7, 9]]})["count"] == 1
+
 
 def test_weighted_mean_calculation():
-    path=ROOT/"applications"/"database_engineering"/"index_candidate_ranker.py"
-    spec=importlib.util.spec_from_file_location("weighted_check",path)
-    module=importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
-    assert module.run({"records":[{"value":10,"weight":1},{"value":20,"weight":3}]})["weighted_mean"]==17.5
+    path = ROOT / "applications" / "database_engineering" / "index_candidate_ranker.py"
+    spec = importlib.util.spec_from_file_location("weighted_check", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    assert (
+        module.run(
+            {"records": [{"value": 10, "weight": 1}, {"value": 20, "weight": 3}]}
+        )["weighted_mean"]
+        == 17.5
+    )

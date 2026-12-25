@@ -5,9 +5,10 @@ Run this module directly to see a small example.
 
 from collections import deque
 
+
 def maxima(values, size):
     if not 0 < size <= len(values):
-        raise ValueError('window size must be within the input length')
+        raise ValueError("window size must be within the input length")
     candidates = deque()
     result = []
     for index, value in enumerate(values):

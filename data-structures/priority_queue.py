@@ -1,4 +1,5 @@
 """A stable priority queue that preserves insertion order for ties."""
+
 import heapq
 import itertools
 

@@ -1,19 +1,21 @@
 """Calculate a configurable hashlib digest of text. Accepts a JSON object on standard input."""
 
 from __future__ import annotations
-import base64, csv, hashlib, hmac, io, ipaddress, json, math, os, pathlib, random, re, shlex, statistics, textwrap, unicodedata, urllib.parse
-from collections import Counter, defaultdict, deque
-from datetime import date, datetime, timedelta
+
+import hashlib
+import json
 from typing import Any
 
 
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
-    return hashlib.new(data.get('algorithm','sha256'),data['text'].encode()).hexdigest()
+    return hashlib.new(
+        data.get("algorithm", "sha256"), data["text"].encode()
+    ).hexdigest()
 
 
 def main() -> None:
-    print(json.dumps(run(json.load(__import__('sys').stdin)), indent=2, default=str))
+    print(json.dumps(run(json.load(__import__("sys").stdin)), indent=2, default=str))
 
 
 if __name__ == "__main__":

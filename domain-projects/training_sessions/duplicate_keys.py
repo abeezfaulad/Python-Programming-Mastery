@@ -3,7 +3,9 @@
 Reads JSON records from stdin and prints a JSON report.
 Run: python domain-projects/training_sessions/duplicate_keys.py
 """
+
 from __future__ import annotations
+
 import json
 import math
 import sys
@@ -14,27 +16,39 @@ DOMAIN = "Training sessions"
 KEY, VALUE, GROUP = "session_id", "attendance_count", "program"
 DATE, STATUS, TEXT = "session_date", "session_status", "trainer_name"
 
+
 def number(row: Mapping[str, Any], field: str, default: float | None = None) -> float:
     """Return a finite numeric field, rejecting booleans and malformed values."""
     value = row.get(field)
-    if value is None and default is not None: return default
-    if isinstance(value, bool): raise ValueError(f"{field} must be numeric, not boolean")
-    try: result = float(value)
-    except (TypeError, ValueError) as exc: raise ValueError(f"{field} must be numeric") from exc
-    if not math.isfinite(result): raise ValueError(f"{field} must be finite")
+    if value is None and default is not None:
+        return default
+    if isinstance(value, bool):
+        raise ValueError(f"{field} must be numeric, not boolean")
+    try:
+        result = float(value)
+    except (TypeError, ValueError) as exc:
+        raise ValueError(f"{field} must be numeric") from exc
+    if not math.isfinite(result):
+        raise ValueError(f"{field} must be finite")
     return result
+
 
 def run(records: list[Mapping[str, Any]], **options: Any) -> Any:
     """Run the duplicate identifier detection report."""
-    if not isinstance(records, list): raise TypeError("records must be a list")
-    if any(not isinstance(row, Mapping) for row in records): raise TypeError("each record must be a mapping")
+    if not isinstance(records, list):
+        raise TypeError("records must be a list")
+    if any(not isinstance(row, Mapping) for row in records):
+        raise TypeError("each record must be a mapping")
     rows = [dict(row) for row in records]
     seen, duplicates = set(), []
     for row in rows:
         value = row.get(KEY)
-        if value in seen: duplicates.append(value)
-        else: seen.add(value)
+        if value in seen:
+            duplicates.append(value)
+        else:
+            seen.add(value)
     return duplicates
+
 
 def main() -> int:
     """Read JSON from stdin and print a JSON result."""
@@ -43,12 +57,18 @@ def main() -> int:
         if isinstance(payload, dict):
             records = payload.get("records", [])
             options = {k: v for k, v in payload.items() if k != "records"}
-        else: records, options = payload, {}
-        print(json.dumps(run(records, **options), ensure_ascii=False, default=str, sort_keys=True))
+        else:
+            records, options = payload, {}
+        print(
+            json.dumps(
+                run(records, **options), ensure_ascii=False, default=str, sort_keys=True
+            )
+        )
         return 0
     except (TypeError, ValueError, KeyError, json.JSONDecodeError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
+
 
 if __name__ == "__main__":
     raise SystemExit(main())

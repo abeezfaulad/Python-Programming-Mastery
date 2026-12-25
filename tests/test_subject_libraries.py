@@ -1,5 +1,7 @@
 """Smoke tests for subject-specific standard-library modules."""
+
 from __future__ import annotations
+
 import importlib.util
 from pathlib import Path
 
@@ -46,6 +48,7 @@ MODULES = [
     ("libraries/encoding-tools/csv_cell_escape.py", "csv_cell_escape"),
     ("libraries/encoding-tools/json_canonical_text.py", "json_canonical_text"),
 ]
+
 
 def test_subject_modules_import_and_expose_callable():
     for relative_path, function_name in MODULES:

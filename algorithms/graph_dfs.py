@@ -3,6 +3,7 @@
 Run this module directly to see a small example.
 """
 
+
 def depth_first(graph, start):
     visited = set()
     order = []
@@ -18,4 +19,4 @@ def depth_first(graph, start):
 
 
 if __name__ == "__main__":
-    print(depth_first({'A': ['B', 'C'], 'B': ['D'], 'C': [], 'D': []}, 'A'))
+    print(depth_first({"A": ["B", "C"], "B": ["D"], "C": [], "D": []}, "A"))

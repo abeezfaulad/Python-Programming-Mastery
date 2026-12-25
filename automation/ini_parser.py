@@ -1,4 +1,6 @@
 """Parse a small dependency-free INI configuration subset."""
+
+
 def parse_ini(text: str) -> dict[str, dict[str, str]]:
     """Parse sections and key=value lines; ignore blank lines and comments."""
     result: dict[str, dict[str, str]] = {"": {}}
@@ -20,6 +22,7 @@ def parse_ini(text: str) -> dict[str, dict[str, str]]:
         else:
             raise ValueError(f"expected key=value on line {number}")
     return result
+
 
 if __name__ == "__main__":
     print(parse_ini("[server]\nport=8080"))
