@@ -1,15 +1,27 @@
-"""Find the minimum number of coins needed to make an amount.
+"""Find the minimum number of coins needed to make an amount."""
 
-Run this module directly to see a small example.
-"""
 
 def minimum_coins(coins, amount):
-    if amount < 0 or any(coin <= 0 for coin in coins):
-        raise ValueError('amount must be non-negative and coins positive')
-    best = [0] + [float('inf')] * amount
+    """Return the minimum coin count, or None when the amount is impossible."""
+    if not isinstance(amount, int) or isinstance(amount, bool) or amount < 0:
+        raise ValueError("amount must be a non-negative integer")
+
+    denominations = tuple(coins)
+    if not denominations or any(
+        not isinstance(coin, int) or isinstance(coin, bool) or coin <= 0
+        for coin in denominations
+    ):
+        raise ValueError("coins must contain positive integers")
+
+    unreachable = amount + 1
+    best = [0] + [unreachable] * amount
     for total in range(1, amount + 1):
-        best[total] = min((best[total - coin] + 1 for coin in coins if coin <= total), default=float('inf'))
-    return None if best[amount] == float('inf') else best[amount]
+        best[total] = min(
+            (best[total - coin] + 1 for coin in denominations if coin <= total),
+            default=unreachable,
+        )
+
+    return None if best[amount] == unreachable else best[amount]
 
 
 if __name__ == "__main__":
