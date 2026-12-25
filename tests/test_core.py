@@ -43,3 +43,23 @@ def test_statistics_summary() -> None:
 
 def test_unit_conversion() -> None:
     assert round(convert_length(1, "km", "m"), 6) == 1000
+
+
+def test_coin_change_accepts_generator_input() -> None:
+    from algorithms.coin_change import minimum_coins
+
+    coins = (coin for coin in [1, 3, 4])
+    assert minimum_coins(coins, 6) == 2
+
+
+def test_coin_change_rejects_invalid_denominations_and_amounts() -> None:
+    import pytest
+
+    from algorithms.coin_change import minimum_coins
+
+    with pytest.raises(ValueError):
+        minimum_coins([0, 1], 4)
+    with pytest.raises(ValueError):
+        minimum_coins([1, 2], -1)
+    with pytest.raises(ValueError):
+        minimum_coins([1, 2], 2.5)
