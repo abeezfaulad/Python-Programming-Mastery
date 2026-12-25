@@ -63,3 +63,15 @@ def test_coin_change_rejects_invalid_denominations_and_amounts() -> None:
         minimum_coins([1, 2], -1)
     with pytest.raises(ValueError):
         minimum_coins([1, 2], 2.5)
+
+
+def test_numeric_range_validator_reports_out_of_range_values() -> None:
+    from applications.data_quality.numeric_range_validator import run
+
+    result = run(
+        {
+            "records": [{"score": 12}, {"score": 5}, {"other": 4}],
+            "ranges": {"score": (0, 10)},
+        }
+    )
+    assert result == [{"row": 0, "field": "score", "value": 12}]
