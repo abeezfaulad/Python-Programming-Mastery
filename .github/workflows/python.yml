@@ -2,7 +2,7 @@ name: Python quality checks
 
 on:
   push:
-    branches: [main]
+    branches: ["**"]
   pull_request:
 
 jobs:
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.11", "3.12", "3.13"]
+        python-version: ["3.11", "3.12", "3.13", "3.14"]
     steps:
       # This repository uses 64-character SHA-256 Git object IDs. Configure
       # Git before actions/checkout initializes its local repository.
