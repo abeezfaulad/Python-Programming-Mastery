@@ -7,11 +7,14 @@ def minimum_coins(coins, amount):
         raise ValueError("amount must be a non-negative integer")
 
     denominations = tuple(coins)
-    if not denominations or any(
+    if any(
         not isinstance(coin, int) or isinstance(coin, bool) or coin <= 0
         for coin in denominations
     ):
         raise ValueError("coins must contain positive integers")
+
+    if amount == 0:
+        return 0
 
     unreachable = amount + 1
     best = [0] + [unreachable] * amount
