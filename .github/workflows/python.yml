@@ -1,4 +1,5 @@
 name: Python quality checks
+# CI formats the pull request branch before running the full version matrix.
 
 on:
   push:
