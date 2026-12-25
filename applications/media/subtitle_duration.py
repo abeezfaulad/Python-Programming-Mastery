@@ -1,19 +1,33 @@
-"""Calculate subtitle cue duration from two SRT timestamps. Accepts a JSON object on standard input."""
+"""Calculate the duration between two SRT-style timestamps."""
 
-from __future__ import annotations
-import base64, csv, hashlib, hmac, io, ipaddress, json, math, os, pathlib, random, re, shlex, statistics, textwrap, unicodedata, urllib.parse
-from collections import Counter, defaultdict, deque
-from datetime import date, datetime, timedelta
-from typing import Any
+import json
+import re
+import sys
+
+_TIMESTAMP = re.compile(r"^(\d{2}):([0-5]\d):([0-5]\d)[,.](\d{3})$")
 
 
-def run(data: dict[str, Any]) -> Any:
-    """Run this focused application."""
-    parse=lambda s: ((int(s[0:2])*60+int(s[3:5]))*60+int(s[6:8]))*1000+int(s[9:12]); return parse(data['end'])-parse(data['start'])
+def _to_milliseconds(timestamp: str) -> int:
+    """Parse HH:MM:SS,mmm or HH:MM:SS.mmm into milliseconds."""
+    match = _TIMESTAMP.fullmatch(timestamp)
+    if match is None:
+        raise ValueError("timestamp must use HH:MM:SS,mmm or HH:MM:SS.mmm")
+
+    hours, minutes, seconds, milliseconds = map(int, match.groups())
+    return ((hours * 60 + minutes) * 60 + seconds) * 1000 + milliseconds
+
+
+def run(data: dict[str, str]) -> int:
+    """Return the non-negative duration between end and start timestamps."""
+    start = _to_milliseconds(data["start"])
+    end = _to_milliseconds(data["end"])
+    if end < start:
+        raise ValueError("end timestamp must not precede start timestamp")
+    return end - start
 
 
 def main() -> None:
-    print(json.dumps(run(json.load(__import__('sys').stdin)), indent=2, default=str))
+    print(json.dumps(run(json.load(sys.stdin))))
 
 
 if __name__ == "__main__":

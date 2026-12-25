@@ -1,8 +1,10 @@
 """Import and behavior coverage for the 150 application expansion."""
+
 import importlib.util
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[1]
-FILES=[
+
+ROOT = Path(__file__).resolve().parents[1]
+FILES = [
     ROOT / "applications" / "finance_planning" / "liquidity_runway.py",
     ROOT / "applications" / "finance_planning" / "debt_snowball_schedule.py",
     ROOT / "applications" / "finance_planning" / "savings_rate_report.py",
@@ -154,21 +156,32 @@ FILES=[
     ROOT / "applications" / "network_analysis" / "endpoint_inventory_diff.py",
     ROOT / "applications" / "network_analysis" / "network_capacity_forecast.py",
 ]
+
+
 def _load(path):
-    spec=importlib.util.spec_from_file_location("batch_"+path.stem,path)
+    spec = importlib.util.spec_from_file_location("batch_" + path.stem, path)
     assert spec and spec.loader
-    module=importlib.util.module_from_spec(spec); spec.loader.exec_module(module); return module
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
 
 def test_all_added_programs_import_and_run():
-    assert len(FILES)==150
+    assert len(FILES) == 150
     for path in FILES:
-        module=_load(path)
+        module = _load(path)
         assert callable(module.run) and module.run({}) is not None
 
+
 def test_largest_remainder_allocation():
-    result=_load(ROOT/"applications"/"finance_planning"/"unit_economics_report.py").run({"weights":{"a":1,"b":1,"c":1},"units":10})
-    assert sum(result.values())==10
+    result = _load(
+        ROOT / "applications" / "finance_planning" / "unit_economics_report.py"
+    ).run({"weights": {"a": 1, "b": 1, "c": 1}, "units": 10})
+    assert sum(result.values()) == 10
+
 
 def test_cycle_detection():
-    result=_load(ROOT/"applications"/"project_controls"/"change_impact_matrix.py").run({"dependencies":{"a":["b"],"b":["a"]}})
+    result = _load(
+        ROOT / "applications" / "project_controls" / "change_impact_matrix.py"
+    ).run({"dependencies": {"a": ["b"], "b": ["a"]}})
     assert result["has_cycle"]

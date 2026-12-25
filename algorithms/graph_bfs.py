@@ -5,6 +5,7 @@ Run this module directly to see a small example.
 
 from collections import deque
 
+
 def breadth_first(graph, start):
     visited = {start}
     queue = deque([start])
@@ -20,4 +21,4 @@ def breadth_first(graph, start):
 
 
 if __name__ == "__main__":
-    print(breadth_first({'A': ['B', 'C'], 'B': ['D'], 'C': [], 'D': []}, 'A'))
+    print(breadth_first({"A": ["B", "C"], "B": ["D"], "C": [], "D": []}, "A"))

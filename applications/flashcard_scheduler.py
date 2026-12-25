@@ -14,7 +14,11 @@ class Flashcard:
 
     def review(self, quality: int) -> int:
         """Record recall quality from 0 to 5 and return the next interval."""
-        if not isinstance(quality, int) or isinstance(quality, bool) or not 0 <= quality <= 5:
+        if (
+            not isinstance(quality, int)
+            or isinstance(quality, bool)
+            or not 0 <= quality <= 5
+        ):
             raise ValueError("quality must be an integer from 0 through 5")
         if quality < 3:
             self.interval_days = 1
@@ -24,7 +28,9 @@ class Flashcard:
             self.interval_days = 6
         else:
             self.interval_days = round(self.interval_days * self.ease)
-        self.ease = max(1.3, self.ease + 0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02))
+        self.ease = max(
+            1.3, self.ease + 0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02)
+        )
         return self.interval_days
 
 

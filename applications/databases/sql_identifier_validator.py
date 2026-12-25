@@ -1,19 +1,22 @@
 """Validate a conservative SQL identifier without interpolating values. Accepts a JSON object on standard input."""
 
 from __future__ import annotations
-import base64, csv, hashlib, hmac, io, ipaddress, json, math, os, pathlib, random, re, shlex, statistics, textwrap, unicodedata, urllib.parse
-from collections import Counter, defaultdict, deque
-from datetime import date, datetime, timedelta
+
+import json
+import re
 from typing import Any
 
 
 def run(data: dict[str, Any]) -> Any:
     """Run this focused application."""
-    return {'identifier':data['identifier'],'valid':bool(re.fullmatch(r'[A-Za-z_][A-Za-z0-9_]{0,62}',data['identifier']))}
+    return {
+        "identifier": data["identifier"],
+        "valid": bool(re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]{0,62}", data["identifier"])),
+    }
 
 
 def main() -> None:
-    print(json.dumps(run(json.load(__import__('sys').stdin)), indent=2, default=str))
+    print(json.dumps(run(json.load(__import__("sys").stdin)), indent=2, default=str))
 
 
 if __name__ == "__main__":

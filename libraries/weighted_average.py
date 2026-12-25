@@ -3,12 +3,13 @@
 Run this module directly to see a small example.
 """
 
+
 def weighted_average(values, weights):
     if not values or len(values) != len(weights):
-        raise ValueError('values and weights must have equal non-zero length')
+        raise ValueError("values and weights must have equal non-zero length")
     total_weight = sum(weights)
     if total_weight == 0:
-        raise ValueError('total weight cannot be zero')
+        raise ValueError("total weight cannot be zero")
     return sum(value * weight for value, weight in zip(values, weights)) / total_weight
 
 

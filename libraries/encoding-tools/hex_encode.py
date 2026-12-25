@@ -1,4 +1,5 @@
 """hex encode utility; Python 3.11+, standard library only."""
+
 from __future__ import annotations
 
 
@@ -8,4 +9,4 @@ def hex_encode(data: bytes):
 
 
 if __name__ == "__main__":
-    print(hex_encode(b'hello'))
+    print(hex_encode(b"hello"))

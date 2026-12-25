@@ -3,6 +3,7 @@
 Run this module directly to see a small example.
 """
 
+
 def longest_streak(completed):
     best = current = 0
     for done in completed:

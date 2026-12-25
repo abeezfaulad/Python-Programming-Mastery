@@ -1,5 +1,7 @@
 """Import and behavior checks for the 1,000-project expansion."""
+
 from __future__ import annotations
+
 import importlib.util
 from pathlib import Path
 
@@ -11,7 +13,9 @@ def test_all_one_thousand_projects_import_and_run():
     paths = sorted(p for p in PROJECTS.glob("*/*.py") if p.name != "__init__.py")
     assert len(paths) == 1000
     for path in paths:
-        spec = importlib.util.spec_from_file_location("project_" + path.parent.name + "_" + path.stem, path)
+        spec = importlib.util.spec_from_file_location(
+            "project_" + path.parent.name + "_" + path.stem, path
+        )
         assert spec and spec.loader
         module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
@@ -25,7 +29,11 @@ def test_allocation_solver_preserves_budget():
     spec = importlib.util.spec_from_file_location("allocation_solver_check", path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
-    assert module.run({"weights": [1, 1, 1], "budget": 10})["result"]["allocation"] == [4, 3, 3]
+    assert module.run({"weights": [1, 1, 1], "budget": 10})["result"]["allocation"] == [
+        4,
+        3,
+        3,
+    ]
 
 
 def test_dependency_order_reports_cycles():
@@ -42,4 +50,6 @@ def test_interval_planner_merges_touching_intervals():
     spec = importlib.util.spec_from_file_location("interval_planner_check", path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
-    assert module.run({"intervals": [[1, 3], [3, 5]]})["result"]["merged"] == [[1.0, 5.0]]
+    assert module.run({"intervals": [[1, 3], [3, 5]]})["result"]["merged"] == [
+        [1.0, 5.0]
+    ]

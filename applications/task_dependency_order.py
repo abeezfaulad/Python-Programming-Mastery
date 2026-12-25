@@ -5,6 +5,7 @@ Run this module directly to see a small example.
 
 from collections import defaultdict, deque
 
+
 def task_order(dependencies):
     nodes = set(dependencies)
     followers = defaultdict(list)
@@ -25,9 +26,9 @@ def task_order(dependencies):
             if indegree[following] == 0:
                 queue.append(following)
     if len(order) != len(nodes):
-        raise ValueError('dependency cycle detected')
+        raise ValueError("dependency cycle detected")
     return order
 
 
 if __name__ == "__main__":
-    print(task_order({'design': [], 'build': ['design'], 'test': ['build']}))
+    print(task_order({"design": [], "build": ["design"], "test": ["build"]}))

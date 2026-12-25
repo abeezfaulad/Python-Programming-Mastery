@@ -1,6 +1,8 @@
 """Create deterministic SHA-256 manifests for backup verification."""
-from pathlib import Path
+
 import hashlib
+from pathlib import Path
+
 
 def build_manifest(paths: list[str | Path]) -> dict[str, str]:
     """Return sorted path-to-digest entries, streaming files in bounded chunks."""
@@ -15,6 +17,7 @@ def build_manifest(paths: list[str | Path]) -> dict[str, str]:
                 digest.update(chunk)
         manifest[str(path)] = digest.hexdigest()
     return dict(sorted(manifest.items()))
+
 
 if __name__ == "__main__":
     print("Import build_manifest(paths) to create a backup integrity manifest.")
